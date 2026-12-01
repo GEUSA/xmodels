@@ -524,6 +524,10 @@ Transform your holiday display with Gilbert Engineering USA—the trusted name i
                 </category>
             </categories>
         </category>
+        <category>
+            <id>118</id>
+            <name>DMX Fixtures</name>
+        </category>
     </categories>
     <models>
         <model>
@@ -16233,6 +16237,27 @@ Optional wiring diagram available
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/BALS-Heart-Pack-Small-Heart.xmodel</xmodellink>
             </wiring>
             <categoryid>115</categoryid>
+        </model>
+        <model>
+            <name>GEUSA 380W Beam Moving Head 16CH</name>
+            <id>786</id>
+            <notes>GEUSA Waterproof Moving Head Light (380W beam), 16-channel DMX mode (xLights DmxMovingHeadAdv). Channels follow the fixture chart: 1 Color, 2 Dimmer, 3 Strobe, 4 Gobo, 5-8 Prism, 9 Focus, 10/11 Pan coarse/fine, 12/13 Tilt coarse/fine, 14 P-T Speed, 15 Colorful&amp;Frost, 16 Reset. Pan 540 deg, tilt 210 deg. Dimmer is channel 2. Shutter is channel 3 with Shutter On 255, verified on the fixture Dec 1, 2026. DmxShutterOpen=80 was not specifically confirmed.</notes>
+            <type>DMX</type>
+            <material></material>
+            <thickness></thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>16</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>16 DMX channels</pixeldescription>
+            <weblink></weblink>
+            <imagefile></imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GEUSA%20380W%20Beam%20Moving%20Head%2016CH.xmodel</xmodellink>
+            </wiring>
+            <categoryid>118</categoryid>
         </model>
     </models>
 </modelinventory>
