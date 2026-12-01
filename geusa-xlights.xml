@@ -8400,8 +8400,8 @@ Good for:
             <type>Coro</type>
             <weblink>https://gilbertengineeringusa.com/products/basic-spinner-multiple-sizes?variant=20388765368384</weblink>
             <material>Coro</material>
-            <width>40&quot;</width>
-            <height>48&quot;</height>
+            <width>36&quot;</width>
+            <height>46.5&quot;</height>
             <thickness>10</thickness>
             <pixelcount>260</pixelcount>
             <pixeldescription>Confirm on product page</pixeldescription>
@@ -8418,8 +8418,8 @@ Good for:
             <type>Coro</type>
             <weblink>https://gilbertengineeringusa.com/products/basic-spinner-multiple-sizes?variant=20388765335616</weblink>
             <material>Coro</material>
-            <width>40&quot;</width>
-            <height>48&quot;</height>
+            <width>36&quot;</width>
+            <height>46.5&quot;</height>
             <thickness></thickness>
             <pixelcount>150</pixelcount>
             <pixeldescription>Confirm on product page</pixeldescription>
@@ -8437,8 +8437,8 @@ Good for:
             <type>Coro</type>
             <weblink>https://gilbertengineeringusa.com/products/basic-spinner-multiple-sizes?variant=20388765466688</weblink>
             <material>Coro</material>
-            <width>40&quot;</width>
-            <height>48&quot;</height>
+            <width>36&quot;</width>
+            <height>46.5&quot;</height>
             <thickness>10</thickness>
             <pixelcount>263</pixelcount>
             <pixeldescription>Confirm on product page</pixeldescription>
@@ -8456,8 +8456,8 @@ Good for:
             <type>Coro</type>
             <weblink>https://gilbertengineeringusa.com/products/basic-spinner-multiple-sizes?variant=21664132399168</weblink>
             <material>Coro</material>
-            <width>40&quot;</width>
-            <height>48&quot;</height>
+            <width>36&quot;</width>
+            <height>46.5&quot;</height>
             <thickness>10</thickness>
             <pixelcount>373</pixelcount>
             <pixeldescription>Confirm on product page</pixeldescription>
@@ -8490,7 +8490,7 @@ Good for:
         </model>
         <model>
             <id>784</id>
-            <name>Snowman 2020 Spinner No Matrix 270 Node (legacy)</name>
+            <name>Snowman 2018 Spinner No Matrix 270 Node (legacy)</name>
             <type>Coro</type>
             <weblink></weblink>
             <material>Coro</material>
@@ -8501,15 +8501,15 @@ Good for:
             <pixeldescription>Counted from the xmodel</pixeldescription>
             <pixelspacing></pixelspacing>
             <imagefile></imagefile>
-            <notes>2020-era spinner saved by xLights 2018.29. No hat brim and no 3-finger arms. Geometry is unchanged since the May 2020 initial commit. 270 placed nodes; node numbers run to 344 with 74 unused numbers.</notes>
+            <notes>2018 spinner saved by xLights 2018.29. No hat brim and no 3-finger arms. Geometry is unchanged since the May 2020 initial commit. 270 placed nodes; node numbers run to 344 with 74 unused numbers.</notes>
             <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE Snowman 2020 Spinner No Matrix 270 Node Legacy.xmodel</xmodellink>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE Snowman 2018 Spinner No Matrix 270 Node Legacy.xmodel</xmodellink>
             </wiring>
             <categoryid>41</categoryid>
         </model>
         <model>
             <id>785</id>
-            <name>Snowman 2020 With Matrix and Spinner 370 Node (legacy)</name>
+            <name>Snowman 2018 With Matrix and Spinner 370 Node (legacy)</name>
             <type>Coro</type>
             <weblink></weblink>
             <material>Coro</material>
@@ -8520,9 +8520,9 @@ Good for:
             <pixeldescription>Counted from the xmodel</pixeldescription>
             <pixelspacing></pixelspacing>
             <imagefile></imagefile>
-            <notes>Pre-2021 hat-matrix spinner with a 7x10 (70 node) hat matrix. Resaved in xLights 2021.38 on 2021-12-01. Not the Snowman 2021 10x11 matrix model (373 nodes).</notes>
+            <notes>2018 hat-matrix spinner with a 7x10 (70 node) hat matrix. Resaved in xLights 2021.38 on 2021-12-01. Not the Snowman 2021 10x11 matrix model (373 nodes).</notes>
             <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE Snowman 2020 With Matrix and Spinner 370 Node Legacy.xmodel</xmodellink>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE Snowman 2018 With Matrix and Spinner 370 Node Legacy.xmodel</xmodellink>
             </wiring>
             <categoryid>41</categoryid>
         </model>
