@@ -8321,7 +8321,7 @@ Good for:
             <id>704</id>
             <name>Cowboy Singing Snowman</name>
             <type>Coro</type>
-            <weblink></weblink>
+            <weblink>https://gilbertengineeringusa.com/products/cowboy-snowman?variant=49309712646456</weblink>
             <material>Coro</material>
             <width></width>
             <height></height>
@@ -8340,7 +8340,7 @@ Good for:
             <id>74</id>
             <name>Cowboy Snowman</name>
             <type>Coro</type>
-            <weblink>https://gilbertengineeringusa.com/products/impression-cowboy-snowman?_pos=2&amp;_sid=d0a8be324&amp;_ss=r</weblink>
+            <weblink>https://gilbertengineeringusa.com/products/cowboy-snowman?variant=44389226742072</weblink>
             <material>Coro</material>
             <width>47&quot;</width>
             <height>91&quot;</height>
@@ -8379,7 +8379,7 @@ Good for:
             <id>262</id>
             <name>Snowman 8ft Singing</name>
             <type>Coro</type>
-            <weblink>https://gilbertengineeringusa.com/products/snowman-large?variant=39265249230950</weblink>
+            <weblink>https://gilbertengineeringusa.com/products/snowman-large?variant=47573805203768</weblink>
             <material>Coro</material>
             <width>47&quot;</width>
             <height>94&quot;</height>
@@ -8396,27 +8396,27 @@ Good for:
         </model>
         <model>
             <id>258</id>
-            <name>Snowman V2 Matrix No Spinner</name>
+            <name>Snowman 2021 Matrix No Spinner 260 Node</name>
             <type>Coro</type>
-            <weblink>https://gilbertengineeringusa.com/</weblink>
+            <weblink>https://gilbertengineeringusa.com/products/basic-spinner-multiple-sizes?variant=20388765368384</weblink>
             <material>Coro</material>
             <width>40&quot;</width>
             <height>48&quot;</height>
             <thickness>10</thickness>
-            <pixelcount>220</pixelcount>
+            <pixelcount>260</pixelcount>
             <pixeldescription>Confirm on product page</pixeldescription>
             <pixelspacing>Confirm on product page</pixelspacing>
             <notes></notes>
             <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE Snowman Matrix No Spinner 260.xmodel</xmodellink>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE Snowman 2021 Matrix No Spinner 260 Node.xmodel</xmodellink>
             </wiring>
             <categoryid>41</categoryid>
         </model>
         <model>
             <id>257</id>
-            <name>Snowman V2 No Matrix No Spinner</name>
+            <name>Snowman 2021 No Matrix No Spinner 150 Node</name>
             <type>Coro</type>
-            <weblink>https://gilbertengineeringusa.com/</weblink>
+            <weblink>https://gilbertengineeringusa.com/products/basic-spinner-multiple-sizes?variant=20388765335616</weblink>
             <material>Coro</material>
             <width>40&quot;</width>
             <height>48&quot;</height>
@@ -8427,45 +8427,102 @@ Good for:
             <imagefile>https://github.com/GEUSA/Images/blob/main/Snowman%202021/1_Snowman%202021.jpg?raw=true</imagefile>
             <notes></notes>
             <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE Snowman - No Matrix No Spinner.xmodel</xmodellink>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE Snowman 2021 No Matrix No Spinner 150 Node.xmodel</xmodellink>
             </wiring>
             <categoryid>41</categoryid>
         </model>
         <model>
             <id>259</id>
-            <name>Snowman V2 Spinner No Matrix</name>
+            <name>Snowman 2021 Spinner No Matrix 263 Node</name>
             <type>Coro</type>
-            <weblink>https://gilbertengineeringusa.com/</weblink>
+            <weblink>https://gilbertengineeringusa.com/products/basic-spinner-multiple-sizes?variant=20388765466688</weblink>
             <material>Coro</material>
             <width>40&quot;</width>
             <height>48&quot;</height>
             <thickness>10</thickness>
-            <pixelcount>387</pixelcount>
+            <pixelcount>263</pixelcount>
             <pixeldescription>Confirm on product page</pixeldescription>
             <pixelspacing>Confirm on product page</pixelspacing>
             <imagefile>https://github.com/GEUSA/Images/blob/main/Snowman%202021/2_Snowman%202021.jpg?raw=true</imagefile>
             <notes></notes>
             <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE Snowman Spinner No Matrix.xmodel</xmodellink>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE Snowman 2021 Spinner No Matrix 263 Node.xmodel</xmodellink>
             </wiring>
             <categoryid>41</categoryid>
         </model>
         <model>
             <id>260</id>
-            <name>Snowman V2 With Matrix and Spinner</name>
+            <name>Snowman 2021 With Matrix and Spinner 373 Node</name>
             <type>Coro</type>
-            <weblink>https://gilbertengineeringusa.com/</weblink>
+            <weblink>https://gilbertengineeringusa.com/products/basic-spinner-multiple-sizes?variant=21664132399168</weblink>
             <material>Coro</material>
             <width>40&quot;</width>
             <height>48&quot;</height>
             <thickness>10</thickness>
-            <pixelcount>370</pixelcount>
+            <pixelcount>373</pixelcount>
             <pixeldescription>Confirm on product page</pixeldescription>
             <pixelspacing>Confirm on product page</pixelspacing>
             <imagefile>https://github.com/GEUSA/Images/blob/main/Snowman%202021/3_Snowman%202021.jpg?raw=true</imagefile>
             <notes></notes>
             <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE Snowman Matrix Spinner.xmodel</xmodellink>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE Snowman 2021 With Matrix and Spinner 373 Node.xmodel</xmodellink>
+            </wiring>
+            <categoryid>41</categoryid>
+        </model>
+        <model>
+            <id>783</id>
+            <name>Snowman 2021 Spinner No Matrix 300 Node (legacy)</name>
+            <type>Coro</type>
+            <weblink></weblink>
+            <material>Coro</material>
+            <width></width>
+            <height></height>
+            <thickness></thickness>
+            <pixelcount>300</pixelcount>
+            <pixeldescription>Counted from the xmodel</pixeldescription>
+            <pixelspacing></pixelspacing>
+            <imagefile></imagefile>
+            <notes>Earlier 2021 cut: 8-node spokes and an 18-hole mouth. Superseded by Snowman 2021 Spinner No Matrix 263 Node.</notes>
+            <wiring>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE Snowman 2021 Spinner No Matrix 300 Node Legacy.xmodel</xmodellink>
+            </wiring>
+            <categoryid>41</categoryid>
+        </model>
+        <model>
+            <id>784</id>
+            <name>Snowman 2020 Spinner No Matrix 270 Node (legacy)</name>
+            <type>Coro</type>
+            <weblink></weblink>
+            <material>Coro</material>
+            <width></width>
+            <height></height>
+            <thickness></thickness>
+            <pixelcount>270</pixelcount>
+            <pixeldescription>Counted from the xmodel</pixeldescription>
+            <pixelspacing></pixelspacing>
+            <imagefile></imagefile>
+            <notes>2020-era spinner saved by xLights 2018.29. No hat brim and no 3-finger arms. Geometry is unchanged since the May 2020 initial commit. 270 placed nodes; node numbers run to 344 with 74 unused numbers.</notes>
+            <wiring>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE Snowman 2020 Spinner No Matrix 270 Node Legacy.xmodel</xmodellink>
+            </wiring>
+            <categoryid>41</categoryid>
+        </model>
+        <model>
+            <id>785</id>
+            <name>Snowman 2020 With Matrix and Spinner 370 Node (legacy)</name>
+            <type>Coro</type>
+            <weblink></weblink>
+            <material>Coro</material>
+            <width></width>
+            <height></height>
+            <thickness></thickness>
+            <pixelcount>370</pixelcount>
+            <pixeldescription>Counted from the xmodel</pixeldescription>
+            <pixelspacing></pixelspacing>
+            <imagefile></imagefile>
+            <notes>Pre-2021 hat-matrix spinner with a 7x10 (70 node) hat matrix. Resaved in xLights 2021.38 on 2021-12-01. Not the Snowman 2021 10x11 matrix model (373 nodes).</notes>
+            <wiring>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE Snowman 2020 With Matrix and Spinner 370 Node Legacy.xmodel</xmodellink>
             </wiring>
             <categoryid>41</categoryid>
         </model>
