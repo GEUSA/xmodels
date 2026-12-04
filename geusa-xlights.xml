@@ -14464,6 +14464,25 @@ Optional wiring diagram available
             <categoryid>81</categoryid>
         </model>
         <model>
+            <id>786</id>
+            <name>Pink Flamingo</name>
+            <type>Coro</type>
+            <weblink>https://gilbertengineeringusa.com/products/pink-flamingo</weblink>
+            <material>Coro</material>
+            <width>25&quot;</width>
+            <height>43&quot;</height>
+            <thickness>10</thickness>
+            <pixelcount>170</pixelcount>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <pixelspacing></pixelspacing>
+            <imagefile>https://github.com/GEUSA/Images/blob/main/Pink%20Flamingo/1_Pink%20Flamingo.jpg?raw=true</imagefile>
+            <notes></notes>
+            <wiring>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE%20Christmas%20Flamingo.xmodel</xmodellink>
+            </wiring>
+            <categoryid>81</categoryid>
+        </model>
+        <model>
             <id>492</id>
             <name>Arch Peacock</name>
             <type>Coro</type>
