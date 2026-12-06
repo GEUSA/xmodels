@@ -16253,5 +16253,23 @@ Optional wiring diagram available
             </wiring>
             <categoryid>115</categoryid>
         </model>
+        <model>
+            <id>786</id>
+            <name>Magical Morphing Tree</name>
+            <type>Coro</type>
+            <weblink>https://gilbertengineeringusa.com/products/magical-morphing-tree</weblink>
+            <material>Coro</material>
+            <width>45.5&quot;</width>
+            <height>62.1&quot;</height>
+            <thickness>10</thickness>
+            <pixelcount>1997</pixelcount>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <pixelspacing></pixelspacing>
+            <notes>1997-node Magical Morphing Tree. Formerly named GE the Beast 1997 Tree in the show layout.</notes>
+            <wiring>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/Magical Morphing Tree.xmodel</xmodellink>
+            </wiring>
+            <categoryid>49</categoryid>
+        </model>
     </models>
 </modelinventory>
