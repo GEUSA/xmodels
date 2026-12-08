@@ -9508,20 +9508,20 @@ Good for:
         </model>
         <model>
             <id>301</id>
-            <name>Singing Xmas Tree</name>
+            <name>Singing Xmas Tree 46 Inch 217 Node</name>
             <type>Coro</type>
-            <weblink>https://gilbertengineeringusa.com/</weblink>
+            <weblink>https://gilbertengineeringusa.com/products/singing-xmas-tree</weblink>
             <material>Coro</material>
-            <width></width>
-            <height>47&quot;</height>
+            <width>45&quot;</width>
+            <height>46&quot;</height>
             <thickness>10</thickness>
             <pixelcount>217</pixelcount>
-            <pixeldescription>Confirm on product page</pixeldescription>
+            <pixeldescription>12mm bullet</pixeldescription>
             <pixelspacing>Confirm on product page</pixelspacing>
             <imagefile>https://github.com/GEUSA/Images/blob/main/Singing%20Xmas%20Trees/10_Singing%20Xmas%20Trees.jpg?raw=true</imagefile>
-            <notes></notes>
+            <notes>46-inch singing tree, 217 nodes (94 outline, 48 eyes, 75 mouth). Includes face definition, states, and phoneme mouth submodels. The optional 24-node bow is not part of this model.</notes>
             <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/Singing Xmas Tree.xmodel</xmodellink>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE%20Singing%20Tree%2046%20Inch%20217%20Node.xmodel</xmodellink>
             </wiring>
             <categoryid>49</categoryid>
         </model>
