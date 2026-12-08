@@ -9526,6 +9526,25 @@ Good for:
             <categoryid>49</categoryid>
         </model>
         <model>
+            <id>787</id>
+            <name>Singing Xmas Tree 46 Inch w Bow 241 Node</name>
+            <type>Coro</type>
+            <weblink>https://gilbertengineeringusa.com/products/singing-xmas-tree</weblink>
+            <material>Coro</material>
+            <width>45&quot;</width>
+            <height>46&quot;</height>
+            <thickness>10</thickness>
+            <pixelcount>241</pixelcount>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <pixelspacing>Confirm on product page</pixelspacing>
+            <imagefile>https://github.com/GEUSA/Images/blob/main/Singing%20Xmas%20Trees/10_Singing%20Xmas%20Trees.jpg?raw=true</imagefile>
+            <notes>46-inch singing tree with the optional 24-node bow, 241 nodes total. Same node order as the 217-node tree: nodes 1-143 are the same, the bow is nodes 144-167 (spliced in line at the tip), and nodes 168-241 are nodes 144-217 of the 217-node tree. Includes face definition, states (with a bow state), and submodels (with a Bow submodel).</notes>
+            <wiring>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE%20Singing%20Tree%2046%20Inch%20w%20Bow%20241%20Node.xmodel</xmodellink>
+            </wiring>
+            <categoryid>49</categoryid>
+        </model>
+        <model>
             <id>302</id>
             <name>Singing Xmas Tree 30 Inch</name>
             <type>Coro</type>
