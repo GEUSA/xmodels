@@ -3529,44 +3529,6 @@ Cut in half and Slit for shipping - come with backers
             <categoryid>27</categoryid>
         </model>
         <model>
-            <id>746</id>
-            <name>Gingerbread Man 36in</name>
-            <type>Coro</type>
-            <weblink>https://gilbertengineeringusa.com/products/gingerbread-man-36in</weblink>
-            <material>Coro</material>
-            <width>35.53&quot;</width>
-            <height>36&quot;</height>
-            <thickness>10</thickness>
-            <pixelcount>200</pixelcount>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <pixelspacing></pixelspacing>
-            <imagefile>https://github.com/GEUSA/Images/blob/main/Gingerbread%20Man%2036in/gingerbread-man-36in.png?raw=true</imagefile>
-            <notes>200-node 36&quot; Gingerbread Man. Data in at the bottom of the left foot. Submodels: Outline, Face, Eyes, Left/Right Eye, Mouth, Bow Tie, Bow Left/Right, Buttons, Button Top/Middle/Bottom, Wrist Icing, Ankle Icing, Left/Right Wrist, Left/Right Ankle, Left/Right Half; 44 states including wink, wave, button chase and bow twinkle.</notes>
-            <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/gingerbread-man-36-200.xmodel</xmodellink>
-            </wiring>
-            <categoryid>27</categoryid>
-        </model>
-        <model>
-            <id>747</id>
-            <name>Nutcracker Soldier 36in</name>
-            <type>Coro</type>
-            <weblink>https://gilbertengineeringusa.com/products/nutcracker-soldier-36in</weblink>
-            <material>Coro</material>
-            <width>17.68&quot;</width>
-            <height>36&quot;</height>
-            <thickness>10</thickness>
-            <pixelcount>200</pixelcount>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <pixelspacing></pixelspacing>
-            <imagefile>https://github.com/GEUSA/Images/blob/main/Nutcracker%20Soldier%2036in/nutcracker-soldier-36in.png?raw=true</imagefile>
-            <notes></notes>
-            <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/nutcracker-soldier-36-200.xmodel</xmodellink>
-            </wiring>
-            <categoryid>23</categoryid>
-        </model>
-        <model>
             <id>748</id>
             <name>Penguin with Scarf 36in</name>
             <type>Coro</type>
@@ -3584,44 +3546,6 @@ Cut in half and Slit for shipping - come with backers
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/penguin-scarf-36-200.xmodel</xmodellink>
             </wiring>
             <categoryid>23</categoryid>
-        </model>
-        <model>
-            <id>749</id>
-            <name>Christmas Ornament 36in</name>
-            <type>Coro</type>
-            <weblink>https://gilbertengineeringusa.com/products/christmas-ornament-36in</weblink>
-            <material>Coro</material>
-            <width>29.03&quot;</width>
-            <height>36&quot;</height>
-            <thickness>10</thickness>
-            <pixelcount>150</pixelcount>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <pixelspacing></pixelspacing>
-            <imagefile>https://github.com/GEUSA/Images/blob/main/Christmas%20Ornament%2036in/christmas-ornament-36in.png?raw=true</imagefile>
-            <notes></notes>
-            <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/christmas-ornament-36-150.xmodel</xmodellink>
-            </wiring>
-            <categoryid>37</categoryid>
-        </model>
-        <model>
-            <id>750</id>
-            <name>Christmas Present 36in</name>
-            <type>Coro</type>
-            <weblink>https://gilbertengineeringusa.com/products/christmas-present-36in</weblink>
-            <material>Coro</material>
-            <width>30.79&quot;</width>
-            <height>36&quot;</height>
-            <thickness>10</thickness>
-            <pixelcount>200</pixelcount>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <pixelspacing></pixelspacing>
-            <imagefile>https://github.com/GEUSA/Images/blob/main/Christmas%20Present%2036in/christmas-present-36in.png?raw=true</imagefile>
-            <notes></notes>
-            <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/christmas-present-36-200.xmodel</xmodellink>
-            </wiring>
-            <categoryid>38</categoryid>
         </model>
         <model>
             <id>751</id>
@@ -3679,25 +3603,6 @@ Cut in half and Slit for shipping - come with backers
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/christmas-angel-36-200.xmodel</xmodellink>
             </wiring>
             <categoryid>5</categoryid>
-        </model>
-        <model>
-            <id>754</id>
-            <name>Christmas Stocking 36in</name>
-            <type>Coro</type>
-            <weblink>https://gilbertengineeringusa.com/products/christmas-stocking-36in</weblink>
-            <material>Coro</material>
-            <width>24.4&quot;</width>
-            <height>36&quot;</height>
-            <thickness>10</thickness>
-            <pixelcount>200</pixelcount>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <pixelspacing></pixelspacing>
-            <imagefile>https://github.com/GEUSA/Images/blob/main/Christmas%20Stocking%2036in/christmas-stocking-36in.png?raw=true</imagefile>
-            <notes></notes>
-            <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/christmas-stocking-36-200.xmodel</xmodellink>
-            </wiring>
-            <categoryid>39</categoryid>
         </model>
         <model>
             <id>755</id>
