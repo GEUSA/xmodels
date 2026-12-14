@@ -6975,6 +6975,27 @@ Slit for shipping - this will be oversize and additional shipping will be invoic
             <categoryid>39</categoryid>
         </model>
         <model>
+            <name>Santa Scroll Small 4 Ft</name>
+            <id>788</id>
+            <notes></notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>39</width>
+            <height>44</height>
+            <pixelCount>1050</pixelCount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription></pixeldescription>
+            <weblink>https://gilbertengineeringusa.com/products/santas-scroll</weblink>
+            <imagefile></imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE Santas Scroll 4 Foot.xmodel</xmodellink>
+            </wiring>
+            <categoryid>39</categoryid>
+        </model>
+        <model>
             <id>100</id>
             <name>Santa Sleigh 1</name>
             <type>Coro</type>
