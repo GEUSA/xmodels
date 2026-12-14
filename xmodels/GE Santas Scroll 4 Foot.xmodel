@@ -9,7 +9,7 @@ name="GE Santas Scroll 4 Foot" parm1="325" parm2="500" Depth="1" StringType="RGB
   <Aliases/>
   <ControllerConnection/>
 </subModel>
-<subModel name="Bottom Matrix" layout="horizontal" type="ranges" bufferstyle="Default" line0="962-939,463" line1="464,915-938" line2="914-891,465" line3="466,867-890" line4="866-843,467" line5="468,819-842" line6="818-795,469" line7="470,771-794" line8="770-747,471" line9="472,723-746" line10="722-699,473" line11="474,675-698" line12="674-651,475" line13="476,627-650" line14="626-603,477" line15="478,579-602" line16="578-555,479" line17="480,531-554" line18="530-507,481" line19="482-506">
+<subModel name="Lower Matrix" layout="horizontal" type="ranges" bufferstyle="Default" line0="463,962-939" line1="464,915-938" line2="465,914-891" line3="466,867-890" line4="467,866-843" line5="468,819-842" line6="469,818-795" line7="470,771-794" line8="471,770-747" line9="472,723-746" line10="473,722-699" line11="474,675-698" line12="475,674-651" line13="476,627-650" line14="477,626-603" line15="478,579-602" line16="479,578-555" line17="480,531-554" line18="481,530-507" line19="482-506">
   <Aliases/>
   <ControllerConnection/>
 </subModel>
