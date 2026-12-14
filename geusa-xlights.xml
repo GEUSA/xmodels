@@ -16293,5 +16293,26 @@ Optional wiring diagram available
             </wiring>
             <categoryid>115</categoryid>
         </model>
+        <model>
+            <name>Jingle Box 46 In</name>
+            <id>789</id>
+            <notes></notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46</width>
+            <height>46</height>
+            <pixelCount>1250</pixelCount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription></pixeldescription>
+            <weblink></weblink>
+            <imagefile></imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Jingle Box 46In 1250 Nodes.xmodel</xmodellink>
+            </wiring>
+            <categoryid>90</categoryid>
+        </model>
     </models>
 </modelinventory>
