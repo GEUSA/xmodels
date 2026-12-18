@@ -16219,5 +16219,26 @@ Optional wiring diagram available
             </wiring>
             <categoryid>90</categoryid>
         </model>
+        <model>
+            <name>Naughty or Nice Meter V7 2000</name>
+            <id>790</id>
+            <notes>7 strings. Single 4x8 coro sheet.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness></thickness>
+            <width>93.88&quot;</width>
+            <height>46.22&quot;</height>
+            <pixelCount>2000</pixelCount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription></pixeldescription>
+            <weblink></weblink>
+            <imagefile></imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Naughty or Nice Meter V7 2000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>40</categoryid>
+        </model>
     </models>
 </modelinventory>
