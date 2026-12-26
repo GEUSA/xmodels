@@ -16240,5 +16240,49 @@ Optional wiring diagram available
             </wiring>
             <categoryid>40</categoryid>
         </model>
+        <model>
+            <name>Enchanted Wishes 46 In</name>
+            <id>791</id>
+            <notes>Royal snowflake around a golden star. 500 nodes on 5 strings of 100, 32 submodels.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>39.88&quot;</width>
+            <height>46&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink></weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/enchanted-wishes-46in-1-white.jpg</imagefile>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/enchanted-wishes-46in-3-lit.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/enchanted-wishes-46in-5-wiring-back.jpg</imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Enchanted Wishes-46in-500N.xmodel</xmodellink>
+            </wiring>
+            <categoryid>106</categoryid>
+        </model>
+        <model>
+            <name>Enchanted Wishes 36 In</name>
+            <id>792</id>
+            <notes>Royal snowflake around a golden star. 500 nodes on 5 strings of 100, 32 submodels.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>31.21&quot;</width>
+            <height>36&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink></weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/enchanted-wishes-46in-1-white.jpg</imagefile>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/enchanted-wishes-46in-3-lit.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/enchanted-wishes-36in-5-wiring-back.jpg</imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Enchanted Wishes-36in-500N.xmodel</xmodellink>
+            </wiring>
+            <categoryid>103</categoryid>
+        </model>
     </models>
 </modelinventory>
