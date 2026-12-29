@@ -16284,5 +16284,2861 @@ Optional wiring diagram available
             </wiring>
             <categoryid>103</categoryid>
         </model>
+        <model>
+            <name>Sweetie Cakes V1 46 In</name>
+            <id>793</id>
+            <notes>Valentine pixel prop. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.74&quot;</width>
+            <height>45.71&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/sweetie-cakes-v1-46-in-valentine-cupcake-pixel-prop-300-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Sweetie-Cakes-V1-01-printed-front-hero.png?v=1798392489</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Sweetie-Cakes-V1-46in-300.xmodel</xmodellink>
+            </wiring>
+            <categoryid>115</categoryid>
+        </model>
+        <model>
+            <name>Love Letters Mailbox V1 46 In</name>
+            <id>794</id>
+            <notes>Valentine pixel prop. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.45&quot;</width>
+            <height>45.56&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/love-letters-mailbox-v1-46-in-valentine-mailbox-pixel-prop-300-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Love-Letters-Mailbox-V1-01-printed-front-hero.png?v=1798392574</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Love-Letters-Mailbox-V1-46in-300.xmodel</xmodellink>
+            </wiring>
+            <categoryid>115</categoryid>
+        </model>
+        <model>
+            <name>Lovebug V1 46 In</name>
+            <id>795</id>
+            <notes>Valentine pixel prop. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.13&quot;</width>
+            <height>45.51&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/lovebug-v1-23-13-w-45-51-h-valentine-ladybug-pixel-prop-300-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-printed-front-hero.png?v=1798392597</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Lovebug-V1-46in-300.xmodel</xmodellink>
+            </wiring>
+            <categoryid>115</categoryid>
+        </model>
+        <model>
+            <name>Love Is in the Air V2 46 In</name>
+            <id>796</id>
+            <notes>Valentine pixel prop. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.58&quot;</width>
+            <height>44.73&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/love-is-in-the-air-v2-46-in-valentine-heart-hot-air-balloon-pixel-prop-300-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Love-Is-In-The-Air-V2-01-printed-front-hero.png?v=1798392917</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Love-Is-In-The-Air-V2-45in-300.xmodel</xmodellink>
+            </wiring>
+            <categoryid>115</categoryid>
+        </model>
+        <model>
+            <name>Penguin Hugs V4 46 In</name>
+            <id>797</id>
+            <notes>Valentine pixel prop. 325 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.47&quot;</width>
+            <height>45.13&quot;</height>
+            <pixelcount>325</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/penguin-hugs-v4-22-47-w-45-13-h-valentine-talking-penguin-pixel-prop-325-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-printed-front-hero_8992a9d8-c8b5-4c6e-99f0-e1fbae17918c.png?v=1798393702</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Penguin-Hugs-V4-45in-325.xmodel</xmodellink>
+            </wiring>
+            <categoryid>115</categoryid>
+        </model>
+        <model>
+            <name>Valentine Gnome V2 46 In</name>
+            <id>798</id>
+            <notes>Valentine pixel prop. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.06&quot;</width>
+            <height>45.64&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/valentine-gnome-v2-22-06-w-45-64-h-valentine-gnome-pixel-prop-300-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-printed-front-hero_66a3e811-f1f1-4d39-9f54-18c90d7e843b.png?v=1798394641</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Valentine-Gnome-V2-46in-300.xmodel</xmodellink>
+            </wiring>
+            <categoryid>115</categoryid>
+        </model>
+        <model>
+            <name>Sweet Talk V3 46 In</name>
+            <id>799</id>
+            <notes>Valentine pixel prop. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>20.82&quot;</width>
+            <height>45.81&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/sweet-talk-v3-20-82-w-45-81-h-valentine-conversation-hearts-pixel-prop-300-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-printed-front-hero_caaf477f-2aed-487f-be28-b648cc48f174.png?v=1798395760</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Sweet-Talk-V3-46in-300.xmodel</xmodellink>
+            </wiring>
+            <categoryid>115</categoryid>
+        </model>
+        <model>
+            <name>Love Spots V1 46 In</name>
+            <id>800</id>
+            <notes>Valentine pixel prop. 325 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.24&quot;</width>
+            <height>46.09&quot;</height>
+            <pixelcount>325</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/love-spots</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-printed-front-hero_1508a5ec-e364-4dec-9f54-48253695c9ad.png?v=1798401635</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Love-Spots-V1-46in-325.xmodel</xmodellink>
+            </wiring>
+            <categoryid>115</categoryid>
+        </model>
+        <model>
+            <name>Stinkin' Cute V1 46 In</name>
+            <id>801</id>
+            <notes>Valentine pixel prop. 350 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>20.84&quot;</width>
+            <height>45.63&quot;</height>
+            <pixelcount>350</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/stinkin-cute</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-printed-front-hero_deb6e2e3-bba3-44f0-8ef6-65beecf0d0c2.png?v=1798402762</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Stinkin-Cute-V1-46in-350.xmodel</xmodellink>
+            </wiring>
+            <categoryid>115</categoryid>
+        </model>
+        <model>
+            <name>Cupid's Arrow V4 46 In</name>
+            <id>802</id>
+            <notes>Valentine pixel prop. 400 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.64&quot;</width>
+            <height>45.49&quot;</height>
+            <pixelcount>400</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/cupids-arrow</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-printed-front-hero_84acb29b-cd01-4d53-911c-ce3048be5319.png?v=1798403474</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Cupids-Arrow-V4-46in-400.xmodel</xmodellink>
+            </wiring>
+            <categoryid>115</categoryid>
+        </model>
+        <model>
+            <name>Prince Charming V1 46 In</name>
+            <id>803</id>
+            <notes>Valentine pixel prop. 350 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.49&quot;</width>
+            <height>45.60&quot;</height>
+            <pixelcount>350</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/prince-charming</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-printed-front-hero_82bc995a-9b17-4e2b-8687-fd67be4dd8dd.png?v=1798403797</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Prince-Charming-V1-46in-350.xmodel</xmodellink>
+            </wiring>
+            <categoryid>115</categoryid>
+        </model>
+        <model>
+            <name>Love Bot V1 46 In</name>
+            <id>804</id>
+            <notes>Valentine pixel prop. 350 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.67&quot;</width>
+            <height>45.28&quot;</height>
+            <pixelcount>350</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/love-bot</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-printed-front-hero_5c88b05e-06c6-4b30-bae2-97d59024ddf7.png?v=1798406466</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Love-Bot-V1-46in-350.xmodel</xmodellink>
+            </wiring>
+            <categoryid>115</categoryid>
+        </model>
+        <model>
+            <name>Alpine Lace 24 In</name>
+            <id>805</id>
+            <notes>24 inch snowflake. 250 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>24.00&quot;</width>
+            <height>24.00&quot;</height>
+            <pixelcount>250</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/alpine-lace</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/alpine-lace-snowy-twilight-house.jpg?v=1798503380</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Alpine Lace 24 250.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Hex Frost 24 In</name>
+            <id>806</id>
+            <notes>24 inch snowflake. 250 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>20.98&quot;</width>
+            <height>24.00&quot;</height>
+            <pixelcount>250</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/hex-frost</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/hex-frost-snowy-twilight-house.jpg?v=1798503380</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Hex Frost 24 250.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Polar Burst 24 In</name>
+            <id>807</id>
+            <notes>24 inch snowflake. 250 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>21.53&quot;</width>
+            <height>24.00&quot;</height>
+            <pixelcount>250</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/polar-burst</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/polar-burst-snowy-twilight-house.jpg?v=1798503380</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Polar Burst 24 250.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Arctic Pine 24 In</name>
+            <id>808</id>
+            <notes>24 inch snowflake. 250 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>21.35&quot;</width>
+            <height>24.00&quot;</height>
+            <pixelcount>250</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/arctic-pine</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/arctic-pine-snowy-twilight-house.jpg?v=1798503380</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Arctic Pine 24 250.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Diamond Ice 24 In</name>
+            <id>809</id>
+            <notes>24 inch snowflake. 250 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>24.00&quot;</width>
+            <height>24.00&quot;</height>
+            <pixelcount>250</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/diamond-ice</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/diamond-ice-snowy-twilight-house.jpg?v=1798503381</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Diamond Ice 24 250.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Winter Bloom V2 24 In</name>
+            <id>810</id>
+            <notes>24 inch snowflake. 250 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.08&quot;</width>
+            <height>24.00&quot;</height>
+            <pixelcount>250</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/winter-bloom</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/winter-bloom-snowy-twilight-house.jpg?v=1798503381</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Winter Bloom V2 24 250.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Snowflake Studies 21 Elk Horn 24 In</name>
+            <id>811</id>
+            <notes>24 inch Snowflake Studies design. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>21.88&quot;</width>
+            <height>23.80&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-snowflake-studies-21-24-24in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-snowflake-studies-21-24-24in-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Snowflake Studies 21-Elk-Horn-24in.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Snowflake Studies 22 Snow Lantern 24 In</name>
+            <id>812</id>
+            <notes>24 inch Snowflake Studies design. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.80&quot;</width>
+            <height>22.91&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-snowflake-studies-21-24-24in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-snowflake-studies-21-24-24in-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Snowflake Studies 22-Snow-Lantern-24in.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Snowflake Studies 23 Cathedral 24 In</name>
+            <id>813</id>
+            <notes>24 inch Snowflake Studies design. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.80&quot;</width>
+            <height>20.82&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-snowflake-studies-21-24-24in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-snowflake-studies-21-24-24in-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Snowflake Studies 23-Cathedral-24in.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Snowflake Studies 24 Winter Lace 24 In</name>
+            <id>814</id>
+            <notes>24 inch Snowflake Studies design. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.24&quot;</width>
+            <height>23.80&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-snowflake-studies-21-24-24in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-snowflake-studies-21-24-24in-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Snowflake Studies 24-Winter-Lace-24in.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Encore HD 46</name>
+            <id>815</id>
+            <notes>High-density double-rim spinner. 2,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>2000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/encore-hd-46</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/encore-hd-46-01-hero-lit-showcase.png?v=1798416703</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Encore-HD-46-2000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>79</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Autism Puzzle</name>
+            <id>816</id>
+            <notes>Awareness ribbon, Autism Puzzle theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 01-Autism-Puzzle.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Autism Infinity</name>
+            <id>817</id>
+            <notes>Awareness ribbon, Autism Infinity theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 02-Autism-Infinity.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Down Syndrome</name>
+            <id>818</id>
+            <notes>Awareness ribbon, Down Syndrome theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 03-Down-Syndrome.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Suicide Prevention</name>
+            <id>819</id>
+            <notes>Awareness ribbon, Suicide Prevention theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 04-Suicide-Prevention.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Childhood Cancer</name>
+            <id>820</id>
+            <notes>Awareness ribbon, Childhood Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 05-Childhood-Cancer.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Alzheimer's</name>
+            <id>821</id>
+            <notes>Awareness ribbon, Alzheimer's theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 06-Alzheimers.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Leukemia</name>
+            <id>822</id>
+            <notes>Awareness ribbon, Leukemia theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 07-Leukemia.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Military Support</name>
+            <id>823</id>
+            <notes>Awareness ribbon, Military Support theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 08-Military-Support.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - First Responders</name>
+            <id>824</id>
+            <notes>Awareness ribbon, First Responders theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 09-First-Responders.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - All Cancers</name>
+            <id>825</id>
+            <notes>Awareness ribbon, All Cancers theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 10-All-cancers.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Breast Cancer</name>
+            <id>826</id>
+            <notes>Awareness ribbon, Breast Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 11-Breast.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Inflammatory Breast Cancer</name>
+            <id>827</id>
+            <notes>Awareness ribbon, Inflammatory Breast Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 12-Inflammatory-breast.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Metastatic Breast Cancer</name>
+            <id>828</id>
+            <notes>Awareness ribbon, Metastatic Breast Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 13-Metastatic-breast.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Male Breast Cancer</name>
+            <id>829</id>
+            <notes>Awareness ribbon, Male Breast Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 14-Male-breast.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Hereditary Breast &amp; Ovarian</name>
+            <id>830</id>
+            <notes>Awareness ribbon, Hereditary Breast &amp; Ovarian theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 15-Hereditary-breast-ovarian.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Cervical Cancer</name>
+            <id>831</id>
+            <notes>Awareness ribbon, Cervical Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 16-Cervical.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Ovarian Cancer</name>
+            <id>832</id>
+            <notes>Awareness ribbon, Ovarian Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 17-Ovarian.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Uterine Cancer</name>
+            <id>833</id>
+            <notes>Awareness ribbon, Uterine Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 18-Uterine.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Gynecologic Cancer</name>
+            <id>834</id>
+            <notes>Awareness ribbon, Gynecologic Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 19-Gynecologic.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Esophageal Cancer</name>
+            <id>835</id>
+            <notes>Awareness ribbon, Esophageal Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 20-Esophageal.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Testicular Cancer</name>
+            <id>836</id>
+            <notes>Awareness ribbon, Testicular Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 21-Testicular.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Colorectal Cancer</name>
+            <id>837</id>
+            <notes>Awareness ribbon, Colorectal Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 22-Colorectal.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Prostate Cancer</name>
+            <id>838</id>
+            <notes>Awareness ribbon, Prostate Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 23-Prostate.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Pancreatic Cancer</name>
+            <id>839</id>
+            <notes>Awareness ribbon, Pancreatic Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 24-Pancreatic.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Lung Cancer</name>
+            <id>840</id>
+            <notes>Awareness ribbon, Lung Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 25-Lung.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Brain Cancer</name>
+            <id>841</id>
+            <notes>Awareness ribbon, Brain Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 26-Brain.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Melanoma</name>
+            <id>842</id>
+            <notes>Awareness ribbon, Melanoma theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 27-Melanoma.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Liver Cancer</name>
+            <id>843</id>
+            <notes>Awareness ribbon, Liver Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 28-Liver.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Kidney Cancer</name>
+            <id>844</id>
+            <notes>Awareness ribbon, Kidney Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 29-Kidney.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Appendix Cancer</name>
+            <id>845</id>
+            <notes>Awareness ribbon, Appendix Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 30-Appendix.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Bladder Cancer</name>
+            <id>846</id>
+            <notes>Awareness ribbon, Bladder Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 31-Bladder.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Gallbladder &amp; Bile Duct</name>
+            <id>847</id>
+            <notes>Awareness ribbon, Gallbladder &amp; Bile Duct theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 32-Gallbladder-bile-duct.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Stomach Cancer</name>
+            <id>848</id>
+            <notes>Awareness ribbon, Stomach Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 33-Stomach.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Blood Cancers</name>
+            <id>849</id>
+            <notes>Awareness ribbon, Blood Cancers theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 34-Blood-cancers.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Multiple Myeloma</name>
+            <id>850</id>
+            <notes>Awareness ribbon, Multiple Myeloma theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 35-Multiple-myeloma.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Hodgkin Lymphoma</name>
+            <id>851</id>
+            <notes>Awareness ribbon, Hodgkin Lymphoma theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 36-Hodgkin-lymphoma.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Non-Hodgkin Lymphoma</name>
+            <id>852</id>
+            <notes>Awareness ribbon, Non-Hodgkin Lymphoma theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 37-Non-Hodgkin-lymphoma.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Bone &amp; Sarcoma</name>
+            <id>853</id>
+            <notes>Awareness ribbon, Bone &amp; Sarcoma theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 38-Bone-sarcoma.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Thyroid Cancer</name>
+            <id>854</id>
+            <notes>Awareness ribbon, Thyroid Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 39-Thyroid.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Oral, Head &amp; Neck Cancer</name>
+            <id>855</id>
+            <notes>Awareness ribbon, Oral, Head &amp; Neck Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 40-Oral-head-neck.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Anal Cancer</name>
+            <id>856</id>
+            <notes>Awareness ribbon, Anal Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 41-Anal.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Neuroendocrine</name>
+            <id>857</id>
+            <notes>Awareness ribbon, Neuroendocrine theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 42-Neuroendocrine.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Squamous Cell Skin Cancer</name>
+            <id>858</id>
+            <notes>Awareness ribbon, Squamous Cell Skin Cancer theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 43-Squamous-cell-skin.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Myeloproliferative</name>
+            <id>859</id>
+            <notes>Awareness ribbon, Myeloproliferative theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 44-Myeloproliferative.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Twisted Hope 47 In - Thyroid Alternative</name>
+            <id>860</id>
+            <notes>Awareness ribbon, Thyroid Alternative theme. 500 nodes. All 45 Twisted Hope themes share the same node layout and differ only in their state definitions.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.88&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-hope</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/01-hero-collection.jpg?v=1798435713</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Hope 45-Thyroid-alternative.xmodel</xmodellink>
+            </wiring>
+            <categoryid>93</categoryid>
+        </model>
+        <model>
+            <name>Dragon Slayer 84 In</name>
+            <id>861</id>
+            <notes>84 inch modular snowflake, hub + 10 arms. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>84.00&quot;</width>
+            <height>79.89&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/dragon-slayer-84</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ds84-01-lit.jpg?v=1798299165</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Dragon-Slayer-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Dragon Slayer 84 In Hub 250</name>
+            <id>862</id>
+            <notes>Standalone 250-node hub for Dragon Slayer 84.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>250</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/dragon-slayer-84</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ds84-01-lit.jpg?v=1798299165</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Dragon-Hub-250.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Crystal Spire 84 In</name>
+            <id>863</id>
+            <notes>84 inch modular snowflake, hub + 10 arms. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>84.00&quot;</width>
+            <height>79.89&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/crystal-spire-84</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/crystal-spire-84-snowy-twilight-house.jpg?v=1798503379</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Crystal-Spire-V1.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Crystal Spire 84 In Hub 250</name>
+            <id>864</id>
+            <notes>Standalone 250-node hub for Crystal Spire 84.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>250</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/crystal-spire-84</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/crystal-spire-84-snowy-twilight-house.jpg?v=1798503379</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Crystal-Spire-Hub-250.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 05 Dragonsword</name>
+            <id>865</id>
+            <notes>Modular Flakes 84 Dragon Slayer Series kit. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>84.00&quot;</width>
+            <height>79.89&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-dragon-slayer-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-dragon-slayer-series-snowy-twilight-house.jpg?v=1798503379</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/05-Dragonsword-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 06 Rune Reaver</name>
+            <id>866</id>
+            <notes>Modular Flakes 84 Dragon Slayer Series kit. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>84.00&quot;</width>
+            <height>79.89&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-dragon-slayer-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-dragon-slayer-series-snowy-twilight-house.jpg?v=1798503379</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/06-Rune-Reaver-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 07 Dragon Wings</name>
+            <id>867</id>
+            <notes>Modular Flakes 84 Dragon Slayer Series kit. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>84.00&quot;</width>
+            <height>79.89&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-dragon-slayer-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-dragon-slayer-series-snowy-twilight-house.jpg?v=1798503379</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/07-Dragon-Wings-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 08 Royal Guard</name>
+            <id>868</id>
+            <notes>Modular Flakes 84 Dragon Slayer Series kit. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>84.00&quot;</width>
+            <height>79.89&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-dragon-slayer-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-dragon-slayer-series-snowy-twilight-house.jpg?v=1798503379</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/08-Royal-Guard-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 Dragon Slayer Hub 250</name>
+            <id>869</id>
+            <notes>Shared 250-node hub for the Modular Flakes 84 Dragon Slayer Series.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>250</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-dragon-slayer-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-dragon-slayer-series-snowy-twilight-house.jpg?v=1798503379</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Dragon-Slayer-Hub-250.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 01 Original Spire</name>
+            <id>870</id>
+            <notes>Modular Flakes 84 Crystal Spire Series kit. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>84.00&quot;</width>
+            <height>79.89&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-crystal-spire-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-crystal-spire-series-snowy-twilight-house.jpg?v=1798503380</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/01-Original-Spire-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 02 Frozen Diamond</name>
+            <id>871</id>
+            <notes>Modular Flakes 84 Crystal Spire Series kit. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>84.00&quot;</width>
+            <height>79.89&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-crystal-spire-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-crystal-spire-series-snowy-twilight-house.jpg?v=1798503380</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/02-Frozen-Diamond-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 03 Arctic Trident</name>
+            <id>872</id>
+            <notes>Modular Flakes 84 Crystal Spire Series kit. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>84.00&quot;</width>
+            <height>79.89&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-crystal-spire-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-crystal-spire-series-snowy-twilight-house.jpg?v=1798503380</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/03-Arctic-Trident-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 04 Frost Fern</name>
+            <id>873</id>
+            <notes>Modular Flakes 84 Crystal Spire Series kit. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>84.00&quot;</width>
+            <height>79.89&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-crystal-spire-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-crystal-spire-series-snowy-twilight-house.jpg?v=1798503380</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/04-Frost-Fern-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 Crystal Spire Hub 250</name>
+            <id>874</id>
+            <notes>Shared 250-node hub for the Modular Flakes 84 Crystal Spire Series.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>250</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-crystal-spire-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-crystal-spire-series-snowy-twilight-house.jpg?v=1798503380</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Modular-Flakes-Crystal-Spire-Hub-250.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 09 Nightwing</name>
+            <id>875</id>
+            <notes>Modular Flakes 84 Seasonal Series kit. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-seasonal-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-seasonal-series-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/09-Nightwing-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 10 Web Weaver</name>
+            <id>876</id>
+            <notes>Modular Flakes 84 Seasonal Series kit. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-seasonal-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-seasonal-series-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/10-Web-Weaver-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 11 Frost Fork</name>
+            <id>877</id>
+            <notes>Modular Flakes 84 Seasonal Series kit. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-seasonal-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-seasonal-series-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/11-Frost-Fork-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 12 Evergreen</name>
+            <id>878</id>
+            <notes>Modular Flakes 84 Seasonal Series kit. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-seasonal-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-seasonal-series-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/12-Evergreen-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 13 Jack-o-Lantern</name>
+            <id>879</id>
+            <notes>Modular Flakes 84 Seasonal Series kit. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-seasonal-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-seasonal-series-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/13-Jack-o-Lantern-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 14 Ghost</name>
+            <id>880</id>
+            <notes>Modular Flakes 84 Seasonal Series kit. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-seasonal-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-seasonal-series-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/14-Ghost-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 15 North Star</name>
+            <id>881</id>
+            <notes>Modular Flakes 84 Seasonal Series kit. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-seasonal-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-seasonal-series-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/15-North-Star-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 16 Jingle Bells</name>
+            <id>882</id>
+            <notes>Modular Flakes 84 Seasonal Series kit. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-seasonal-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-seasonal-series-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/16-Jingle-Bells-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Modular Flakes 84 Seasonal Hub 250</name>
+            <id>883</id>
+            <notes>Shared 250-node hub for the Modular Flakes 84 Seasonal Series.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>250</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-modular-flakes-84-seasonal-series</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-modular-flakes-84-seasonal-series-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Seasonal-Hub-250.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar Arch 24 In</name>
+            <id>884</id>
+            <notes>Twisted Sugar candy arch. 100 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>100</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-arch-24-48-72-pixel-prop-100-200-600-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-arch-01-white-coro-black-holes.png?v=1798390876</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Arch 24in 100.xmodel</xmodellink>
+            </wiring>
+            <categoryid>6</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar Arch 48 In</name>
+            <id>885</id>
+            <notes>Twisted Sugar candy arch. 200 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-arch-24-48-72-pixel-prop-100-200-600-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-arch-01-white-coro-black-holes.png?v=1798390876</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Arch 48in 200.xmodel</xmodellink>
+            </wiring>
+            <categoryid>6</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar Arch 48 In Modular</name>
+            <id>886</id>
+            <notes>Twisted Sugar candy arch. 200 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-arch-24-48-72-pixel-prop-100-200-600-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-arch-01-white-coro-black-holes.png?v=1798390876</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Arch 48in 200 Modular.xmodel</xmodellink>
+            </wiring>
+            <categoryid>6</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar Arch 72 In</name>
+            <id>887</id>
+            <notes>Twisted Sugar candy arch. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-arch-24-48-72-pixel-prop-100-200-600-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-arch-01-white-coro-black-holes.png?v=1798390876</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Arch 72in 600.xmodel</xmodellink>
+            </wiring>
+            <categoryid>6</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar Arch 72 In Modular</name>
+            <id>888</id>
+            <notes>Twisted Sugar candy arch. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-arch-24-48-72-pixel-prop-100-200-600-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-arch-01-white-coro-black-holes.png?v=1798390876</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Arch 72in 600 Modular.xmodel</xmodellink>
+            </wiring>
+            <categoryid>6</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar Candy Cane 2 Ft Left Hook</name>
+            <id>889</id>
+            <notes>Twisted Sugar candy cane, left hook. 100 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>23&quot;</height>
+            <pixelcount>100</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-candy-cane-2-ft-3-ft-5-ft-pixel-prop-100-200-300-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-candy-cane-01-white-coro-black-holes.png?v=1798390932</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Candy Cane 2ft 100 Left.xmodel</xmodellink>
+            </wiring>
+            <categoryid>19</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar Candy Cane 2 Ft Right Hook</name>
+            <id>890</id>
+            <notes>Twisted Sugar candy cane, right hook. 100 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>23&quot;</height>
+            <pixelcount>100</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-candy-cane-2-ft-3-ft-5-ft-pixel-prop-100-200-300-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-candy-cane-01-white-coro-black-holes.png?v=1798390932</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Candy Cane 2ft 100 Right.xmodel</xmodellink>
+            </wiring>
+            <categoryid>19</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar Candy Cane 3 Ft Left Hook</name>
+            <id>891</id>
+            <notes>Twisted Sugar candy cane, left hook. 200 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>36&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-candy-cane-2-ft-3-ft-5-ft-pixel-prop-100-200-300-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-candy-cane-01-white-coro-black-holes.png?v=1798390932</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Candy Cane 3ft 200 Left.xmodel</xmodellink>
+            </wiring>
+            <categoryid>19</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar Candy Cane 3 Ft Right Hook</name>
+            <id>892</id>
+            <notes>Twisted Sugar candy cane, right hook. 200 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>36&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-candy-cane-2-ft-3-ft-5-ft-pixel-prop-100-200-300-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-candy-cane-01-white-coro-black-holes.png?v=1798390932</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Candy Cane 3ft 200 Right.xmodel</xmodellink>
+            </wiring>
+            <categoryid>19</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar Candy Cane 5 Ft Left Hook</name>
+            <id>893</id>
+            <notes>Twisted Sugar candy cane, left hook. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>60&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-candy-cane-2-ft-3-ft-5-ft-pixel-prop-100-200-300-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-candy-cane-01-white-coro-black-holes.png?v=1798390932</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Candy Cane 5ft 300 Left.xmodel</xmodellink>
+            </wiring>
+            <categoryid>19</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar Candy Cane 5 Ft Right Hook</name>
+            <id>894</id>
+            <notes>Twisted Sugar candy cane, right hook. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>60&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-candy-cane-2-ft-3-ft-5-ft-pixel-prop-100-200-300-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-candy-cane-01-white-coro-black-holes.png?v=1798390932</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Candy Cane 5ft 300 Right.xmodel</xmodellink>
+            </wiring>
+            <categoryid>19</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar North Pole V13 8000</name>
+            <id>895</id>
+            <notes>Combined 8,000-node model of the Twisted Sugar North Pole.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>180.00&quot;</width>
+            <height>360.00&quot;</height>
+            <pixelcount>8000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-north-pole-v13-8000</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/np13-00-hero-lit.jpg?v=1798246736</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Twisted-Sugar-North-Pole-V13-8000-COMBINED.xmodel</xmodellink>
+            </wiring>
+            <categoryid>19</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar Candies Wrapped Peppermint 150</name>
+            <id>896</id>
+            <notes>Twisted Sugar Collection candy. 150 nodes. Same model for all 7 colorways.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.3&quot;</width>
+            <height>11.9&quot;</height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-collection-candies</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-collection-candies-station4-hero.png?v=1797897533</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Candies Wrapped Peppermint 150.xmodel</xmodellink>
+            </wiring>
+            <categoryid>83</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar Candies Wrapped Spearmint 150</name>
+            <id>897</id>
+            <notes>Twisted Sugar Collection candy. 150 nodes. Same model for all 7 colorways.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.9&quot;</width>
+            <height>10.8&quot;</height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-collection-candies</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-collection-candies-station4-hero.png?v=1797897533</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Candies Wrapped Spearmint 150.xmodel</xmodellink>
+            </wiring>
+            <categoryid>83</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar Candies Peppermint Spinner 150</name>
+            <id>898</id>
+            <notes>Twisted Sugar Collection candy. 150 nodes. Same model for all 7 colorways.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>17.1&quot;</width>
+            <height>17.1&quot;</height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-collection-candies</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-collection-candies-station4-hero.png?v=1797897533</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Candies Peppermint Spinner 150.xmodel</xmodellink>
+            </wiring>
+            <categoryid>83</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar Candies Gumdrop 100</name>
+            <id>899</id>
+            <notes>Twisted Sugar Collection candy. 100 nodes. Same model for all 7 colorways.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>13.5&quot;</width>
+            <height>13.3&quot;</height>
+            <pixelcount>100</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-collection-candies</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-collection-candies-station4-hero.png?v=1797897533</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Candies Gumdrop 100.xmodel</xmodellink>
+            </wiring>
+            <categoryid>83</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar Candies Spiral Lollipop 150</name>
+            <id>900</id>
+            <notes>Twisted Sugar Collection candy. 150 nodes. Same model for all 7 colorways.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>14.8&quot;</width>
+            <height>27.0&quot;</height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-collection-candies</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-collection-candies-station4-hero.png?v=1797897533</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Candies Spiral Lollipop 150.xmodel</xmodellink>
+            </wiring>
+            <categoryid>83</categoryid>
+        </model>
+        <model>
+            <name>North Pole Industrial Station 1 Toy Works 3800</name>
+            <id>901</id>
+            <notes>3800 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>96.00&quot;</width>
+            <height>96.00&quot;</height>
+            <pixelcount>3800</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/north-pole-industrial-series-station-1-toy-works-8ft</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/station-1-toy-works-art-with-holes-2048.png?v=1797624777</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Toy Works V52 3800.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>North Pole Industrial Station 2 Elf-O-Matic 3000 4500</name>
+            <id>902</id>
+            <notes>4500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>96.00&quot;</width>
+            <height>96.00&quot;</height>
+            <pixelcount>4500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/north-pole-industrial-series-station-2-elf-o-matic-3000-8ft</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/station-2-elf-o-matic-3000-art-with-holes-2048.png?v=1797624777</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Elf-O-Matic 3000 V34 4500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>North Pole Industrial Station 3 Present X-Ray 5000</name>
+            <id>903</id>
+            <notes>5000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>96.00&quot;</width>
+            <height>96.00&quot;</height>
+            <pixelcount>5000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/north-pole-industrial-series-station-3-present-x-ray-8ft</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/station-3-present-x-ray-art-with-holes-2048.png?v=1797624777</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Present X-Ray V60 5000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>North Pole Industrial Station 4 Sleigh Dispatch 3950</name>
+            <id>904</id>
+            <notes>3950 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>96.00&quot;</width>
+            <height>96.00&quot;</height>
+            <pixelcount>3950</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/north-pole-industrial-series-station-4-sleigh-dispatch-8ft</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/station-4-sleigh-dispatch-art-with-holes-2048.png?v=1797624780</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Sleigh Dispatch V66 3950.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Singing Sweets Cake Slice 600</name>
+            <id>905</id>
+            <notes>600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>56.00&quot;</height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/singing-sweets-cake-slice-600</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/cake-slice-01-lit-preview.jpg?v=1798077580</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Singing Sweets Cake Slice 600.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Singing Sweets Cupcake 600</name>
+            <id>906</id>
+            <notes>600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>74.00&quot;</height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/singing-sweets-cupcake-600</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/cupcake-01-lit-preview.jpg?v=1798077584</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Singing Sweets Cupcake 600.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Nine Singing Characters 04 One Bite</name>
+            <id>907</id>
+            <notes>Singing character, 45.99&quot; x 90&quot;, 850 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>850</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/nine-singing-characters-8050</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ns8050-01-hero-all-nine-lit.jpg?v=1798248918</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Nine-Singing-04-One-Bite.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Nine Singing Characters 05 DJ Wick</name>
+            <id>908</id>
+            <notes>Singing character, 46&quot; x 92&quot;, 950 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>950</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/nine-singing-characters-8050</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ns8050-01-hero-all-nine-lit.jpg?v=1798248918</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Nine-Singing-05-DJ-Wick.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Nine Singing Characters 06 Merry Mic</name>
+            <id>909</id>
+            <notes>Singing character, 44&quot; x 94&quot;, 850 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>850</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/nine-singing-characters-8050</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ns8050-01-hero-all-nine-lit.jpg?v=1798248918</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Nine-Singing-06-Merry-Mic.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Nine Singing Characters 09 Jack the Jester</name>
+            <id>910</id>
+            <notes>Singing character, 46&quot; x 93&quot;, 900 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/nine-singing-characters-8050</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ns8050-01-hero-all-nine-lit.jpg?v=1798248918</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Nine-Singing-09-Jack-the-Jester.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Nine Singing Characters 10 Jingle Jet</name>
+            <id>911</id>
+            <notes>Singing character, 46&quot; x 90&quot;, 850 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>850</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/nine-singing-characters-8050</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ns8050-01-hero-all-nine-lit.jpg?v=1798248918</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Nine-Singing-10-Jingle-Jet.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Nine Singing Characters 11 Letter Lou</name>
+            <id>912</id>
+            <notes>Singing character, 46&quot; x 93&quot;, 850 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>850</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/nine-singing-characters-8050</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ns8050-01-hero-all-nine-lit.jpg?v=1798248918</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Nine-Singing-11-Letter-Lou.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Nine Singing Characters 13 Tin Tenor</name>
+            <id>913</id>
+            <notes>Singing character, 44&quot; x 94&quot;, 950 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>950</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/nine-singing-characters-8050</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ns8050-01-hero-all-nine-lit.jpg?v=1798248918</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Nine-Singing-13-Tin-Tenor.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Nine Singing Characters 14 Peppermint Pat</name>
+            <id>914</id>
+            <notes>Singing character, 46&quot; x 91&quot;, 900 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/nine-singing-characters-8050</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ns8050-01-hero-all-nine-lit.jpg?v=1798248918</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Nine-Singing-14-Peppermint-Pat.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Nine Singing Characters 15 Choo Choo</name>
+            <id>915</id>
+            <notes>Singing character, 46&quot; x 94&quot;, 950 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>950</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/nine-singing-characters-8050</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ns8050-01-hero-all-nine-lit.jpg?v=1798248918</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Nine-Singing-15-Choo-Choo.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Squishy Marshmallows Tower 1075</name>
+            <id>916</id>
+            <notes>Squishy Marshmallows Tower. 1,075 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46&quot;</width>
+            <height>94&quot;</height>
+            <pixelcount>1075</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/squishy-marshmallows-2575</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/sm2575-01-hero-lit-tower-and-trio.jpg?v=1798244953</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Squishy-Marshmallows-Tower-1075.xmodel</xmodellink>
+            </wiring>
+            <categoryid>41</categoryid>
+        </model>
+        <model>
+            <name>Squishy Marshmallows Trio 1500</name>
+            <id>917</id>
+            <notes>Squishy Marshmallows Trio. 1,500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>90&quot;</width>
+            <height>94&quot;</height>
+            <pixelcount>1500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/squishy-marshmallows-2575</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/sm2575-01-hero-lit-tower-and-trio.jpg?v=1798244953</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Squishy-Marshmallows-Trio-1500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>41</categoryid>
+        </model>
+        <model>
+            <name>Juggling Snowman V5 800 46 In</name>
+            <id>918</id>
+            <notes>Juggling snowman. 800 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>800</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/juggling-snowman-v5-800-46-in-juggling-snowman-pixel-prop-800-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/juggling-snowman-v5-800-hero.png?v=1797904506</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Juggling-Snowman-V5-800-46in.xmodel</xmodellink>
+            </wiring>
+            <categoryid>41</categoryid>
+        </model>
+        <model>
+            <name>Old Glory 46 In 500</name>
+            <id>919</id>
+            <notes>Patriotic flag prop. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>45.69&quot;</width>
+            <height>34.21&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/old-glory-46-in-pixel-prop-500-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/old-glory-themed-black-nodes-2000.png?v=1797897191</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Old-Glory-46in-500-Nodes.xmodel</xmodellink>
+            </wiring>
+            <categoryid>57</categoryid>
+        </model>
+        <model>
+            <name>Parade Top Hat 46 In 500</name>
+            <id>920</id>
+            <notes>Patriotic Uncle Sam top hat. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>42.82&quot;</width>
+            <height>46.52&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/parade-top-hat-46-in-pixel-prop-500-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/parade-top-hat-themed-black-nodes-2000.png?v=1797897188</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Parade-Top-Hat-46in-500-Nodes.xmodel</xmodellink>
+            </wiring>
+            <categoryid>57</categoryid>
+        </model>
+        <model>
+            <name>Beam Me Up 1050</name>
+            <id>921</id>
+            <notes>UFO with alien and cow. 1,050 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1050</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-beam-me-up-1050-46-w-94-h-full-sheet-pixel-prop-1-050-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/bmu1050-01-printed-art.jpg?v=1798067781</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Beam Me Up 1050.xmodel</xmodellink>
+            </wiring>
+            <categoryid>84</categoryid>
+        </model>
+        <model>
+            <name>CoroGlow Bat Wing 450</name>
+            <id>922</id>
+            <notes>UV blacklight bat wing. 450 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.25&quot;</width>
+            <height>36.00&quot;</height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/coroglow-bat-wing-450-uv-blacklight-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/CoroGlow-Bat-Wing-450-glow-dimmed.png?v=1798157991</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/CoroGlow-Bat-Wing-450.xmodel</xmodellink>
+            </wiring>
+            <categoryid>59</categoryid>
+        </model>
+        <model>
+            <name>Halloween Skinz V5 84 In Trio</name>
+            <id>923</id>
+            <notes>Reversible 3-in-1 prop. 1,575 nodes. The four Skinz V5 models share one node layout and differ in states.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>33.42&quot;</width>
+            <height>84.00&quot;</height>
+            <pixelcount>1575</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/halloween-skinz-v5-84-in-pixel-prop-1-575-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/05-halloween-skinz-v5-upright-themed.jpg?v=1798081770</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Halloween-Trio-V5.xmodel</xmodellink>
+            </wiring>
+            <categoryid>63</categoryid>
+        </model>
+        <model>
+            <name>Halloween Skinz V5 84 In Skeleton</name>
+            <id>924</id>
+            <notes>Reversible 3-in-1 prop. 1,575 nodes. The four Skinz V5 models share one node layout and differ in states.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>33.42&quot;</width>
+            <height>84.00&quot;</height>
+            <pixelcount>1575</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/halloween-skinz-v5-84-in-pixel-prop-1-575-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/05-halloween-skinz-v5-upright-themed.jpg?v=1798081770</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Skeleton-V5.xmodel</xmodellink>
+            </wiring>
+            <categoryid>63</categoryid>
+        </model>
+        <model>
+            <name>Halloween Skinz V5 84 In Zombie</name>
+            <id>925</id>
+            <notes>Reversible 3-in-1 prop. 1,575 nodes. The four Skinz V5 models share one node layout and differ in states.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>33.42&quot;</width>
+            <height>84.00&quot;</height>
+            <pixelcount>1575</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/halloween-skinz-v5-84-in-pixel-prop-1-575-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/05-halloween-skinz-v5-upright-themed.jpg?v=1798081770</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Zombie-V5.xmodel</xmodellink>
+            </wiring>
+            <categoryid>63</categoryid>
+        </model>
+        <model>
+            <name>Halloween Skinz V5 84 In Elf</name>
+            <id>926</id>
+            <notes>Reversible 3-in-1 prop. 1,575 nodes. The four Skinz V5 models share one node layout and differ in states.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>33.42&quot;</width>
+            <height>84.00&quot;</height>
+            <pixelcount>1575</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/halloween-skinz-v5-84-in-pixel-prop-1-575-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/05-halloween-skinz-v5-upright-themed.jpg?v=1798081770</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Elf-V5.xmodel</xmodellink>
+            </wiring>
+            <categoryid>63</categoryid>
+        </model>
+        <model>
+            <name>Snow Globe V8 Halloween Haunted Hill 1000</name>
+            <id>927</id>
+            <notes>Halloween snow globe, Haunted Hill edition. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>36.40&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/snow-globe-v8-halloween-editions-1000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/snow-globe-v8-haunted-hill-station4-hero.png?v=1797897530</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Snow Globe V8 1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>58</categoryid>
+        </model>
+        <model>
+            <name>Snow Globe V8 Halloween Cauldron 1000</name>
+            <id>928</id>
+            <notes>Halloween snow globe, Cauldron edition. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>36.40&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/snow-globe-v8-halloween-editions-1000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/snow-globe-v8-haunted-hill-station4-hero.png?v=1797897530</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Snow Globe V8 Cauldron 1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>58</categoryid>
+        </model>
     </models>
 </modelinventory>
