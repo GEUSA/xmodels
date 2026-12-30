@@ -18250,27 +18250,6 @@ Optional wiring diagram available
             <categoryid>7</categoryid>
         </model>
         <model>
-            <name>Twisted Sugar Arch 48 In Modular</name>
-            <id>886</id>
-            <notes>Twisted Sugar candy arch. 200 nodes.</notes>
-            <type>Coro Prop</type>
-            <material>Coro</material>
-            <thickness>10mm</thickness>
-            <width></width>
-            <height></height>
-            <pixelcount>200</pixelcount>
-            <pixelspacing></pixelspacing>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-arch-24-48-72-pixel-prop-100-200-600-nodes</weblink>
-            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-arch-01-white-coro-black-holes.png?v=1798390876</imagefile>
-            <wiring>
-                <name></name>
-                <imagefile></imagefile>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Arch 48in 200 Modular.xmodel</xmodellink>
-            </wiring>
-            <categoryid>7</categoryid>
-        </model>
-        <model>
             <name>Twisted Sugar Arch 72 In</name>
             <id>887</id>
             <notes>Twisted Sugar candy arch. 600 nodes.</notes>
@@ -18288,27 +18267,6 @@ Optional wiring diagram available
                 <name></name>
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Arch 72in 600.xmodel</xmodellink>
-            </wiring>
-            <categoryid>8</categoryid>
-        </model>
-        <model>
-            <name>Twisted Sugar Arch 72 In Modular</name>
-            <id>888</id>
-            <notes>Twisted Sugar candy arch. 600 nodes.</notes>
-            <type>Coro Prop</type>
-            <material>Coro</material>
-            <thickness>10mm</thickness>
-            <width></width>
-            <height></height>
-            <pixelcount>600</pixelcount>
-            <pixelspacing></pixelspacing>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-arch-24-48-72-pixel-prop-100-200-600-nodes</weblink>
-            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-arch-01-white-coro-black-holes.png?v=1798390876</imagefile>
-            <wiring>
-                <name></name>
-                <imagefile></imagefile>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Arch 72in 600 Modular.xmodel</xmodellink>
             </wiring>
             <categoryid>8</categoryid>
         </model>
