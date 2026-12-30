@@ -19140,5 +19140,3533 @@ Optional wiring diagram available
             </wiring>
             <categoryid>58</categoryid>
         </model>
+        <model>
+            <name>Ribbon Christmas Tree 47 In 500</name>
+            <id>929</id>
+            <notes>Ribbon Christmas tree. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/ribbon-christmas-tree-47-in-72-in-pixel-prop-500-600-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ribbon-christmas-tree-72in-600-lit-hero_e0d414aa-7840-4d9e-9b34-c2745fc144af.png?v=1797911190</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Ribbon-Christmas-Tree-47in-500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>49</categoryid>
+        </model>
+        <model>
+            <name>Ribbon Christmas Tree 72 In 600</name>
+            <id>930</id>
+            <notes>Ribbon Christmas tree. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/ribbon-christmas-tree-47-in-72-in-pixel-prop-500-600-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ribbon-christmas-tree-72in-600-lit-hero_e0d414aa-7840-4d9e-9b34-c2745fc144af.png?v=1797911190</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Ribbon-Christmas-Tree-72in-600.xmodel</xmodellink>
+            </wiring>
+            <categoryid>49</categoryid>
+        </model>
+        <model>
+            <name>Spruce 500</name>
+            <id>931</id>
+            <notes>Spruce tree. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>42.00&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/spruce-500</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/spruce500-01-decorated-printed-and-lit.jpg?v=1798065689</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Spruce-500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>49</categoryid>
+        </model>
+        <model>
+            <name>Spruce Wayne 1100</name>
+            <id>932</id>
+            <notes>High density spruce tree. 1,100 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1100</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/spruce-wayne</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/Doug-Fir-66in-1100-nodes-product-image-v5.png?v=1797215688</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Spruce-Wayne-1100.xmodel</xmodellink>
+            </wiring>
+            <categoryid>49</categoryid>
+        </model>
+        <model>
+            <name>Wreath 1600 20 Ft Christmas Palm Tree</name>
+            <id>933</id>
+            <notes>20 ft Christmas palm tree with wreath. 1,600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>76.00&quot;</width>
+            <height>240.00&quot;</height>
+            <pixelcount>1600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-wreath-1600-20-ft-christmas-palm-tree-with-wreath-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/wreath-1600.png?v=1798083377</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Wreath-1600.xmodel</xmodellink>
+            </wiring>
+            <categoryid>49</categoryid>
+        </model>
+        <model>
+            <name>Bells 1800 20 Ft Christmas Palm Tree</name>
+            <id>934</id>
+            <notes>20 ft Christmas palm tree with bells. 1,800 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>76.00&quot;</width>
+            <height>240.00&quot;</height>
+            <pixelcount>1800</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-bells-1800-20-ft-christmas-palm-tree-with-bells-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/bells-1800.png?v=1798083381</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Bells-1800.xmodel</xmodellink>
+            </wiring>
+            <categoryid>49</categoryid>
+        </model>
+        <model>
+            <name>Santa's Christmas Hot Air Balloon 77 In 1200</name>
+            <id>935</id>
+            <notes>Santa's Christmas hot air balloon. 1,200 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>76.95&quot;</height>
+            <pixelcount>1200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/santas-christmas-hot-air-balloon-77-in-pixel-prop-1-200-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/gallery-01-hero-lit.png?v=1797946813</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Santas-Christmas-Hot-Air-Balloon-77in-1200.xmodel</xmodellink>
+            </wiring>
+            <categoryid>89</categoryid>
+        </model>
+        <model>
+            <name>Cherry Memorial Flag 45 In 200</name>
+            <id>936</id>
+            <notes>Cherry memorial flag. 200 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>45.00&quot;</width>
+            <height>23.43&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/cherry-memorial-flag-45-in-pixel-prop-200-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/gallery-01-hero-lit_feffbc14-f6ff-4217-b7e5-3b03eee5e95f.png?v=1797948350</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Cherry-Memorial-Flag-45in-200.xmodel</xmodellink>
+            </wiring>
+            <categoryid>57</categoryid>
+        </model>
+        <model>
+            <name>Liberty Rocket 46 In 400</name>
+            <id>937</id>
+            <notes>Liberty rocket. 400 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>35.24&quot;</width>
+            <height>46.39&quot;</height>
+            <pixelcount>400</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/liberty-rocket-46-in-pixel-prop-400-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/liberty-rocket-themed-black-nodes-2000.png?v=1797897189</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Liberty-Rocket-46in-400.xmodel</xmodellink>
+            </wiring>
+            <categoryid>57</categoryid>
+        </model>
+        <model>
+            <name>Liberty V8 16 Ft Eagle 4000</name>
+            <id>938</id>
+            <notes>16 ft eagle, 4 sheets. 4,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>192.00&quot;</width>
+            <height>81.67&quot;</height>
+            <pixelcount>4000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/liberty-v8-16-ft-eagle-4-000-pixels-4-sheets</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/Full-assembly-proof.png?v=1798149467</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Liberty-V8-4000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>57</categoryid>
+        </model>
+        <model>
+            <name>Patriotic V7 Liberty Bell 900</name>
+            <id>939</id>
+            <notes>Liberty Bell. 900 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>45.11&quot;</width>
+            <height>73.59&quot;</height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/patriotic-v7-liberty-bell-900-pixels-1-sheet</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/pv7-liberty-bell-front-artwork_306f015a-fdca-4c70-bb76-fe28da7bb6e0.jpg?v=1798156715</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Patriotic-V7-Liberty-Bell-900.xmodel</xmodellink>
+            </wiring>
+            <categoryid>57</categoryid>
+        </model>
+        <model>
+            <name>Patriotic V7 Rockets' Red Glare 1100</name>
+            <id>940</id>
+            <notes>Rockets' Red Glare. 1,100 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>45.42&quot;</width>
+            <height>79.44&quot;</height>
+            <pixelcount>1100</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/patriotic-v7-rockets-red-glare-1100-pixels-1-sheet</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/pv7-rockets-red-glare-front-artwork_5826d93a-4f8f-43fc-9669-86e876d7bc03.jpg?v=1798156716</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Patriotic-V7-Rockets-Red-Glare-1100.xmodel</xmodellink>
+            </wiring>
+            <categoryid>57</categoryid>
+        </model>
+        <model>
+            <name>Harry's Castle 5200</name>
+            <id>941</id>
+            <notes>Walk-through commercial castle, 14.5 x 20.5 ft. 5,200 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>176.00&quot;</width>
+            <height>246.00&quot;</height>
+            <pixelcount>5200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/harrys-castle-14-5-20-5-ft-walk-through-commercial-pixel-prop-5-200-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/harrys-castle-lit-preview.jpg?v=1797954985</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Harrys-Castle-R1-5200.xmodel</xmodellink>
+            </wiring>
+            <categoryid>34</categoryid>
+        </model>
+        <model>
+            <name>Grandpa Elf 600</name>
+            <id>942</id>
+            <notes>Grandpa elf. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>32.25&quot;</width>
+            <height>44.00&quot;</height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/grandpa-elf-600</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ge600-01-hero-printed-and-lit.jpg?v=1798057530</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Grandpa-Elf-600.xmodel</xmodellink>
+            </wiring>
+            <categoryid>2</categoryid>
+        </model>
+        <model>
+            <name>Boy Elf 600</name>
+            <id>943</id>
+            <notes>Boy elf. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>32.05&quot;</width>
+            <height>44.00&quot;</height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/boy-elf-600</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/be600-01-hero-printed-and-lit.jpg?v=1798060956</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Boy-Elf-600.xmodel</xmodellink>
+            </wiring>
+            <categoryid>2</categoryid>
+        </model>
+        <model>
+            <name>Elf Crank 900 46 In</name>
+            <id>944</id>
+            <notes>Jack-in-the-box elf. 900 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/elf-crank-900-46-in-jack-in-the-box-elf-pixel-prop-900-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/elf-crank-900-lit.png?v=1797876184</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Crank-900-46in.xmodel</xmodellink>
+            </wiring>
+            <categoryid>2</categoryid>
+        </model>
+        <model>
+            <name>List Elf 900</name>
+            <id>945</id>
+            <notes>Naughty or nice list elf. 900 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>72.00&quot;</height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-list-elf-900-naughty-or-nice-list-elf-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/list-elf-900.png?v=1798083361</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-List-Elf-900.xmodel</xmodellink>
+            </wiring>
+            <categoryid>2</categoryid>
+        </model>
+        <model>
+            <name>Horror Baby Jason 350</name>
+            <id>946</id>
+            <notes>Horror baby Jason. 350 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.54&quot;</width>
+            <height>37.44&quot;</height>
+            <pixelcount>350</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/horror-baby-jason-350</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/hbjason350-01-hero-printed-and-lit.jpg?v=1798065199</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Horror-Baby-Jason-350.xmodel</xmodellink>
+            </wiring>
+            <categoryid>63</categoryid>
+        </model>
+        <model>
+            <name>Horror Baby Michael 350</name>
+            <id>947</id>
+            <notes>Horror baby Michael. 350 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.17&quot;</width>
+            <height>37.44&quot;</height>
+            <pixelcount>350</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/horror-baby-michael-350</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/hbmichael350-01-hero-printed-and-lit.jpg?v=1798065199</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Horror-Baby-Michael-350.xmodel</xmodellink>
+            </wiring>
+            <categoryid>63</categoryid>
+        </model>
+        <model>
+            <name>Horror Baby Chucky 350</name>
+            <id>948</id>
+            <notes>Horror baby Chucky. 350 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>25.65&quot;</width>
+            <height>37.45&quot;</height>
+            <pixelcount>350</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/horror-baby-chucky-350</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/hbchucky350-01-hero-printed-and-lit.jpg?v=1798065207</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Horror-Baby-Chucky-350.xmodel</xmodellink>
+            </wiring>
+            <categoryid>63</categoryid>
+        </model>
+        <model>
+            <name>Horror Baby Scream 350</name>
+            <id>949</id>
+            <notes>Horror baby Scream. 350 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>26.52&quot;</width>
+            <height>37.44&quot;</height>
+            <pixelcount>350</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/horror-baby-scream-350</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/hbscream350-01-hero-printed-and-lit.jpg?v=1798065212</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Horror-Baby-Scream-350.xmodel</xmodellink>
+            </wiring>
+            <categoryid>63</categoryid>
+        </model>
+        <model>
+            <name>Horror Baby Freddy 350</name>
+            <id>950</id>
+            <notes>Horror baby Freddy. 350 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>25.65&quot;</width>
+            <height>37.44&quot;</height>
+            <pixelcount>350</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/horror-baby-freddy-350</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/hbfreddy350-01-hero-printed-and-lit.jpg?v=1798065216</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Horror-Baby-Freddy-350.xmodel</xmodellink>
+            </wiring>
+            <categoryid>63</categoryid>
+        </model>
+        <model>
+            <name>Horror Baby Beetlejuice 350</name>
+            <id>951</id>
+            <notes>Horror baby Beetlejuice. 350 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>28.07&quot;</width>
+            <height>37.45&quot;</height>
+            <pixelcount>350</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/horror-baby-beetlejuice-350</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/hbbeetlejuice350-01-hero-printed-and-lit.jpg?v=1798065223</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Horror-Baby-Beetlejuice-350.xmodel</xmodellink>
+            </wiring>
+            <categoryid>63</categoryid>
+        </model>
+        <model>
+            <name>Penguin Pileup 900</name>
+            <id>952</id>
+            <notes>Full-sheet penguin pileup. 900 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-penguin-pileup-900-46-w-94-h-full-sheet-pixel-prop-900-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/pp900-01-hero-lit.jpg?v=1798066204</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Penguin-Pileup-900.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>North Pole Rocket 1000</name>
+            <id>953</id>
+            <notes>Full-sheet North Pole rocket. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-north-pole-rocket-1000-46-w-94-h-full-sheet-pixel-prop-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/npr1000-01-hero-lit_5e660616-e169-4190-8b4b-76cd4421387e.jpg?v=1798066860</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-North-Pole-Rocket-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Cocoa 800</name>
+            <id>954</id>
+            <notes>Singing hot cocoa mug. 800 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>52.00&quot;</height>
+            <pixelcount>800</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-cocoa-800-singing-hot-cocoa-mug-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/cocoa-800.png?v=1798083354</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Cocoa-800.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Cocoa 1300 8 Ft</name>
+            <id>955</id>
+            <notes>8 ft singing hot cocoa mug. 1,300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>96.00&quot;</width>
+            <height>96.00&quot;</height>
+            <pixelcount>1300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-cocoa-1300-8-ft-singing-hot-cocoa-mug-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/cocoa-1300.png?v=1798083369</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Cocoa-1300.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Drummer 950</name>
+            <id>956</id>
+            <notes>Little drummer. 950 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>50.00&quot;</height>
+            <pixelcount>950</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-drummer-950-little-drummer-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/drummer-950.png?v=1798083365</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Drummer-950.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Drummer 2000 8 Ft</name>
+            <id>957</id>
+            <notes>8 ft little drummer. 2,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>96.00&quot;</width>
+            <height>96.00&quot;</height>
+            <pixelcount>2000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-drummer-2000-8-ft-little-drummer-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/drummer-2000.png?v=1798083373</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Drummer-2000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Little Drummer 530 46 In</name>
+            <id>958</id>
+            <notes>Singing and drumming little drummer. 530 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>39.50&quot;</height>
+            <pixelcount>530</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/little-drummer-530-46-in-singing-drumming-pixel-prop-530-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/07-little-drummer-530-themed.jpg?v=1798081491</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Little-Drummer-530-46in.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Present 900</name>
+            <id>959</id>
+            <notes>Tall gift box present. 900 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-present-900-tall-gift-box-present-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/present-900.png?v=1798083357</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Present-900.xmodel</xmodellink>
+            </wiring>
+            <categoryid>38</categoryid>
+        </model>
+        <model>
+            <name>Who House 2A Teal 500</name>
+            <id>960</id>
+            <notes>Whoville-style house. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>35.00&quot;</width>
+            <height>45.84&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-who-house-2a-teal-500-35-00-w-45-84-h-whoville-style-pixel-prop-500-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/whohouse2a-01-printed-and-lit.jpg?v=1798068558</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Who-House-2A-Teal-500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>28</categoryid>
+        </model>
+        <model>
+            <name>Who House 2B Candy 500</name>
+            <id>961</id>
+            <notes>Whoville-style house. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>45.00&quot;</width>
+            <height>44.71&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-who-house-2b-candy-500-45-00-w-44-71-h-whoville-style-pixel-prop-500-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/whohouse2b-01-printed-and-lit.jpg?v=1798068565</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Who-House-2B-Candy-500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>28</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar XXL 2000 Curled 24 Ft Left</name>
+            <id>962</id>
+            <notes>24 ft x 10 ft commercial candy cane, left shaft. 2,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>2000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-xxl-2000-curled-24ft</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-xxl-2000-curled-lit-pair-preview.png?v=1798075190</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Twisted-Sugar-XXL-2000-Curled-Left.xmodel</xmodellink>
+            </wiring>
+            <categoryid>19</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar XXL 2000 Curled 24 Ft Right</name>
+            <id>963</id>
+            <notes>24 ft x 10 ft commercial candy cane, right shaft. 2,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>2000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-xxl-2000-curled-24ft</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-xxl-2000-curled-lit-pair-preview.png?v=1798075190</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Twisted-Sugar-XXL-2000-Curled-Right.xmodel</xmodellink>
+            </wiring>
+            <categoryid>19</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar XXL 4000 Twisted 24 Ft Left</name>
+            <id>964</id>
+            <notes>24 ft x 10 ft commercial candy cane, left shaft. 4,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>4000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-xxl-4000-twisted-24ft</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-xxl-4000-twisted-lit-pair-preview.png?v=1798075194</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Twisted-Sugar-XXL-4000-Twisted-Left.xmodel</xmodellink>
+            </wiring>
+            <categoryid>19</categoryid>
+        </model>
+        <model>
+            <name>Twisted Sugar XXL 4000 Twisted 24 Ft Right</name>
+            <id>965</id>
+            <notes>24 ft x 10 ft commercial candy cane, right shaft. 4,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>4000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/twisted-sugar-xxl-4000-twisted-24ft</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-sugar-xxl-4000-twisted-lit-pair-preview.png?v=1798075194</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Twisted-Sugar-XXL-4000-Twisted-Right.xmodel</xmodellink>
+            </wiring>
+            <categoryid>19</categoryid>
+        </model>
+        <model>
+            <name>Frosty 775</name>
+            <id>966</id>
+            <notes>Snowman. 775 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>44.72&quot;</width>
+            <height>57.83&quot;</height>
+            <pixelcount>775</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frosty-775-snowman-pixel-prop-775-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/Frosty-V8-Lit.png?v=1798077215</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frosty-775.xmodel</xmodellink>
+            </wiring>
+            <categoryid>41</categoryid>
+        </model>
+        <model>
+            <name>Prayer Angel 475</name>
+            <id>967</id>
+            <notes>Commercial Christmas angel. 475 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>90.89&quot;</height>
+            <pixelcount>475</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-prayer-angel-475-commercial-christmas-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S01-Prayer-Angel-Lit-Preview.png?v=1798088186</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Prayer-Angel-475.xmodel</xmodellink>
+            </wiring>
+            <categoryid>5</categoryid>
+        </model>
+        <model>
+            <name>Harp Angel 475</name>
+            <id>968</id>
+            <notes>Commercial Christmas angel. 475 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>93.27&quot;</height>
+            <pixelcount>475</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-harp-angel-475-commercial-christmas-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S02-Harp-Angel-Lit-Preview.png?v=1798088188</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Harp-Angel-475.xmodel</xmodellink>
+            </wiring>
+            <categoryid>5</categoryid>
+        </model>
+        <model>
+            <name>Choir Angel 500</name>
+            <id>969</id>
+            <notes>Commercial Christmas angel. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>90.91&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-choir-angel-500-commercial-christmas-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S03-Choir-Angel-Lit-Preview.png?v=1798088190</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Choir-Angel-500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>5</categoryid>
+        </model>
+        <model>
+            <name>Kneeling Angel 425</name>
+            <id>970</id>
+            <notes>Commercial Christmas angel. 425 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>92.18&quot;</height>
+            <pixelcount>425</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-kneeling-angel-425-commercial-christmas-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S04-Kneeling-Angel-Lit-Preview.png?v=1798088192</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Kneeling-Angel-425.xmodel</xmodellink>
+            </wiring>
+            <categoryid>5</categoryid>
+        </model>
+        <model>
+            <name>Lantern Angel 450</name>
+            <id>971</id>
+            <notes>Commercial Christmas angel. 450 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>89.35&quot;</height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-lantern-angel-450-commercial-christmas-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S05-Lantern-Angel-Lit-Preview.png?v=1798088194</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Lantern-Angel-450.xmodel</xmodellink>
+            </wiring>
+            <categoryid>5</categoryid>
+        </model>
+        <model>
+            <name>Guardian Angel 500</name>
+            <id>972</id>
+            <notes>Commercial Christmas angel. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>91.55&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-guardian-angel-500-commercial-christmas-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S06-Guardian-Angel-Lit-Preview.png?v=1798088196</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Guardian-Angel-500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>5</categoryid>
+        </model>
+        <model>
+            <name>Herald Angel Left 200</name>
+            <id>973</id>
+            <notes>Herald angel, left of pair. 200 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>42.94&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-herald-angels-pair-left-right-400-nodes-commercial-christmas-pixel-props</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S07-Herald-Angels-Pair-Lit-Preview.png?v=1798088200</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Herald-Angel-Left-200.xmodel</xmodellink>
+            </wiring>
+            <categoryid>5</categoryid>
+        </model>
+        <model>
+            <name>Herald Angel Right 200</name>
+            <id>974</id>
+            <notes>Herald angel, right of pair. 200 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>42.94&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-herald-angels-pair-left-right-400-nodes-commercial-christmas-pixel-props</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S07-Herald-Angels-Pair-Lit-Preview.png?v=1798088200</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Herald-Angel-Right-200.xmodel</xmodellink>
+            </wiring>
+            <categoryid>5</categoryid>
+        </model>
+        <model>
+            <name>Shepherd 450</name>
+            <id>975</id>
+            <notes>Commercial Christmas nativity piece. 450 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>45.70&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-shepherd-450-commercial-christmas-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S08-Shepherd-Lit-Preview.png?v=1798088202</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Shepherd.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>King of Gold 500</name>
+            <id>976</id>
+            <notes>Commercial Christmas nativity piece. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>45.82&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-king-of-gold-500-commercial-christmas-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S09-King-of-Gold-Lit-Preview.png?v=1798088204</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-King-of-Gold.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>King of Frankincense 500</name>
+            <id>977</id>
+            <notes>Commercial Christmas nativity piece. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>93.43&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-king-of-frankincense-500-commercial-christmas-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S10-King-of-Frankincense-Lit-Preview.png?v=1798088206</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-King-of-Frankincense.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>King of Myrrh 500</name>
+            <id>978</id>
+            <notes>Commercial Christmas nativity piece. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>45.58&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-king-of-myrrh-500-commercial-christmas-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S11-King-of-Myrrh-Lit-Preview.png?v=1798088208</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-King-of-Myrrh.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>Bethlehem Manger 425</name>
+            <id>979</id>
+            <notes>Commercial Christmas nativity piece. 425 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>90.79&quot;</height>
+            <pixelcount>425</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-bethlehem-manger-425-commercial-christmas-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S16-Bethlehem-Manger-Lit-Preview.png?v=1798088219</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Bethlehem-Manger.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>Bethlehem Star 450</name>
+            <id>980</id>
+            <notes>Commercial Christmas star. 450 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>93.78&quot;</height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-bethlehem-star-450-commercial-christmas-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S12-Bethlehem-Star-Lit-Preview.png?v=1798088211</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Bethlehem-Star-450.xmodel</xmodellink>
+            </wiring>
+            <categoryid>46</categoryid>
+        </model>
+        <model>
+            <name>Advent Candle 400</name>
+            <id>981</id>
+            <notes>Commercial Christmas advent candle. 400 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>42.55&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>400</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-advent-candle-400-commercial-christmas-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S13-Advent-Candle-Lit-Preview.png?v=1798088213</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Advent-Candle-400.xmodel</xmodellink>
+            </wiring>
+            <categoryid>16</categoryid>
+        </model>
+        <model>
+            <name>Church Bells 375</name>
+            <id>982</id>
+            <notes>Commercial Christmas church bells. 375 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>86.26&quot;</height>
+            <pixelcount>375</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-church-bells-375-commercial-christmas-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S14-Church-Bells-Lit-Preview.png?v=1798088214</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Church-Bells-375.xmodel</xmodellink>
+            </wiring>
+            <categoryid>1</categoryid>
+        </model>
+        <model>
+            <name>Radiant Cross 450</name>
+            <id>983</id>
+            <notes>Commercial Christmas radiant cross. 450 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>91.79&quot;</height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-radiant-cross-450-commercial-christmas-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S15-Radiant-Cross-Lit-Preview.png?v=1798088217</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Radiant-Cross-450.xmodel</xmodellink>
+            </wiring>
+            <categoryid>1</categoryid>
+        </model>
+        <model>
+            <name>Peace Dove 325</name>
+            <id>984</id>
+            <notes>Commercial Christmas peace dove. 325 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>89.66&quot;</height>
+            <pixelcount>325</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-peace-dove-325-commercial-christmas-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GEUSA-Christmas-7600-S17-Peace-Dove-Lit-Preview.png?v=1798088221</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Peace-Dove-325.xmodel</xmodellink>
+            </wiring>
+            <categoryid>1</categoryid>
+        </model>
+        <model>
+            <name>O Holy Night V2 Mary 325</name>
+            <id>985</id>
+            <notes>O Holy Night V2 commercial nativity piece. 325 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>39.28&quot;</width>
+            <height>65.00&quot;</height>
+            <pixelcount>325</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-o-holy-night-v2-mary-325-commercial-nativity-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/O-HOLY-NIGHT-V2-S01-MARY-1UP-Lit-Preview.png?v=1798091478</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-O-Holy-Night-V2-Mary-325.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>O Holy Night V2 Joseph 450</name>
+            <id>986</id>
+            <notes>O Holy Night V2 commercial nativity piece. 450 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>39.55&quot;</width>
+            <height>88.00&quot;</height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-o-holy-night-v2-joseph-450-commercial-nativity-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/O-HOLY-NIGHT-V2-S02-JOSEPH-1UP-Lit-Preview.png?v=1798091481</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-O-Holy-Night-V2-Joseph-450.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>O Holy Night V2 Child in Manger 250</name>
+            <id>987</id>
+            <notes>O Holy Night V2 commercial nativity piece. 250 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>250</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-o-holy-night-v2-child-in-manger-sheep-set-475-commercial-nativity-pixel-props</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/O-HOLY-NIGHT-V2-S03-CHILD-IN-MANGER-EWE-LAMB-3UP-Lit-Preview.png?v=1798091485</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-O-Holy-Night-V2-Child-in-Manger-250.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>O Holy Night V2 Ewe 125</name>
+            <id>988</id>
+            <notes>O Holy Night V2 commercial nativity piece. 125 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>125</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-o-holy-night-v2-child-in-manger-sheep-set-475-commercial-nativity-pixel-props</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/O-HOLY-NIGHT-V2-S03-CHILD-IN-MANGER-EWE-LAMB-3UP-Lit-Preview.png?v=1798091485</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-O-Holy-Night-V2-Ewe-125.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>O Holy Night V2 Lamb 100</name>
+            <id>989</id>
+            <notes>O Holy Night V2 commercial nativity piece. 100 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>100</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-o-holy-night-v2-child-in-manger-sheep-set-475-commercial-nativity-pixel-props</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/O-HOLY-NIGHT-V2-S03-CHILD-IN-MANGER-EWE-LAMB-3UP-Lit-Preview.png?v=1798091485</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-O-Holy-Night-V2-Lamb-100.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>O Holy Night V2 Stable Roof Left 325</name>
+            <id>990</id>
+            <notes>O Holy Night V2 commercial nativity piece. 325 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>325</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-o-holy-night-v2-nativity-stable-4-piece-set-1050-commercial-nativity-pixel-props</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/OHN2-Nativity-Stable-4-Piece-Lit_c3f4453e-4e3b-4978-b4ac-1036aa3fae72.png?v=1798091487</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-O-Holy-Night-V2-Stable-Roof-Left-325.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>O Holy Night V2 Stable Roof Right 325</name>
+            <id>991</id>
+            <notes>O Holy Night V2 commercial nativity piece. 325 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>325</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-o-holy-night-v2-nativity-stable-4-piece-set-1050-commercial-nativity-pixel-props</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/OHN2-Nativity-Stable-4-Piece-Lit_c3f4453e-4e3b-4978-b4ac-1036aa3fae72.png?v=1798091487</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-O-Holy-Night-V2-Stable-Roof-Right-325.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>O Holy Night V2 Stable Post Left 200</name>
+            <id>992</id>
+            <notes>O Holy Night V2 commercial nativity piece. 200 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-o-holy-night-v2-nativity-stable-4-piece-set-1050-commercial-nativity-pixel-props</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/OHN2-Nativity-Stable-4-Piece-Lit_c3f4453e-4e3b-4978-b4ac-1036aa3fae72.png?v=1798091487</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-O-Holy-Night-V2-Stable-Post-Left-200.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>O Holy Night V2 Stable Post Right 200</name>
+            <id>993</id>
+            <notes>O Holy Night V2 commercial nativity piece. 200 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-o-holy-night-v2-nativity-stable-4-piece-set-1050-commercial-nativity-pixel-props</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/OHN2-Nativity-Stable-4-Piece-Lit_c3f4453e-4e3b-4978-b4ac-1036aa3fae72.png?v=1798091487</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-O-Holy-Night-V2-Stable-Post-Right-200.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>O Holy Night V2 Star of Bethlehem 200</name>
+            <id>994</id>
+            <notes>O Holy Night V2 commercial nativity piece. 200 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>32.00&quot;</width>
+            <height>49.88&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-o-holy-night-v2-star-of-bethlehem-v2-200-commercial-nativity-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/O-HOLY-NIGHT-V2-S07-STAR-OF-BETHLEHEM-V2-1UP-Lit-Preview.png?v=1798091489</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-O-Holy-Night-V2-Star-of-Bethlehem-200.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>O Holy Night V2 Donkey 300</name>
+            <id>995</id>
+            <notes>O Holy Night V2 commercial nativity piece. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>58.00&quot;</width>
+            <height>45.69&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-o-holy-night-v2-donkey-300-commercial-nativity-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/O-HOLY-NIGHT-V2-S08-DONKEY-1UP-Lit-Preview.png?v=1798091491</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-O-Holy-Night-V2-Donkey-300.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>O Holy Night V2 Ox 275</name>
+            <id>996</id>
+            <notes>O Holy Night V2 commercial nativity piece. 275 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>63.00&quot;</width>
+            <height>41.43&quot;</height>
+            <pixelcount>275</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-o-holy-night-v2-ox-275-commercial-nativity-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/O-HOLY-NIGHT-V2-S09-OX-1UP-Lit-Preview.png?v=1798091493</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-O-Holy-Night-V2-Ox-275.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>O Holy Night V2 Camel 375</name>
+            <id>997</id>
+            <notes>O Holy Night V2 commercial nativity piece. 375 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>76.00&quot;</width>
+            <height>45.44&quot;</height>
+            <pixelcount>375</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-o-holy-night-v2-camel-375-commercial-nativity-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/O-HOLY-NIGHT-V2-S10-CAMEL-1UP-Lit-Preview.png?v=1798091496</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-O-Holy-Night-V2-Camel-375.xmodel</xmodellink>
+            </wiring>
+            <categoryid>36</categoryid>
+        </model>
+        <model>
+            <name>Arctic Bloom Starburst 23 In 200</name>
+            <id>998</id>
+            <notes>Arctic Bloom starburst. 200 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-arctic-bloom-starburst-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-arctic-bloom-starburst-pixel-prop-snowy-twilight-house.jpg?v=1798503379</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Arctic-Bloom-Starburst-23in-200.xmodel</xmodellink>
+            </wiring>
+            <categoryid>47</categoryid>
+        </model>
+        <model>
+            <name>Arctic Bloom Starburst 46 In 500</name>
+            <id>999</id>
+            <notes>Arctic Bloom starburst. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-arctic-bloom-starburst-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-arctic-bloom-starburst-pixel-prop-snowy-twilight-house.jpg?v=1798503379</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Arctic-Bloom-Starburst-46in-500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>47</categoryid>
+        </model>
+        <model>
+            <name>Arctic Bloom Starburst 96 In 1000</name>
+            <id>1000</id>
+            <notes>Arctic Bloom starburst. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-arctic-bloom-starburst-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-arctic-bloom-starburst-pixel-prop-snowy-twilight-house.jpg?v=1798503379</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Arctic-Bloom-Starburst-96in-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>47</categoryid>
+        </model>
+        <model>
+            <name>Cosmic Pinwheel Starburst 23 In 200</name>
+            <id>1001</id>
+            <notes>Cosmic Pinwheel starburst. 200 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-cosmic-pinwheel-starburst-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/SBS-Cosmic-Pinwheel-Starburst-3-Sizes-Lit.png?v=1798125642</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Cosmic-Pinwheel-Starburst-23in-200.xmodel</xmodellink>
+            </wiring>
+            <categoryid>47</categoryid>
+        </model>
+        <model>
+            <name>Cosmic Pinwheel Starburst 46 In 500</name>
+            <id>1002</id>
+            <notes>Cosmic Pinwheel starburst. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-cosmic-pinwheel-starburst-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/SBS-Cosmic-Pinwheel-Starburst-3-Sizes-Lit.png?v=1798125642</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Cosmic-Pinwheel-Starburst-46in-500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>47</categoryid>
+        </model>
+        <model>
+            <name>Cosmic Pinwheel Starburst 96 In 1000</name>
+            <id>1003</id>
+            <notes>Cosmic Pinwheel starburst. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-cosmic-pinwheel-starburst-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/SBS-Cosmic-Pinwheel-Starburst-3-Sizes-Lit.png?v=1798125642</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Cosmic-Pinwheel-Starburst-96in-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>47</categoryid>
+        </model>
+        <model>
+            <name>Christmas Poinsettia Starburst 23 In 200</name>
+            <id>1004</id>
+            <notes>Christmas Poinsettia starburst. 200 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-christmas-poinsettia-starburst-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/SBS-Christmas-Poinsettia-Starburst-3-Sizes-Lit.png?v=1798125644</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Christmas-Poinsettia-Starburst-23in-200.xmodel</xmodellink>
+            </wiring>
+            <categoryid>47</categoryid>
+        </model>
+        <model>
+            <name>Christmas Poinsettia Starburst 46 In 500</name>
+            <id>1005</id>
+            <notes>Christmas Poinsettia starburst. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-christmas-poinsettia-starburst-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/SBS-Christmas-Poinsettia-Starburst-3-Sizes-Lit.png?v=1798125644</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Christmas-Poinsettia-Starburst-46in-500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>47</categoryid>
+        </model>
+        <model>
+            <name>Christmas Poinsettia Starburst 96 In 1000</name>
+            <id>1006</id>
+            <notes>Christmas Poinsettia starburst. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-christmas-poinsettia-starburst-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/SBS-Christmas-Poinsettia-Starburst-3-Sizes-Lit.png?v=1798125644</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Christmas-Poinsettia-Starburst-96in-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>47</categoryid>
+        </model>
+        <model>
+            <name>Solar Flare Starburst 23 In 200</name>
+            <id>1007</id>
+            <notes>Solar Flare starburst. 200 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-solar-flare-starburst-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/SBS-Solar-Flare-Starburst-3-Sizes-Lit.png?v=1798125646</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Solar-Flare-Starburst-23in-200.xmodel</xmodellink>
+            </wiring>
+            <categoryid>47</categoryid>
+        </model>
+        <model>
+            <name>Solar Flare Starburst 46 In 500</name>
+            <id>1008</id>
+            <notes>Solar Flare starburst. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-solar-flare-starburst-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/SBS-Solar-Flare-Starburst-3-Sizes-Lit.png?v=1798125646</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Solar-Flare-Starburst-46in-500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>47</categoryid>
+        </model>
+        <model>
+            <name>Solar Flare Starburst 96 In 1000</name>
+            <id>1009</id>
+            <notes>Solar Flare starburst. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-solar-flare-starburst-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/SBS-Solar-Flare-Starburst-3-Sizes-Lit.png?v=1798125646</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Solar-Flare-Starburst-96in-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>47</categoryid>
+        </model>
+        <model>
+            <name>Frostbyte Snowflake 24 In SD</name>
+            <id>1010</id>
+            <notes>Frostbyte Snowflake 24 In SD. 150 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frostbyte-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frostbyte-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostbyte-Snowflake-24in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Frostbyte Snowflake 24 In HD</name>
+            <id>1011</id>
+            <notes>Frostbyte Snowflake 24 In HD. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frostbyte-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frostbyte-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostbyte-Snowflake-24in-HD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Frostbyte Snowflake 36 In SD</name>
+            <id>1012</id>
+            <notes>Frostbyte Snowflake 36 In SD. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frostbyte-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frostbyte-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostbyte-Snowflake-36in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>103</categoryid>
+        </model>
+        <model>
+            <name>Frostbyte Snowflake 36 In HD</name>
+            <id>1013</id>
+            <notes>Frostbyte Snowflake 36 In HD. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frostbyte-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frostbyte-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostbyte-Snowflake-36in-HD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>103</categoryid>
+        </model>
+        <model>
+            <name>Frostbyte Snowflake 46 In SD</name>
+            <id>1014</id>
+            <notes>Frostbyte Snowflake 46 In SD. 450 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frostbyte-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frostbyte-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostbyte-Snowflake-46in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>106</categoryid>
+        </model>
+        <model>
+            <name>Frostbyte Snowflake 46 In HD</name>
+            <id>1015</id>
+            <notes>Frostbyte Snowflake 46 In HD. 900 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frostbyte-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frostbyte-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostbyte-Snowflake-46in-HD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>106</categoryid>
+        </model>
+        <model>
+            <name>Frostbyte Snowflake 72 In SD</name>
+            <id>1016</id>
+            <notes>Frostbyte Snowflake 72 In SD. 900 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frostbyte-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frostbyte-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostbyte-Snowflake-72in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Frostbyte Snowflake 72 In HD</name>
+            <id>1017</id>
+            <notes>Frostbyte Snowflake 72 In HD. 1,800 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1800</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frostbyte-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frostbyte-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostbyte-Snowflake-72in-HD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Frostfire Snowflake 24 In SD</name>
+            <id>1018</id>
+            <notes>Frostfire Snowflake 24 In SD. 150 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frostfire-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frostfire-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostfire-Snowflake-24in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Frostfire Snowflake 24 In HD</name>
+            <id>1019</id>
+            <notes>Frostfire Snowflake 24 In HD. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frostfire-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frostfire-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostfire-Snowflake-24in-HD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Frostfire Snowflake 36 In SD</name>
+            <id>1020</id>
+            <notes>Frostfire Snowflake 36 In SD. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frostfire-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frostfire-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostfire-Snowflake-36in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>103</categoryid>
+        </model>
+        <model>
+            <name>Frostfire Snowflake 36 In HD</name>
+            <id>1021</id>
+            <notes>Frostfire Snowflake 36 In HD. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frostfire-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frostfire-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostfire-Snowflake-36in-HD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>103</categoryid>
+        </model>
+        <model>
+            <name>Frostfire Snowflake 46 In SD</name>
+            <id>1022</id>
+            <notes>Frostfire Snowflake 46 In SD. 450 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frostfire-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frostfire-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostfire-Snowflake-46in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>106</categoryid>
+        </model>
+        <model>
+            <name>Frostfire Snowflake 46 In HD</name>
+            <id>1023</id>
+            <notes>Frostfire Snowflake 46 In HD. 900 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frostfire-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frostfire-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostfire-Snowflake-46in-HD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>106</categoryid>
+        </model>
+        <model>
+            <name>Frostfire Snowflake 72 In SD</name>
+            <id>1024</id>
+            <notes>Frostfire Snowflake 72 In SD. 900 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frostfire-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frostfire-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostfire-Snowflake-72in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Frostfire Snowflake 72 In HD</name>
+            <id>1025</id>
+            <notes>Frostfire Snowflake 72 In HD. 1,800 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1800</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frostfire-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frostfire-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostfire-Snowflake-72in-HD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Glacier Snowflake 24 In SD</name>
+            <id>1026</id>
+            <notes>Glacier Snowflake 24 In SD. 150 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-glacier-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-glacier-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Glacier-Snowflake-24in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Glacier Snowflake 24 In HD</name>
+            <id>1027</id>
+            <notes>Glacier Snowflake 24 In HD. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-glacier-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-glacier-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Glacier-Snowflake-24in-HD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Glacier Snowflake 36 In SD</name>
+            <id>1028</id>
+            <notes>Glacier Snowflake 36 In SD. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-glacier-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-glacier-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Glacier-Snowflake-36in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>103</categoryid>
+        </model>
+        <model>
+            <name>Glacier Snowflake 36 In HD</name>
+            <id>1029</id>
+            <notes>Glacier Snowflake 36 In HD. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-glacier-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-glacier-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Glacier-Snowflake-36in-HD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>103</categoryid>
+        </model>
+        <model>
+            <name>Glacier Snowflake 46 In SD</name>
+            <id>1030</id>
+            <notes>Glacier Snowflake 46 In SD. 450 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-glacier-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-glacier-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Glacier-Snowflake-46in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>106</categoryid>
+        </model>
+        <model>
+            <name>Glacier Snowflake 46 In HD</name>
+            <id>1031</id>
+            <notes>Glacier Snowflake 46 In HD. 900 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-glacier-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-glacier-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Glacier-Snowflake-46in-HD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>106</categoryid>
+        </model>
+        <model>
+            <name>Glacier Snowflake 72 In SD</name>
+            <id>1032</id>
+            <notes>Glacier Snowflake 72 In SD. 900 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-glacier-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-glacier-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Glacier-Snowflake-72in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Glacier Snowflake 72 In HD</name>
+            <id>1033</id>
+            <notes>Glacier Snowflake 72 In HD. 1,800 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1800</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-glacier-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-glacier-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Glacier-Snowflake-72in-HD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Polar Lace Snowflake 24 In SD</name>
+            <id>1034</id>
+            <notes>Polar Lace Snowflake 24 In SD. 150 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-polar-lace-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-polar-lace-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Polar-Lace-Snowflake-24in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Polar Lace Snowflake 24 In HD</name>
+            <id>1035</id>
+            <notes>Polar Lace Snowflake 24 In HD. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-polar-lace-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-polar-lace-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Polar-Lace-Snowflake-24in-HD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Polar Lace Snowflake 36 In SD</name>
+            <id>1036</id>
+            <notes>Polar Lace Snowflake 36 In SD. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-polar-lace-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-polar-lace-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Polar-Lace-Snowflake-36in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>103</categoryid>
+        </model>
+        <model>
+            <name>Polar Lace Snowflake 36 In HD</name>
+            <id>1037</id>
+            <notes>Polar Lace Snowflake 36 In HD. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-polar-lace-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-polar-lace-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Polar-Lace-Snowflake-36in-HD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>103</categoryid>
+        </model>
+        <model>
+            <name>Polar Lace Snowflake 46 In SD</name>
+            <id>1038</id>
+            <notes>Polar Lace Snowflake 46 In SD. 450 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-polar-lace-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-polar-lace-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Polar-Lace-Snowflake-46in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>106</categoryid>
+        </model>
+        <model>
+            <name>Polar Lace Snowflake 46 In HD</name>
+            <id>1039</id>
+            <notes>Polar Lace Snowflake 46 In HD. 900 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-polar-lace-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-polar-lace-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Polar-Lace-Snowflake-46in-HD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>106</categoryid>
+        </model>
+        <model>
+            <name>Polar Lace Snowflake 72 In SD</name>
+            <id>1040</id>
+            <notes>Polar Lace Snowflake 72 In SD. 900 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-polar-lace-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-polar-lace-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Polar-Lace-Snowflake-72in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Polar Lace Snowflake 72 In HD</name>
+            <id>1041</id>
+            <notes>Polar Lace Snowflake 72 In HD. 1,800 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1800</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-polar-lace-snowflake-sd-hd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-polar-lace-snowflake-sd-hd-snowy-twilight-house.jpg?v=1798503253</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Polar-Lace-Snowflake-72in-HD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
+        </model>
+        <model>
+            <name>Aurora Snowflake 24 In SD</name>
+            <id>1042</id>
+            <notes>Aurora Snowflake 24 In SD. 150 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-aurora-snowflake-sd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-aurora-snowflake-sd-snowy-twilight-house.jpg?v=1798503519</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Aurora-Snowflake-24in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Aurora Snowflake 36 In SD</name>
+            <id>1043</id>
+            <notes>Aurora Snowflake 36 In SD. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-aurora-snowflake-sd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-aurora-snowflake-sd-snowy-twilight-house.jpg?v=1798503519</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Aurora-Snowflake-36in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>103</categoryid>
+        </model>
+        <model>
+            <name>Aurora Snowflake 46 In SD</name>
+            <id>1044</id>
+            <notes>Aurora Snowflake 46 In SD. 450 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-aurora-snowflake-sd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-aurora-snowflake-sd-snowy-twilight-house.jpg?v=1798503519</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Aurora-Snowflake-46in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>106</categoryid>
+        </model>
+        <model>
+            <name>Crystal Crown Snowflake 24 In SD</name>
+            <id>1045</id>
+            <notes>Crystal Crown Snowflake 24 In SD. 150 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-crystal-crown-snowflake-sd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-crystal-crown-snowflake-sd-snowy-twilight-house.jpg?v=1798503519</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Crystal-Crown-Snowflake-24in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Crystal Crown Snowflake 36 In SD</name>
+            <id>1046</id>
+            <notes>Crystal Crown Snowflake 36 In SD. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-crystal-crown-snowflake-sd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-crystal-crown-snowflake-sd-snowy-twilight-house.jpg?v=1798503519</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Crystal-Crown-Snowflake-36in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>103</categoryid>
+        </model>
+        <model>
+            <name>Crystal Crown Snowflake 46 In SD</name>
+            <id>1047</id>
+            <notes>Crystal Crown Snowflake 46 In SD. 450 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-crystal-crown-snowflake-sd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-crystal-crown-snowflake-sd-snowy-twilight-house.jpg?v=1798503519</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Crystal-Crown-Snowflake-46in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>106</categoryid>
+        </model>
+        <model>
+            <name>Frost Fern Snowflake 24 In SD</name>
+            <id>1048</id>
+            <notes>Frost Fern Snowflake 24 In SD. 150 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frost-fern-snowflake-sd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frost-fern-snowflake-sd-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frost-Fern-Snowflake-24in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Frost Fern Snowflake 36 In SD</name>
+            <id>1049</id>
+            <notes>Frost Fern Snowflake 36 In SD. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frost-fern-snowflake-sd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frost-fern-snowflake-sd-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frost-Fern-Snowflake-36in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>103</categoryid>
+        </model>
+        <model>
+            <name>Frost Fern Snowflake 46 In SD</name>
+            <id>1050</id>
+            <notes>Frost Fern Snowflake 46 In SD. 450 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-frost-fern-snowflake-sd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-frost-fern-snowflake-sd-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frost-Fern-Snowflake-46in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>106</categoryid>
+        </model>
+        <model>
+            <name>Ice Halo Snowflake 24 In SD</name>
+            <id>1051</id>
+            <notes>Ice Halo Snowflake 24 In SD. 150 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-ice-halo-snowflake-sd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-ice-halo-snowflake-sd-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Ice-Halo-Snowflake-24in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>100</categoryid>
+        </model>
+        <model>
+            <name>Ice Halo Snowflake 36 In SD</name>
+            <id>1052</id>
+            <notes>Ice Halo Snowflake 36 In SD. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-ice-halo-snowflake-sd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-ice-halo-snowflake-sd-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Ice-Halo-Snowflake-36in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>103</categoryid>
+        </model>
+        <model>
+            <name>Ice Halo Snowflake 46 In SD</name>
+            <id>1053</id>
+            <notes>Ice Halo Snowflake 46 In SD. 450 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-ice-halo-snowflake-sd</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-ice-halo-snowflake-sd-snowy-twilight-house.jpg?v=1798503520</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Ice-Halo-Snowflake-46in-SD.xmodel</xmodellink>
+            </wiring>
+            <categoryid>106</categoryid>
+        </model>
+        <model>
+            <name>Snowflake Panel 4 Ft 400</name>
+            <id>1054</id>
+            <notes>Snowflake panel. 400 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>400</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-snowflake-panel-4ft-400-8ft-800</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-snowflake-panel-4ft-400-8ft-800-snowy-twilight-house.jpg?v=1798503379</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Snowflake-Panel-4ft-400.xmodel</xmodellink>
+            </wiring>
+            <categoryid>97</categoryid>
+        </model>
+        <model>
+            <name>Snowflake Panel 8 Ft 800</name>
+            <id>1055</id>
+            <notes>Snowflake panel. 800 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>800</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-snowflake-panel-4ft-400-8ft-800</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-snowflake-panel-4ft-400-8ft-800-snowy-twilight-house.jpg?v=1798503379</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Snowflake-Panel-8ft-800.xmodel</xmodellink>
+            </wiring>
+            <categoryid>97</categoryid>
+        </model>
+        <model>
+            <name>Poinsettia Panel 4 Ft 400</name>
+            <id>1056</id>
+            <notes>Poinsettia panel. 400 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>400</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-poinsettia-panel-4ft-400-8ft-800</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-poinsettia-panel-4ft-400-8ft-800-snowy-twilight-house.jpg?v=1798503379</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Poinsettia-Panel-4ft-400.xmodel</xmodellink>
+            </wiring>
+            <categoryid>25</categoryid>
+        </model>
+        <model>
+            <name>Poinsettia Panel 8 Ft 800</name>
+            <id>1057</id>
+            <notes>Poinsettia panel. 800 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>800</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-poinsettia-panel-4ft-400-8ft-800</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/geusa-poinsettia-panel-4ft-400-8ft-800-snowy-twilight-house.jpg?v=1798503379</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Poinsettia-Panel-8ft-800.xmodel</xmodellink>
+            </wiring>
+            <categoryid>25</categoryid>
+        </model>
+        <model>
+            <name>CoroGlow Gothic Cross 250</name>
+            <id>1058</id>
+            <notes>UV blacklight gothic cross. 250 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.00&quot;</width>
+            <height>34.25&quot;</height>
+            <pixelcount>250</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/coroglow-gothic-cross-250-uv-blacklight-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/CoroGlow-Gothic-Cross-250-glow-dimmed.png?v=1798157998</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-CoroGlow-Gothic-Cross-V1-250.xmodel</xmodellink>
+            </wiring>
+            <categoryid>61</categoryid>
+        </model>
+        <model>
+            <name>CoroGlow Gothic Spire 300</name>
+            <id>1059</id>
+            <notes>UV blacklight gothic spire tombstone. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.48&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/coroglow-gothic-spire-300-uv-blacklight-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/CoroGlow-Gothic-Spire-300-glow-dimmed.png?v=1798157999</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-CoroGlow-Gothic-Spire-V1-300.xmodel</xmodellink>
+            </wiring>
+            <categoryid>72</categoryid>
+        </model>
+        <model>
+            <name>CoroGlow Winged Skull 300</name>
+            <id>1060</id>
+            <notes>UV blacklight winged skull tombstone. 300 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.00&quot;</width>
+            <height>45.55&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/coroglow-winged-skull-300-uv-blacklight-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/CoroGlow-Winged-Skull-300-glow-dimmed.png?v=1798158001</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-CoroGlow-Winged-Skull-V1-300.xmodel</xmodellink>
+            </wiring>
+            <categoryid>69</categoryid>
+        </model>
+        <model>
+            <name>CoroGlow Obelisk 450</name>
+            <id>1061</id>
+            <notes>UV blacklight obelisk tombstone. 450 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.02&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/coroglow-obelisk-450-uv-blacklight-pixel-prop</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/CoroGlow-Obelisk-450-glow-dimmed.png?v=1798158002</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-CoroGlow-Obelisk-V1-450.xmodel</xmodellink>
+            </wiring>
+            <categoryid>72</categoryid>
+        </model>
+        <model>
+            <name>Jingle Jaws Jolly 600</name>
+            <id>1062</id>
+            <notes>Jingle Jaws singing character. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-jingle-jaws-christmas-singing-quartet</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GSS-Jingle-Jaws.png?v=1798130588</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Jingle-Jaws-Jolly-600.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Jingle Jaws Jingles 600</name>
+            <id>1063</id>
+            <notes>Jingle Jaws singing character. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-jingle-jaws-christmas-singing-quartet</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GSS-Jingle-Jaws.png?v=1798130588</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Jingle-Jaws-Jingles-600.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Jingle Jaws Bucky 600</name>
+            <id>1064</id>
+            <notes>Jingle Jaws singing character. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-jingle-jaws-christmas-singing-quartet</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GSS-Jingle-Jaws.png?v=1798130588</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Jingle-Jaws-Bucky-600.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Jingle Jaws Flurry 600</name>
+            <id>1065</id>
+            <notes>Jingle Jaws singing character. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-jingle-jaws-christmas-singing-quartet</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GSS-Jingle-Jaws.png?v=1798130588</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Jingle-Jaws-Flurry-600.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Howling Heads Rattle 600</name>
+            <id>1066</id>
+            <notes>Howling Heads singing character. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-howling-heads-halloween-monster-singing-quartet</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GSS-Monster-Quartet.png?v=1798130590</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Howling-Heads-Rattle-600.xmodel</xmodellink>
+            </wiring>
+            <categoryid>63</categoryid>
+        </model>
+        <model>
+            <name>Howling Heads Fizz 600</name>
+            <id>1067</id>
+            <notes>Howling Heads singing character. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-howling-heads-halloween-monster-singing-quartet</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GSS-Monster-Quartet.png?v=1798130590</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Howling-Heads-Fizz-600.xmodel</xmodellink>
+            </wiring>
+            <categoryid>63</categoryid>
+        </model>
+        <model>
+            <name>Howling Heads Stitch 600</name>
+            <id>1068</id>
+            <notes>Howling Heads singing character. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-howling-heads-halloween-monster-singing-quartet</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GSS-Monster-Quartet.png?v=1798130590</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Howling-Heads-Stitch-600.xmodel</xmodellink>
+            </wiring>
+            <categoryid>63</categoryid>
+        </model>
+        <model>
+            <name>Howling Heads Scorch 600</name>
+            <id>1069</id>
+            <notes>Howling Heads singing character. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-howling-heads-halloween-monster-singing-quartet</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/GSS-Monster-Quartet.png?v=1798130590</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Howling-Heads-Scorch-600.xmodel</xmodellink>
+            </wiring>
+            <categoryid>63</categoryid>
+        </model>
+        <model>
+            <name>Winter Crew Arctic Fox 1000</name>
+            <id>1070</id>
+            <notes>Full-sheet singing character. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-winter-crew-1000-46-w-94-h-full-sheet-singing-character-pixel-props-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/wc1000-01-hero-lineup-lit.jpg?v=1798134887</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Winter-Crew-Arctic-Fox-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Winter Crew Penguin 1000</name>
+            <id>1071</id>
+            <notes>Full-sheet singing character. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-winter-crew-1000-46-w-94-h-full-sheet-singing-character-pixel-props-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/wc1000-01-hero-lineup-lit.jpg?v=1798134887</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Winter-Crew-Penguin-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Winter Crew Polar Bear 1000</name>
+            <id>1072</id>
+            <notes>Full-sheet singing character. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-winter-crew-1000-46-w-94-h-full-sheet-singing-character-pixel-props-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/wc1000-01-hero-lineup-lit.jpg?v=1798134887</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Winter-Crew-Polar-Bear-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Winter Crew Yeti 1000</name>
+            <id>1073</id>
+            <notes>Full-sheet singing character. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-winter-crew-1000-46-w-94-h-full-sheet-singing-character-pixel-props-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/wc1000-01-hero-lineup-lit.jpg?v=1798134887</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Winter-Crew-Yeti-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Christmas Troll Grumble 500</name>
+            <id>1074</id>
+            <notes>Christmas troll. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-christmas-trolls-v1-grumble-jingles-tinsel-46-wide-pixel-props-500-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ctv1-01-hero-lineup-lit.jpg?v=1798136949</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Christmas-Troll-Grumble-500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Christmas Troll Jingles 500</name>
+            <id>1075</id>
+            <notes>Christmas troll. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-christmas-trolls-v1-grumble-jingles-tinsel-46-wide-pixel-props-500-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ctv1-01-hero-lineup-lit.jpg?v=1798136949</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Christmas-Troll-Jingles-500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Christmas Troll Tinsel 500</name>
+            <id>1076</id>
+            <notes>Christmas troll. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-christmas-trolls-v1-grumble-jingles-tinsel-46-wide-pixel-props-500-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ctv1-01-hero-lineup-lit.jpg?v=1798136949</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Christmas-Troll-Tinsel-500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Astro Elf 1000</name>
+            <id>1077</id>
+            <notes>Full-sheet printed pixel prop. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.90&quot;</width>
+            <height>87.52&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-astro-elf-1000-46-90-w-87-52-h-printed-full-sheet-pixel-prop-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ae1000-01-astro-elf-lit.jpg?v=1798138849</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Astro-Elf-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Zippy the Alien 1000</name>
+            <id>1078</id>
+            <notes>Full-sheet printed pixel prop. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>43.02&quot;</width>
+            <height>93.16&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-zippy-the-alien-1000-43-02-w-93-16-h-printed-full-sheet-pixel-prop-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/zippy1000-01-zippy-lit.jpg?v=1798139820</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Zippy-the-Alien-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Christmas Gnome V5 Ruby Heart 4 Ft 550</name>
+            <id>1079</id>
+            <notes>Christmas gnome. 550 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>550</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-christmas-gnomes-v5-ruby-heart-4-ft-8-ft-pixel-prop-550-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/cgv5-04-ruby-heart-4ft-lit.jpg?v=1798143845</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Ruby-Heart-V5-4ft-550.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Christmas Gnome V5 Ruby Heart 8 Ft 1000</name>
+            <id>1080</id>
+            <notes>Christmas gnome. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-christmas-gnomes-v5-ruby-heart-4-ft-8-ft-pixel-prop-550-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/cgv5-04-ruby-heart-4ft-lit.jpg?v=1798143845</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Ruby-Heart-V5-8ft-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Christmas Gnome V5 Holly Belle 4 Ft 600</name>
+            <id>1081</id>
+            <notes>Christmas gnome. 600 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>600</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-christmas-gnomes-v5-holly-belle-4-ft-8-ft-pixel-prop-600-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/cgv5-06-holly-belle-4ft-lit.jpg?v=1798143848</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Holly-Belle-V5-4ft-600.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Christmas Gnome V5 Holly Belle 8 Ft 1000</name>
+            <id>1082</id>
+            <notes>Christmas gnome. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-christmas-gnomes-v5-holly-belle-4-ft-8-ft-pixel-prop-600-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/cgv5-06-holly-belle-4ft-lit.jpg?v=1798143848</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Holly-Belle-V5-8ft-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Christmas Gnome V5 Violet Frost 4 Ft 550</name>
+            <id>1083</id>
+            <notes>Christmas gnome. 550 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>550</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-christmas-gnomes-v5-violet-frost-4-ft-8-ft-pixel-prop-550-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/cgv5-08-violet-frost-4ft-lit.jpg?v=1798143850</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Violet-Frost-V5-4ft-550.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>Christmas Gnome V5 Violet Frost 8 Ft 1000</name>
+            <id>1084</id>
+            <notes>Christmas gnome. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height></height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-christmas-gnomes-v5-violet-frost-4-ft-8-ft-pixel-prop-550-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/cgv5-08-violet-frost-4ft-lit.jpg?v=1798143850</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Violet-Frost-V5-8ft-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>North Pole Elf Works Carpenter 1000</name>
+            <id>1085</id>
+            <notes>Full-sheet singing elf. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-north-pole-elf-works-12-46-w-94-h-full-sheet-singing-elf-pixel-props-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ew12-01-hero-elf-works-12-lineup.jpg?v=1798146585</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-01-Carpenter-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>North Pole Elf Works Painter 1000</name>
+            <id>1086</id>
+            <notes>Full-sheet singing elf. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-north-pole-elf-works-12-46-w-94-h-full-sheet-singing-elf-pixel-props-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ew12-01-hero-elf-works-12-lineup.jpg?v=1798146585</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-02-Painter-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>North Pole Elf Works Mechanic 1000</name>
+            <id>1087</id>
+            <notes>Full-sheet singing elf. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-north-pole-elf-works-12-46-w-94-h-full-sheet-singing-elf-pixel-props-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ew12-01-hero-elf-works-12-lineup.jpg?v=1798146585</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-03-Mechanic-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>North Pole Elf Works Train Builder 1000</name>
+            <id>1088</id>
+            <notes>Full-sheet singing elf. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-north-pole-elf-works-12-46-w-94-h-full-sheet-singing-elf-pixel-props-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ew12-01-hero-elf-works-12-lineup.jpg?v=1798146585</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-04-Train-Builder-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>North Pole Elf Works Gift Wrapper 1000</name>
+            <id>1089</id>
+            <notes>Full-sheet singing elf. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-north-pole-elf-works-12-46-w-94-h-full-sheet-singing-elf-pixel-props-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ew12-01-hero-elf-works-12-lineup.jpg?v=1798146585</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-05-Gift-Wrapper-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>North Pole Elf Works Candy Maker 1000</name>
+            <id>1090</id>
+            <notes>Full-sheet singing elf. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-north-pole-elf-works-12-46-w-94-h-full-sheet-singing-elf-pixel-props-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ew12-01-hero-elf-works-12-lineup.jpg?v=1798146585</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-06-Candy-Maker-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>North Pole Elf Works Mail Clerk 1000</name>
+            <id>1091</id>
+            <notes>Full-sheet singing elf. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-north-pole-elf-works-12-46-w-94-h-full-sheet-singing-elf-pixel-props-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ew12-01-hero-elf-works-12-lineup.jpg?v=1798146585</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-07-Mail-Clerk-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>North Pole Elf Works Baker 1000</name>
+            <id>1092</id>
+            <notes>Full-sheet singing elf. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-north-pole-elf-works-12-46-w-94-h-full-sheet-singing-elf-pixel-props-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ew12-01-hero-elf-works-12-lineup.jpg?v=1798146585</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-08-Baker-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>North Pole Elf Works Light Tester 1000</name>
+            <id>1093</id>
+            <notes>Full-sheet singing elf. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-north-pole-elf-works-12-46-w-94-h-full-sheet-singing-elf-pixel-props-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ew12-01-hero-elf-works-12-lineup.jpg?v=1798146585</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-09-Light-Tester-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>North Pole Elf Works Snow Maker 1000</name>
+            <id>1094</id>
+            <notes>Full-sheet singing elf. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-north-pole-elf-works-12-46-w-94-h-full-sheet-singing-elf-pixel-props-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ew12-01-hero-elf-works-12-lineup.jpg?v=1798146585</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-10-Snow-Maker-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>North Pole Elf Works Tree Decorator 1000</name>
+            <id>1095</id>
+            <notes>Full-sheet singing elf. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-north-pole-elf-works-12-46-w-94-h-full-sheet-singing-elf-pixel-props-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ew12-01-hero-elf-works-12-lineup.jpg?v=1798146585</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-11-Tree-Decorator-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
+        <model>
+            <name>North Pole Elf Works Rocket Builder 1000</name>
+            <id>1096</id>
+            <notes>Full-sheet singing elf. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://corofactory.myshopify.com/products/geusa-north-pole-elf-works-12-46-w-94-h-full-sheet-singing-elf-pixel-props-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/ew12-01-hero-elf-works-12-lineup.jpg?v=1798146585</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-12-Rocket-Builder-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>23</categoryid>
+        </model>
     </models>
 </modelinventory>
