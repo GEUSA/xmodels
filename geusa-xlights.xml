@@ -175,6 +175,10 @@ Transform your holiday display with Gilbert Engineering USA—the trusted name i
                     <name>Nativity Scene</name>
                 </category>
                 <category>
+                    <id>119</id>
+                    <name>North Pole</name>
+                </category>
+                <category>
                     <id>37</id>
                     <name>Ornaments</name>
                 </category>
@@ -184,7 +188,7 @@ Transform your holiday display with Gilbert Engineering USA—the trusted name i
                 </category>
                 <category>
                     <id>22</id>
-                    <name>Reindeer &amp;amp; Deer</name>
+                    <name>Reindeer &amp; Deer</name>
                 </category>
                 <category>
                     <id>39</id>
@@ -232,7 +236,15 @@ Transform your holiday display with Gilbert Engineering USA—the trusted name i
                         </category>
                         <category>
                             <id>106</id>
-                            <name>46&quot; &amp;amp; 47&quot; Flakes</name>
+                            <name>46&quot; &amp; 47&quot; Flakes</name>
+                        </category>
+                        <category>
+                            <id>113</id>
+                            <name>48&quot; Flakes</name>
+                        </category>
+                        <category>
+                            <id>118</id>
+                            <name>72&quot; Flakes</name>
                         </category>
                         <category>
                             <id>107</id>
@@ -18235,7 +18247,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Arch 48in 200.xmodel</xmodellink>
             </wiring>
-            <categoryid>6</categoryid>
+            <categoryid>7</categoryid>
         </model>
         <model>
             <name>Twisted Sugar Arch 48 In Modular</name>
@@ -18256,7 +18268,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Arch 48in 200 Modular.xmodel</xmodellink>
             </wiring>
-            <categoryid>6</categoryid>
+            <categoryid>7</categoryid>
         </model>
         <model>
             <name>Twisted Sugar Arch 72 In</name>
@@ -18277,7 +18289,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Arch 72in 600.xmodel</xmodellink>
             </wiring>
-            <categoryid>6</categoryid>
+            <categoryid>8</categoryid>
         </model>
         <model>
             <name>Twisted Sugar Arch 72 In Modular</name>
@@ -18298,7 +18310,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Twisted Sugar Arch 72in 600 Modular.xmodel</xmodellink>
             </wiring>
-            <categoryid>6</categoryid>
+            <categoryid>8</categoryid>
         </model>
         <model>
             <name>Twisted Sugar Candy Cane 2 Ft Left Hook</name>
@@ -18445,7 +18457,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Twisted-Sugar-North-Pole-V13-8000-COMBINED.xmodel</xmodellink>
             </wiring>
-            <categoryid>19</categoryid>
+            <categoryid>119</categoryid>
         </model>
         <model>
             <name>Twisted Sugar Candies Wrapped Peppermint 150</name>
@@ -18571,7 +18583,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Toy Works V52 3800.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>119</categoryid>
         </model>
         <model>
             <name>North Pole Industrial Station 2 Elf-O-Matic 3000 4500</name>
@@ -18592,7 +18604,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Elf-O-Matic 3000 V34 4500.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>119</categoryid>
         </model>
         <model>
             <name>North Pole Industrial Station 3 Present X-Ray 5000</name>
@@ -18613,7 +18625,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Present X-Ray V60 5000.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>119</categoryid>
         </model>
         <model>
             <name>North Pole Industrial Station 4 Sleigh Dispatch 3950</name>
@@ -18634,7 +18646,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Sleigh Dispatch V66 3950.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>119</categoryid>
         </model>
         <model>
             <name>Singing Sweets Cake Slice 600</name>
@@ -19663,7 +19675,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-North-Pole-Rocket-1000.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>119</categoryid>
         </model>
         <model>
             <name>Cocoa 800</name>
@@ -20251,7 +20263,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Advent-Candle-400.xmodel</xmodellink>
             </wiring>
-            <categoryid>16</categoryid>
+            <categoryid>17</categoryid>
         </model>
         <model>
             <name>Church Bells 375</name>
@@ -20986,7 +20998,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostbyte-Snowflake-72in-SD.xmodel</xmodellink>
             </wiring>
-            <categoryid>107</categoryid>
+            <categoryid>118</categoryid>
         </model>
         <model>
             <name>Frostbyte Snowflake 72 In HD</name>
@@ -21007,7 +21019,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostbyte-Snowflake-72in-HD.xmodel</xmodellink>
             </wiring>
-            <categoryid>107</categoryid>
+            <categoryid>118</categoryid>
         </model>
         <model>
             <name>Frostfire Snowflake 24 In SD</name>
@@ -21154,7 +21166,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostfire-Snowflake-72in-SD.xmodel</xmodellink>
             </wiring>
-            <categoryid>107</categoryid>
+            <categoryid>118</categoryid>
         </model>
         <model>
             <name>Frostfire Snowflake 72 In HD</name>
@@ -21175,7 +21187,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Frostfire-Snowflake-72in-HD.xmodel</xmodellink>
             </wiring>
-            <categoryid>107</categoryid>
+            <categoryid>118</categoryid>
         </model>
         <model>
             <name>Glacier Snowflake 24 In SD</name>
@@ -21322,7 +21334,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Glacier-Snowflake-72in-SD.xmodel</xmodellink>
             </wiring>
-            <categoryid>107</categoryid>
+            <categoryid>118</categoryid>
         </model>
         <model>
             <name>Glacier Snowflake 72 In HD</name>
@@ -21343,7 +21355,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Glacier-Snowflake-72in-HD.xmodel</xmodellink>
             </wiring>
-            <categoryid>107</categoryid>
+            <categoryid>118</categoryid>
         </model>
         <model>
             <name>Polar Lace Snowflake 24 In SD</name>
@@ -21490,7 +21502,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Polar-Lace-Snowflake-72in-SD.xmodel</xmodellink>
             </wiring>
-            <categoryid>107</categoryid>
+            <categoryid>118</categoryid>
         </model>
         <model>
             <name>Polar Lace Snowflake 72 In HD</name>
@@ -21511,7 +21523,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Polar-Lace-Snowflake-72in-HD.xmodel</xmodellink>
             </wiring>
-            <categoryid>107</categoryid>
+            <categoryid>118</categoryid>
         </model>
         <model>
             <name>Aurora Snowflake 24 In SD</name>
@@ -21784,7 +21796,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Snowflake-Panel-4ft-400.xmodel</xmodellink>
             </wiring>
-            <categoryid>97</categoryid>
+            <categoryid>113</categoryid>
         </model>
         <model>
             <name>Snowflake Panel 8 Ft 800</name>
@@ -21805,7 +21817,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Snowflake-Panel-8ft-800.xmodel</xmodellink>
             </wiring>
-            <categoryid>97</categoryid>
+            <categoryid>107</categoryid>
         </model>
         <model>
             <name>Poinsettia Panel 4 Ft 400</name>
@@ -22267,7 +22279,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Astro-Elf-1000.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>2</categoryid>
         </model>
         <model>
             <name>Zippy the Alien 1000</name>
@@ -22435,7 +22447,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-01-Carpenter-1000.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>2</categoryid>
         </model>
         <model>
             <name>North Pole Elf Works Painter 1000</name>
@@ -22456,7 +22468,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-02-Painter-1000.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>2</categoryid>
         </model>
         <model>
             <name>North Pole Elf Works Mechanic 1000</name>
@@ -22477,7 +22489,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-03-Mechanic-1000.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>2</categoryid>
         </model>
         <model>
             <name>North Pole Elf Works Train Builder 1000</name>
@@ -22498,7 +22510,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-04-Train-Builder-1000.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>2</categoryid>
         </model>
         <model>
             <name>North Pole Elf Works Gift Wrapper 1000</name>
@@ -22519,7 +22531,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-05-Gift-Wrapper-1000.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>2</categoryid>
         </model>
         <model>
             <name>North Pole Elf Works Candy Maker 1000</name>
@@ -22540,7 +22552,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-06-Candy-Maker-1000.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>2</categoryid>
         </model>
         <model>
             <name>North Pole Elf Works Mail Clerk 1000</name>
@@ -22561,7 +22573,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-07-Mail-Clerk-1000.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>2</categoryid>
         </model>
         <model>
             <name>North Pole Elf Works Baker 1000</name>
@@ -22582,7 +22594,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-08-Baker-1000.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>2</categoryid>
         </model>
         <model>
             <name>North Pole Elf Works Light Tester 1000</name>
@@ -22603,7 +22615,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-09-Light-Tester-1000.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>2</categoryid>
         </model>
         <model>
             <name>North Pole Elf Works Snow Maker 1000</name>
@@ -22624,7 +22636,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-10-Snow-Maker-1000.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>2</categoryid>
         </model>
         <model>
             <name>North Pole Elf Works Tree Decorator 1000</name>
@@ -22645,7 +22657,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-11-Tree-Decorator-1000.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>2</categoryid>
         </model>
         <model>
             <name>North Pole Elf Works Rocket Builder 1000</name>
@@ -22666,7 +22678,7 @@ Optional wiring diagram available
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Elf-Works-12-Rocket-Builder-1000.xmodel</xmodellink>
             </wiring>
-            <categoryid>23</categoryid>
+            <categoryid>2</categoryid>
         </model>
     </models>
 </modelinventory>
