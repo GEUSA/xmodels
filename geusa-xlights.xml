@@ -21695,5 +21695,320 @@ Optional wiring diagram available
             </wiring>
             <categoryid>2</categoryid>
         </model>
+        <model>
+            <name>Surfer Rudolph 1100</name>
+            <id>1097</id>
+            <notes>Summer reindeer. 1,100 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>47.13&quot;</width>
+            <height>91.80&quot;</height>
+            <pixelcount>1100</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/surfer-rudolph</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/Surfer-Rudolph-black-coro.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA%20Surfer%20Rudolph%201100.xmodel</xmodellink>
+            </wiring>
+            <categoryid>22</categoryid>
+        </model>
+        <model>
+            <name>Hula Hooves 1050</name>
+            <id>1098</id>
+            <notes>Summer reindeer. 1,050 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>47.14&quot;</width>
+            <height>94.12&quot;</height>
+            <pixelcount>1050</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/hula-hooves</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/Hula-Hooves-black-coro.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA%20Hula%20Hooves%201050.xmodel</xmodellink>
+            </wiring>
+            <categoryid>22</categoryid>
+        </model>
+        <model>
+            <name>Scuba Steve 1000</name>
+            <id>1099</id>
+            <notes>Summer reindeer. 1,000 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>47.12&quot;</width>
+            <height>94.15&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/scuba-steve</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/Scuba-Steve-black-coro.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA%20Scuba%20Steve%201000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>22</categoryid>
+        </model>
+        <model>
+            <name>Brain Freeze 1250</name>
+            <id>1100</id>
+            <notes>Summer reindeer. 1,250 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>47.13&quot;</width>
+            <height>92.99&quot;</height>
+            <pixelcount>1250</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/brain-freeze</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/Brain-Freeze-black-coro.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA%20Brain%20Freeze%201250.xmodel</xmodellink>
+            </wiring>
+            <categoryid>22</categoryid>
+        </model>
+        <model>
+            <name>Volleyball Blitzen 1050</name>
+            <id>1101</id>
+            <notes>Summer reindeer. 1,050 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>45.04&quot;</width>
+            <height>91.96&quot;</height>
+            <pixelcount>1050</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/volleyball-blitzen</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/Volleyball-Blitzen-black-coro.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA%20Volleyball%20Blitzen%201050.xmodel</xmodellink>
+            </wiring>
+            <categoryid>22</categoryid>
+        </model>
+        <model>
+            <name>Muscle Beach 900</name>
+            <id>1102</id>
+            <notes>Summer reindeer. 900 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>45.95&quot;</width>
+            <height>95.25&quot;</height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/muscle-beach</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/Muscle-Beach-black-coro.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA%20Muscle%20Beach%20900.xmodel</xmodellink>
+            </wiring>
+            <categoryid>22</categoryid>
+        </model>
+        <model>
+            <name>Out of Office 1350</name>
+            <id>1103</id>
+            <notes>Summer reindeer. 1,350 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.60&quot;</width>
+            <height>95.13&quot;</height>
+            <pixelcount>1350</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/out-of-office</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/Out-of-Office-black-coro.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA%20Out%20of%20Office%201350.xmodel</xmodellink>
+            </wiring>
+            <categoryid>22</categoryid>
+        </model>
+        <model>
+            <name>Gone Fishin 1450</name>
+            <id>1104</id>
+            <notes>Summer reindeer. 1,450 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>45.57&quot;</width>
+            <height>95.13&quot;</height>
+            <pixelcount>1450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/gone-fishin</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/Gone-Fishin-black-coro.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA%20Gone%20Fishin%201450.xmodel</xmodellink>
+            </wiring>
+            <categoryid>22</categoryid>
+        </model>
+        <model>
+            <name>Ukulele Buck 1100</name>
+            <id>1105</id>
+            <notes>Summer reindeer. 1,100 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>45.47&quot;</width>
+            <height>95.13&quot;</height>
+            <pixelcount>1100</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/ukulele-buck</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/Ukulele-Buck-black-coro.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA%20Ukulele%20Buck%201100.xmodel</xmodellink>
+            </wiring>
+            <categoryid>22</categoryid>
+        </model>
+        <model>
+            <name>Dangle Spider 500</name>
+            <id>1106</id>
+            <notes>Halloween spider. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.15&quot;</width>
+            <height>45.81&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/dangle-spider</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/Dangle-Spider-black-coro.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA%20Dangle%20Spider%20500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>70</categoryid>
+        </model>
+        <model>
+            <name>Hex Spider 500</name>
+            <id>1107</id>
+            <notes>Halloween spider. 500 nodes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.76&quot;</width>
+            <height>46.09&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/hex-spider</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/Hex-Spider-black-coro.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA%20Hex%20Spider%20500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>70</categoryid>
+        </model>
+        <model>
+            <name>Twisted Evergreen Junior Body 450</name>
+            <id>1108</id>
+            <notes>Twisted Evergreen Junior tree. 450 nodes. Pair with the Junior star.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/twisted-evergreen</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-evergreen-white-coro.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA%20Twisted%20Evergreen%20Junior%20Body%20450.xmodel</xmodellink>
+            </wiring>
+            <categoryid>49</categoryid>
+        </model>
+        <model>
+            <name>Twisted Evergreen Junior Star 50</name>
+            <id>1109</id>
+            <notes>Twisted Evergreen Junior removable star. 50 nodes. Pair with the Junior tree.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>12.00&quot;</width>
+            <height>12.00&quot;</height>
+            <pixelcount>50</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/twisted-evergreen</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-evergreen-white-coro.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA%20Twisted%20Evergreen%20Junior%20Star%2050.xmodel</xmodellink>
+            </wiring>
+            <categoryid>49</categoryid>
+        </model>
+        <model>
+            <name>Twisted Evergreen Bubba Body 1100</name>
+            <id>1110</id>
+            <notes>Twisted Evergreen Bubba tree. 1,100 nodes. Pair with the Bubba star.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>54.00&quot;</height>
+            <pixelcount>1100</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/twisted-evergreen</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-evergreen-white-coro.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA%20Twisted%20Evergreen%20Bubba%20Body%201100.xmodel</xmodellink>
+            </wiring>
+            <categoryid>49</categoryid>
+        </model>
+        <model>
+            <name>Twisted Evergreen Bubba Star 150</name>
+            <id>1111</id>
+            <notes>Twisted Evergreen Bubba removable star. 150 nodes. Pair with the Bubba tree.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>16.00&quot;</width>
+            <height>16.00&quot;</height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/twisted-evergreen</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/twisted-evergreen-white-coro.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA%20Twisted%20Evergreen%20Bubba%20Star%20150.xmodel</xmodellink>
+            </wiring>
+            <categoryid>49</categoryid>
+        </model>
     </models>
 </modelinventory>
