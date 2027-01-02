@@ -16,7 +16,7 @@ name="GE Coal Car" parm1="146" parm2="131" Depth="1" StringType="RGB Nodes" Tran
 <subModel name="wheel-outlines" layout="horizontal" type="ranges" line0="496-500,555-552,547-544,541,543-542,532-528,525,527-526,516-513,492-495" line1="574-578,633-630,627,629-628,618-614,611,613-612,602-598,595,597-596,570-573">
   <ControllerConnection/>
 </subModel>
-<subModel name="matrix" layout="horizontal" type="ranges" line0="1-35" line1="36-70" line2="71-105" line3="106-140" line4="141-175" line5="176-210" line6="211-245" line7="246-280" line8="281-315" line9="315-350">
+<subModel name="matrix" layout="horizontal" type="ranges" line0="1-35" line1="70-36" line2="71-105" line3="140-106" line4="141-175" line5="210-176" line6="211-245" line7="280-246" line8="281-315" line9="350-316">
   <ControllerConnection/>
 </subModel>
 <subModel name="coal" layout="horizontal" type="ranges" line0="427-426,423-378">
