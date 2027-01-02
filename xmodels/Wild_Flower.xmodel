@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custommodel 
+name="Wild Flower" parm1="7" parm2="14" Depth="1" StringType="RGB Nodes" Transparency="0" PixelSize="4" ModelBrightness="0" Antialias="1" StrandNames="" NodeNames="" CustomModel="32,,,29,,,26;,33,,30,,27,;,,31,28,25,,;35,36,34,40,22,24,23;,,37,18,19,,;,39,,17,,21,;38,,,16,,,20;,,,15,,,;7,8,,14,,13,12;,6,9,5,10,11,;,,,4,,,;,,,3,,,;,,,2,,,;,,,1,,," SourceVersion="2023.23.1"  >
+<subModel name="Flower - Full" layout="horizontal" type="ranges" bufferstyle="Default" line0="32,35,38,33,36,39,31,34,37,29-30,28,40,18-16,25,22,19,27,24,21,26,23,20">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Flower - Mini" layout="horizontal" type="ranges" bufferstyle="Default" line0="17,39,36,33,30,27,24,21" line1="18,37,34,31,28,25,22,19" line2="40">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spinner" layout="horizontal" type="ranges" bufferstyle="Default" line0="18-16" line1="37,39-38" line2="34,36-35" line3="31,33-32" line4="28,30-29" line5="25,27-26" line6="22,24-23" line7="19,21-20">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Leaf - Left" layout="horizontal" type="ranges" bufferstyle="Default" line0="8,7," line1="9,6">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Leaf - Right" layout="horizontal" type="ranges" bufferstyle="Default" line0="10-11" line1="13,12">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Leaves - Both" layout="horizontal" type="ranges" bufferstyle="Default" line0="10-11,13-12" line1="7-8,6,9">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Stem - Standard" layout="horizontal" type="ranges" bufferstyle="Default" line0="1-5,14-15" WorldPosX="665.4992" WorldPosY="287.7755" WorldPosZ="481.0932" ScaleX="1.3669" ScaleY="1.3038" ScaleZ="1.5947" RotateX="0.00000000" RotateY="0.56615746" RotateZ="0.00000000" versionNumber="5" StartChannel="36814">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Stem - Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="1-5,14-18">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Circle - Inner" layout="horizontal" type="ranges" bufferstyle="Default" line0="31,34,37,28,18,25,22,19">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Lollipops" layout="horizontal" type="ranges" bufferstyle="Default" line0="17-14,5" line1="31,34,37,28,18,25,22,19">
+  <ControllerConnection/>
+</subModel>
+<dimensions units="m" width="0.150000" height="0.309996" depth="0.174998"/></custommodel>

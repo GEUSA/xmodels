@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custommodel 
+name="GE Country Arch 1059" parm1="146" parm2="73" Depth="1" StringType="RGB Nodes" Transparency="0" PixelSize="2" ModelBrightness="" Antialias="1" StrandNames="MyCustomModel" NodeNames="" CustomModel=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1036,,,,,1035,,,,1034,,,,,1033,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1038,,,,1037,,,,,,,,,,,,,987,,,,,,,,,1032,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1039,,,,,,,,,984,,,,985,,,,,986,,,,,,,,,988,,,,989,,,,,1031,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1040,,,,,982,,,,983,,,,939,,,,938,,,,,937,,,,936,,,,,935,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,940,,,,,,,,,,,,,888,,,,,,,,,,,,934,,,,,990,,,,,1030,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1041,,,,,981,,,,,941,,,,885,,,,886,,,,887,,,,,,,,,889,,,,890,,,,891,,,,,933,,,,,991,,,,,1029,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,980,,,,,942,,,,,,,,,,,,,,,,840,,,,,839,,,,838,,,,,,,,,,,,892,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1042,,,,,,,,,,,,,,,884,,,,842,,,,,841,,,,,,,,,,,,,,,,837,,,,836,,,,,,,,,,932,,,,992,,,,,1028,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,979,,,,,,943,,,,,883,,,,,843,,,,,,,,,,,,789,,,,790,,,,791,,,,792,,,,,,,,835,,,,,893,,,,,931,,,,993,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1043,,,,,,,,,,,882,,,,844,,,,,,,,,,,,,788,,,,,,,,,,,,,,,,,,,,793,,,,,,,,834,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,944,,,,,,,,,,,,,,,786,,,787,,,,,743,,,,742,,,,741,,,,740,,,,739,,,,,,,,794,,,,,,,,,894,,,,,930,,,,,1027,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,978,,,,,,881,,,,,845,,,,,,,,,,,,,744,,,,,,,,,,,,,,,,,,,,,,,,738,,,,,,,,,,,,833,,,,,895,,,,,994,,,,,1026,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1044,,,,,,945,,,,,,,,,,,,,,785,,,,745,,,,,,,,690,,,,691,,,,692,,,,693,,,,694,,,,,,,737,,,,,795,,,,,,,,,,,,,,929,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,846,,,,784,,,,,746,,,,,,,,689,,,,,,,,,,,,,,,,,,,,,,,695,,,,,,,,,,,,,796,,,,832,,,,,896,,,,,995,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,977,,,,,880,,,,,783,,,,,,,,,,,,,688,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,696,,,,,736,,,,,,,,,,,,,,,,,928,,,,,1025,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,1045,,,,,946,,,,,847,,,,,,,,,747,,,,,687,,,,,,,,,,,645,,,,,,644,,643,642,,,,,,641,,,,,,,,,,,,697,,,,735,,,,,797,,,,831,,,,897,,,,,,996,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,976,,,,,,879,,,,,,,,,748,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,698,,,,,,,,,798,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,947,,,,,848,,,,782,,,,,,,,,686,,,,,,,,647,,646,,,,,,,,,,593,,,594,,595,,,,,,,,,,640,,639,,,,,,,,,,,,,734,,,,,,,,,830,,,,,927,,,,,1024,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,1046,,,,,,878,,,,,,,,,,749,,,,685,,,,,,,,,,648,,,,,591,,,,,592,,,,,,,,,,,,,,596,,,,597,,,,,638,,,,,,,,,,699,,,,,733,,,,799,,,,,898,,,,,997,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,975,,,,,,,,,,,781,,,,,,,,,,,,,649,,,,,,,,590,,,,,,,,,,,,546,,,544,,,,,,,,,,,,,598,,,,,,,,637,,,,,,,,,,,,,,,,,,,,,,926,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,948,,,,,,849,,,,750,,,,,684,,,,,,,,,,,,,589,,,,,548,,,,,547,,,,,,,545,,,,,,543,,,,,,542,,,,599,,,,,,,,,,,,,,700,,,,732,,,,,829,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,877,,,,,780,,,,,,,,,,,,,,,,,,588,,,,,550,,,,,,,,,,,,,,,471,,473,,,,,,,,,,,,,,540,,,,,,600,,,,,,,,,,,,,,,,,800,,,,,,899,,,,,,1023,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,1047,,,,,,,,,,,,,,,,,,683,,,,651,,650,,,,,,,,,,,,,549,,465,,,,,,,,,470,,,472,,,474,,,,,,,,,479,541,,,,,,,,,,,,,636,,635,,,,,701,,,,731,,,,,828,,,,,,,998,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,974,,,,,,,850,,,,,751,,,,,,,,,,,,,587,,,,,,,,,,,463,,,,466,,,468,,469,,,,,,,,,,475,476,,,,478,,,,481,,,,,,,,,,,601,,,,,,,,,,,,,,,,,,,,,,,925,,,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,949,,,,,,,779,,,,,682,,,,,,,652,,,586,,,,,,,551,,,,462,,,464,,,,,467,,,,,,,,,,,,,,,,477,,,,480,,,,482,,,,539,,,,,,,602,,634,,,,,,,702,,,,,801,,,,,,900,,,,,,1022,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,1048,,,,,,876,,,,,,,752,,,,,,,,,,,,,,,,552,,,,,,,,,,,,,,,,,,,412,,,,,,411,,,,,,410,,,,,,,,,,,,,,,,,,,538,,,,,,,,,,,,,,,730,,,,,,827,,,,,,999,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,973,,,,,,851,,,,,,,,,,,,653,,,,,585,,,,,,,,,,,460,461,,,,,,413,,,,,,,,,,,,,,,,,,,,,,,,409,,,,,483,,484,,,,,,,,,,603,,,,,633,,,,,,,,,,,,,,,,,924,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,950,,,,,,,778,,,,,681,,,,,,,,,,,,554,,553,457,,,458,,459,,,,,,,,,,,,,,,,,,,,386,,,,,,,,,,,,,,,,,,,,485,,486,,487,,537,,536,,,,,,,,,,,703,,,,,,802,,,,,901,,,,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,1049,,,,,,875,,,,,,,753,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,385,,,,,,,,,,,387,,,,,,,,,,,,,,,,,,,,,489,,,,,,,,,,,,,,,,,729,,,,,826,,,,,,,,,1021,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,972,,,,,,852,,,,,,,680,,,,,,,,,584,,,,,,455,,456,,,,,,,414,,,,,,384,,,,,,,,,,,,,,,,,,,,,,,388,,,,,,,408,,,,,,488,,,,,,,,,604,,,,,,,,,,,,,,803,,,,,,,,,1000,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,951,,,,,,777,,,,,,,,,,,,,,,,,,,,454,,,,,,,,,,,,,,,,,,,,,,,,,,,,361,,,,,360,,,,,,,,,,,,,,,,,,,,,,490,,,,,,,,,,,,,,,704,,,,,,,,,,,,923,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,874,,,,,,754,,,,,,655,,654,,583,,,,,555,,,,,,,,415,,,,,,,383,,,,,,,,,,,362,,,,,,,,,,,,,,,,359,,,,,,,389,,,,,,407,,,,,,,,535,,,,,605,,632,,631,,,,,,728,,,,,,,902,,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,1050,,,,,,,,853,,,,,,,679,,,,,,,,,,,,,,,,453,,,,,,,,,,,,,,,,,,363,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,491,,,,,,,,,,,,,,,,,705,,,,,,,825,,,,,,1001,1020,,,,,,,,,,,,,,;,,,,,,,,,,,,,971,,,,,,,,,776,,,,,,,,,656,,582,,,556,,,,,,452,,,,,,,,382,,,,,,364,,,,,,,,,,,335,,,,,336,,,,,337,,,,,,,,,,,358,,,,,,390,,,,,,,,492,,,,,,534,,606,,,630,,,,,,,,,,804,,,,,,922,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,952,873,,,,,,,755,,,,,,,,,,,,,,,,450,,451,,,,,,,,,,,,,,,,,,,,,334,,,,,,,,,,,,,,,,,,,,338,,,,,,,,,,,,,,,,,,,,493,,,494,,,,,,,,,,,,,,,,727,,,,,,,903,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,678,,,,,,,581,,,,557,,449,,,,,,416,,,,,,,,,,,,,,,,,,,,,,,,290,,,,,287,,,,,,,,,,,,,,,,,,,,,,,,,,,,406,,,,,,,495,533,,,,607,,,,,,,706,,,,,,,824,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,1051,,,,,,,854,,775,,,,,,,,,,,,,,558,,,,,,,,,,,,,,,,,,365,,,,,,333,,,,,,,292,,,,,,288,,,286,,,,284,,,282,,,,,,,339,,,,,357,,,,,,,,,,,,,,,,,,532,,,,,,,,,,,,,,,805,,,,,,,,,1019,,,,,,,,,,,;,,,,,,,,,,,970,,,,,,,,,,,,,,,657,,,,,,,,,447,,448,,,,,,,,381,,,,,,,,,,,,,,,,294,293,,,,291,,289,,,,,,,285,,283,,,,281,,280,,,,,,,,,,,,,,,,391,,,,,,,,496,497,,,,,,,,,629,,,,,,,,,,,,,,,,1002,,,,,,,,,,,,;,,,,,,,,,,,,953,,,,,,,,756,,677,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,332,,,,,,296,,,,,,,,,237,,,,,238,,,,239,,,,,,,,,,278,,,,,340,,,,,,,,,,,,,,,,,,,,,,,,608,,,,,,,,726,,,,,,,904,,921,,,,,,,,,,,,,;,,,,,,,,,,,,,,872,,,,,,,,,,,,,,580,,,,,,446,,,,,417,,,,,,,366,,,,,,,,,298,,,,295,,,,236,,,,,,,,,,,,,,,,,240,,,,279,,,,,,,,,,,,,356,,,,,,,,405,,,,498,,,,,,,,,,,,707,,,,,,,823,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,855,,,,,,,,,,,,,,,559,,,,,,,,,,,380,,,,,,,,,,,,,299,,,297,,235,,,,,,,,,,,,,213,,,,,,,,,,,,,241,277,,276,,275,,,,,,,,,,,,,392,,,,,,,,,,531,,,,,,,,,,,,,,806,,,,,,,,,1018,,,,,,,,,;,,,,,,,,1052,969,,,,,,,,774,757,,,,,,,,,,,,,,,,445,,,,,,,,,,,,,,331,,,,300,,,,,,,,,,,,,,,,214,,,,,,,,212,,,,,,,,,,,,,,,274,,,,341,,,,,,,,,,,,,,,499,,,,,,,,,,,,,,,725,,,,,,,,,920,1003,,,,,,,,,,;,,,,,,,,,,954,,871,,,,,,,,676,,,,658,,579,,,,,,,444,,,,,,,,,367,,,,,,,,,,,,,234,,,,,,,,,215,,,,,,,,,,,,,,,,211,,,,,,,,,242,,,,,,,,,,,,355,,,,,,,,,,500,,,,,,,609,,628,,,708,,,,,,,,,905,,,,,,,,,,,,,;,,,,,,,,,,,,,856,,,,,,,,,659,,,,,,,,,,443,,,418,,,,,,,,,,,,,,302,,301,,,,,,,,,216,,,,,,,,187,,,,188,,,189,,,,,,,,,210,,,,,,,,273,,272,,,,,,,,,,,,,,,404,,501,,,,,,,,,,627,,,,,,,,,,822,,,,,,,,,,,,,,;,,,,,,1053,,,,,,,,,773,,,,,,,,,578,,,560,,,442,,,,,,,,,,,,,,330,,,,,303,,,,,,,,,,,,,,,186,,,,,,,,,,,,,,,190,,,,,,,,,,,,,,,,,,,,342,,,,,,,,,,,,,,502,,,530,,,610,,,,,,,,724,,807,,,,,,,,,1017,,,,,,,;,,,,,,,,968,955,,,,,,,,758,675,,,,660,,,,,,441,,,,,,,,,379,,,,,,,,,,304,,,,233,,,,,217,,,,,185,,,,,,,,,,,,,,,,,,,,,,191,,,,209,,,,,243,,271,,270,,,,,,,,,,,393,,,,,,,,503,,,,,,626,,,,709,,,,,,,,,,,919,1004,,,,,,,,;,,,,,,,,,,870,,,,,,,,,,,,,,,,,561,,,,,,,,,,,,368,,,,,,,305,,,,,,,,,,,,,,,,,,,165,,,164,,,,163,,,162,,,161,,,,,,,,,,,,,,,,,,,269,,,,,,,,354,,,,,,,,,,,,529,,,,,,,,,,,,,,,,,,906,,,,,,,,,,;,,,,,,,,,,,,857,,,,,,,,,,,577,,562,,439,,440,,,,,,,,,,,,,,,,306,,,,,,,,218,,,,184,,,,,,,,,,,,,,,,,,,,,,,,,,,,,192,,,,,208,,,,,,,,,,,,,,,,,,,,,,,504,,505,,528,,611,,,,,,,,,,,,808,821,,,,,,,,,,,,;,,,,,,,,,,,,,772,759,,,,,,,,,,,,,,,,,419,,,,,,,,,,329,,,,,,,232,,,,,,,,,,,,,,166,,,,,,,137,,,138,,,139,,,,,,,160,,,,,,,,,,,,,,244,,,268,,,,343,,,,,,,,,403,,,,,,,,,,,,,,,,,723,,,,,,,,,,,,,,,,;,,,,,1054,967,,,,,,,,,,,674,,,,,,,,,,,,,,,,,,,,,,,,,,,,307,,,,,,,,,183,,,,,167,,,,,,,136,,,,,,,,,,,,140,,,,,,,159,,,,193,,,,,,,,,,267,,,,,,,,,,,,,,,,,,,,,,,,,,,,710,,,,,,,,,,,,,1016,,,,,;,,,,,,,956,869,,,,,,,,,,,661,,,,,,,,438,,,,,,378,,,,,,,,,,308,,,,,,,219,,,,,,,,,,,,,135,,,,,,,,,,,,,,,,,,141,,,,,,,,,,,,,207,,,,,,,266,,,,,,,,,394,,,,,,506,,,,,,,,,625,,,,,,,,,,,907,918,,1005,,,,,,;,,,,,,,,,,858,,771,,,,,,,,,576,,,,,,,,,,,,,,,369,,,,,,,309,,231,,,,,,,182,,,,168,,,,134,,,,,,115,,,114,,,113,,,112,,111,,,,,,,142,,,,158,,,,194,,,,,,,245,265,,,,,,,,353,,,,,,,,,,,,,,612,,,,,,,,,,,809,820,,,,,,,,,,,;,,,,,,,,,,,,,760,,673,,,,,,,,,563,,,437,,,,,,,,,,,328,,,310,,,,,,,,,,,,,,,,,,,,,,,116,,,,,,,,,,,,,,,,110,,,,,,,,,,,,,,,,,,,,,,264,,,344,,,,,,,,,,,507,,,,527,,,,,,,,711,,,722,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,436,,,,,,,,,,,,,,311,,,,,,,220,,,,,,169,,,,,133,,,,,,,,,,,,,,88,,,,,,,,,,,,,,143,,,,157,,,,,,,206,,,,,,263,,,,,,,,,,,,,,508,,,,,,,,,,,,,,,,,,,,,,,,1015,,,,;,,,,1055,,,,,,,,,,,,,,,,,,,,,,435,,,420,,,,,,,,,,,,,,,,,,,,181,,,,,,,,,,,,117,,,,,,86,,87,,,,,89,,90,,,,,,109,,,,,,,,,,,,,195,,,,,,,,,,,,,,,,,,,,402,,509,,,,,,,,,,,,,,,,,,,,,,917,1006,,,,,;,,,,,966,957,868,,859,,,,,,,,,662,,575,,,,,,,,,,,377,,,,,,,,,312,,,230,,,,,,,,,,,,132,,,,118,,,,,,85,,,,,,,,,,,,,,91,,,,,108,,,,144,,,,,,,,,,,,,246,,,262,,,,,,,,395,,,,,,,,,,,,613,,624,,,,,,,,810,,819,,908,,,,,,,;,,,,,,,,,,770,,761,,672,,,,,,,564,,,434,,,,,,,,,370,,,,,,,,,,,,221,,,,,,170,,,,,,,,,,,,84,,,,,,,64,,63,,62,,,,,,,92,,,,,,,,,,,156,,,,,,,205,,,,,,,,,,,352,,,,,,,,,510,,,526,,,,,,,712,,,,721,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,663,,,,,,433,,,,,,,,,,,,,327,,,,313,,,,,,,180,,,,,,131,,,,119,,,83,,,,,,66,,65,,,,,,,,61,,60,,,,,93,,,107,,,,145,,,,,,,196,,,,,,,261,,,,345,,,,,,,,,,,,511,,,,,,,623,,,,,,,,,,,,,,,,,,;,,1056,,,,,,,,,,,,,,,,,574,,565,,,,,,,,,,,,,,,,,314,,,,,,,,,,,,,,,,,,,,,,,,,,67,,,,,,,,,,,,,,,,59,,,,,,,,,,,,,,,,,,,,,,,,,260,,,,,,,,,,,,,,,,,525,,,614,,,,,,,,,,,,,,,916,,1007,1014,,;,,,,965,958,867,,,,,,,,,,,664,,,,,,,432,,,,,,,,,,,,,,,315,,229,,,,,,,,171,,,,,,120,,,,82,,,68,,,,,35,36,,37,,38,39,,40,,41,,,,58,,,,94,,,106,,,,,,155,,,,,,,,,247,,259,,,,,,,,,,,,,,512,,,,,,,,622,,,,,,,,,,818,,909,,,,,,;,,,,,,,,860,,769,762,,671,,,,,573,,566,,431,,,,,421,,376,,,,,,,,,,,,,,222,,,,,,,,130,,,,,,,,,,,,,,34,,,,,,,,,,,,,42,,,,,,,,,,,,,,146,,,,,,,,,204,,,,,,,,,,,,,396,,,401,,,,513,,524,,615,,,,,713,,,720,,811,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,371,,,,,316,,,,,,,,179,,,,,,,,,121,,,81,,,,69,,,33,,,,,15,14,,13,12,,11,,,,,43,,,57,,,95,,,,105,,,,,,,,197,,,,,,,,258,,,,,,351,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;,,1057,,,,,,,,,,,,,,,,,,,,,430,,,,,,,,,,,326,,317,,,,,,,,,,,,172,,,,,,,,,,,70,,,32,,,,,,16,,,,,,,,10,,,,,44,,,56,,,,,,,,,,,,154,,,,,,,,,,,257,,,346,,,,,,,,,,,514,,,,,,,,,,,,,,,,,,,,,1008,,1013,;,,,964,959,,866,861,,768,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,228,,,,,,,,,,,129,,,,,,80,,,,,,,,,18,,17,,,,,,,,,,9,8,,,,,,,,,,96,,,,,147,,,,,,,,,,,248,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,817,,910,915,,,,;,,,,,,,,,,,763,,670,,665,,,,,,,,,429,,,,,,,,,,,,318,,,,,,223,,178,,,,,,,,122,,,,,,71,,,31,,,19,,,,,,,,,,,,,,,7,,,45,,,55,,,,,,104,,,,,,,,198,,,203,,,,,256,,,,,,,,,,,,,515,,,,,,,,621,,,714,,,719,,,812,,,,,,,,;,,,,,,,,,,,,,,,,,,572,,567,,,428,,422,,,,,,,,,,,,,,,,,,,,,,173,,128,,,,,,79,,,,,30,,,20,,,,,,,,,,,,,,,,,6,,,46,,,,,,97,,,,,,148,,153,,,,,,,,,,,,,,,,,,,,,,,,516,,523,,,616,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,,,,,,,,,,,,,,375,,372,,,,,,,319,,,,,,,,,,,,,,,123,,,,,72,,,,,,21,,,,,,,,,,,,,,,,,,5,,,,,54,,,,,,103,,,,,,,,,,,,,,255,,,,,,,350,,,397,,400,,,,,,,,,,,,,,,,,,,,,,,,,,,;,1058,963,,960,865,,862,,767,,,,,,,,,,,,,,427,,,,,,,,,,325,,,320,,227,,,224,,,,,,,,,,,,,78,,73,,,,29,,,,,,,,,,,,,,,,,,,,,,,,47,,,53,,98,,,,,,,,,,,,,,202,,249,,,254,,347,,,,,,,,,,517,,,,,,,,,,,,,,,,,813,,816,911,,914,1009,1012,;,,,,,,,,,,764,,669,,,,,,,,,,426,,,,,,,,,,,,,,,321,,,,,,177,,,174,,,,,,,,,,,,,28,,,22,,,,,,,,,,,,,,,,,,,,4,,48,,,,,,,,,,,,,,152,,199,,,,,,,253,,,,,,,,,,,,,,,518,,,,,,,,,715,,,,718,,,,,,,,,,;,,,,,,,,,,,,,,,,,571,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,127,,,124,,,77,,,,,,,,23,,,,,,,,,,,,,,,,,,,,3,,,,,,,,99,,102,,,149,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,617,,,,,,,,,,,,,,,,,,,;,,,,,,,,,,,,,,,666,,,,568,,425,,,,,,,,,,,,,,,322,,,,,,,,,,,,,,,,,,,,74,,,27,,24,,,,,,,,,,,,,,,,,,,,,2,,,49,,52,,,,,,,,,,,,,,,,,,,,,252,,,,,,,,,,,,,,519,,,522,,,620,,,,,,,,,,,,,,,,,;,,,,,864,863,,766,,765,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,;1059,,962,961,,,,,,,,,668,,,667,,570,,,569,,424,,,423,,,374,,373,,,324,,323,,,226,,,225,,176,,,175,,126,,,125,,76,,,75,,,26,,25,,,,,,,,,,,,,,,,,,,,,1,,,50,,51,,,100,,101,,,150,,,151,,200,,,201,,250,,,251,,,348,,349,,,398,,399,,,520,,,521,,618,,,619,,716,,,,717,,814,,815,,912,913,,1010,1011" SourceVersion="2023.20"  >
+<subModel name="Spoke 01" layout="horizontal" type="ranges" bufferstyle="Default" line0="1,50-51,100-101,150-151,200-201,250-251,348-349,398-399,520-521,618-619,716">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 02" layout="horizontal" type="ranges" bufferstyle="Default" line0="2,49,52,99,102,149,152,199,202,249,254,347,350,397,400,516,523,616,621,714">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 03" layout="horizontal" type="ranges" bufferstyle="Default" line0="3,48,53,98,103,148,153,198,203,248,257,346,351,396,401,512,525,614,623,712">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 04" layout="horizontal" type="ranges" bufferstyle="Default" line0="4,47,54,97,104,147,154,197,204,247,260,345,352,395,402,508,527,612,625,710">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 05" layout="horizontal" type="ranges" bufferstyle="Default" line0="5,46,55,96,105,146,155,196,205,246,263,344,353,394,403,504,529,610,627,708">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 06" layout="horizontal" type="ranges" bufferstyle="Default" line0="6,45,56,95,106,145,156,195,206,245,266,343,354,393,404,500,531,608,629,706">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 07" layout="horizontal" type="ranges" bufferstyle="Default" line0="7,44,57,94,107,144,157,194,207,244,269,342,355,392,405,496,533,606,631,704">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 08" layout="horizontal" type="ranges" bufferstyle="Default" line0="8,43,58,93,108,143,158,193,208,243,272,341,356,391,406,492,535,604,633,702">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 09" layout="horizontal" type="ranges" bufferstyle="Default" line0="9,42,59,92,109,142,159,192,209,242,275,340,357,390,407,488,537,602,635,700">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 10" layout="horizontal" type="ranges" bufferstyle="Default" line0="10,41,60,91,110,141,160,191,210,241,278,339,358,389,408,484,539,600,637,698">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 11" layout="horizontal" type="ranges" bufferstyle="Default" line0="11,40,61,90,111,140,161,190,211,240,281,338,359,388,409,480,541,598,639,696">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 12" layout="horizontal" type="ranges" bufferstyle="Default" line0="12,39,62,89,112,139,162,189,212,239,284,337,360,387,410,476,543,596,641,694">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 13" layout="horizontal" type="ranges" bufferstyle="Default" line0="13,38,63,88,113,138,163,188,213,238,287,336,361,386,411,472,545,594,643,692">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 14" layout="horizontal" type="ranges" bufferstyle="Default" line0="14,37,64,87,114,137,164,187,214,237,290,335,362,385,412,468,547,592,645,690">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 15" layout="horizontal" type="ranges" bufferstyle="Default" line0="15,36,65,86,115,136,165,186,215,236,293,334,363,384,413,464,549,590,647,688">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 16" layout="horizontal" type="ranges" bufferstyle="Default" line0="16,35,66,85,116,135,166,185,216,235,296,333,364,383,414,460,551,588,649,686">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 17" layout="horizontal" type="ranges" bufferstyle="Default" line0="17,34,67,84,117,134,167,184,217,234,299,332,365,382,415,456,553,586,651,684">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 18" layout="horizontal" type="ranges" bufferstyle="Default" line0="18,33,68,83,118,133,168,183,218,233,302,331,366,381,416,452,555,584,653,682">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 19" layout="horizontal" type="ranges" bufferstyle="Default" line0="19,32,69,82,119,132,169,182,219,232,305,330,367,380,417,448,557,582,655,680">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 20" layout="horizontal" type="ranges" bufferstyle="Default" line0="20,31,70,81,120,131,170,181,220,231,308,329,368,379,418,444,559,580,657,678">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 21" layout="horizontal" type="ranges" bufferstyle="Default" line0="21,30,71,80,121,130,171,180,221,230,311,328,369,378,419,440,561,578,659,676">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 22" layout="horizontal" type="ranges" bufferstyle="Default" line0="22,29,72,79,122,129,172,179,222,229,314,327,370,377,420,436,563,576,661,674">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 23" layout="horizontal" type="ranges" bufferstyle="Default" line0="23,28,73,78,123,128,173,178,223,228,317,326,371,376,421,432,565,574,663,672">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 24" layout="horizontal" type="ranges" bufferstyle="Default" line0="24,27,74,77,124,127,174,177,224,227,320,325,372,375,422,428,567,572,665,670">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 25" layout="horizontal" type="ranges" bufferstyle="Default" line0="25-26,75-76,125-126,175-176,225-226,323-324,373-374,423-424,569-570,667-668">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 01-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="1,50-51,100-101,150-151,200-201,250">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 02-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="2,49,52,99,102,149,152,199,202">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 03-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="3,48,53,98,103,148,153,198,203,248">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 04-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="4,47,54,97,104,147,154,197,204">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 05-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="5,46,55,96,105,146,155,196,205,246">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 06-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="6,45,56,95,106,145,156,195,206">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 07-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="7,44,57,94,107,144,157,194,207,244">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 08-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="8,43,58,93,108,143,158,193,208">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 09-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="9,42,59,92,109,142,159,192,209,242">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 10-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="10,41,60,91,110,141,160,191,210">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 11-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="11,40,61,90,111,140,161,190,211,240">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 12-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="12,39,62,89,112,139,162,189,212">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 13-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="13,38,63,88,113,138,163,188,213,238">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 14-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="14,37,64,87,114,137,164,187,214">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 15-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="15,36,65,86,115,136,165,186,215,236">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 16-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="16,35,66,85,116,135,166,185,216">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 17-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="17,34,67,84,117,134,167,184,217,234">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 18-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="18,33,68,83,118,133,168,183,218">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 19-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="19,32,69,82,119,132,169,182,219,232">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 20-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="20,31,70,81,120,131,170,181,220">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 21-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="21,30,71,80,121,130,171,180,221,230">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 22-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="22,29,72,79,122,129,172,179,222">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 23-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="23,28,73,78,123,128,173,178,223,228">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 24-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="24,27,74,77,124,127,174,177,224">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spoke 25-1" layout="horizontal" type="ranges" bufferstyle="Default" line0="25-26,75-76,125-126,175-176,225-226">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Ribbon 01" layout="horizontal" type="ranges" bufferstyle="Default" line0="515-513,525-526,613,624-622,615,524,511-509">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Ribbon 02" layout="horizontal" type="ranges" bufferstyle="Default" line0="507-505,529-530,609,628-626,611,528,503-501">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Ribbon 03" layout="horizontal" type="ranges" bufferstyle="Default" line0="499-497,533-534,605,632-630,607,532,495-493">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Ribbon 04" layout="horizontal" type="ranges" bufferstyle="Default" line0="491-489,537-538,601,636-634,603,536,487-485">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Ribbon 05" layout="horizontal" type="ranges" bufferstyle="Default" line0="483-481,541-542,597,640-638,599,540,479-477">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Ribbon 06" layout="horizontal" type="ranges" bufferstyle="Default" line0="475-473,545-546,593,644-642,595,544,471-469">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Ribbon 07" layout="horizontal" type="ranges" bufferstyle="Default" line0="467-465,549-550,589,648-646,591,548,463-461">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Ribbon 08" layout="horizontal" type="ranges" bufferstyle="Default" line0="459-457,553-554,585,652-650,587,552,455-453">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Ribbon 09" layout="horizontal" type="ranges" bufferstyle="Default" line0="451-449,557-558,581,656-654,583,556,447-445">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Ribbon 10" layout="horizontal" type="ranges" bufferstyle="Default" line0="443-441,561-562,577,660-658,579,560,439-437">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Ribbon 11" layout="horizontal" type="ranges" bufferstyle="Default" line0="435-433,565-566,573,664-662,575,564,431-429">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Outer Ball 01" layout="horizontal" type="ranges" bufferstyle="Default" line0="525-526,613,624-622,615,524">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Outer Ball 02" layout="horizontal" type="ranges" bufferstyle="Default" line0="529-530,609,628-626,611,528">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Outer Ball 03" layout="horizontal" type="ranges" bufferstyle="Default" line0="533-534,605,632-630,607,532">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Outer Ball 04" layout="horizontal" type="ranges" bufferstyle="Default" line0="537-538,601,636-634,603,536">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Outer Ball 05" layout="horizontal" type="ranges" bufferstyle="Default" line0="541-542,597,640-638,599,540">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Outer Ball 06" layout="horizontal" type="ranges" bufferstyle="Default" line0="545-546,593,644-642,595,544">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Outer Ball 07" layout="horizontal" type="ranges" bufferstyle="Default" line0="549-550,589,648-646,591,548">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Outer Ball 08" layout="horizontal" type="ranges" bufferstyle="Default" line0="553-554,585,652-650,587,552">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Outer Ball 09" layout="horizontal" type="ranges" bufferstyle="Default" line0="557-558,581,656-654,583,556">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Outer Ball 10" layout="horizontal" type="ranges" bufferstyle="Default" line0="561-562,577,660-658,579,560">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Outer Ball 11" layout="horizontal" type="ranges" bufferstyle="Default" line0="565-566,573,664-662,575,564">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 01" layout="horizontal" type="ranges" bufferstyle="Default" line0="1-25">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 02" layout="horizontal" type="ranges" bufferstyle="Default" line0="50-26">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 03" layout="horizontal" type="ranges" bufferstyle="Default" line0="51-75">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 04" layout="horizontal" type="ranges" bufferstyle="Default" line0="100-76">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 05" layout="horizontal" type="ranges" bufferstyle="Default" line0="101-125">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 06" layout="horizontal" type="ranges" bufferstyle="Default" line0="150-126">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 07" layout="horizontal" type="ranges" bufferstyle="Default" line0="151-175">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 08" layout="horizontal" type="ranges" bufferstyle="Default" line0="200-176">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 09" layout="horizontal" type="ranges" bufferstyle="Default" line0="201-225">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 10" layout="horizontal" type="ranges" bufferstyle="Default" line0="250-226">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 11" layout="horizontal" type="ranges" bufferstyle="Default" line0="251,254,257,260,263,266,269,272,275,278,281,284,287,290,293,296,299,302,305,308,311,314,317,320,323">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 12" layout="horizontal" type="ranges" bufferstyle="Default" line0="348-324">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 13" layout="horizontal" type="ranges" bufferstyle="Default" line0="349-373">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 14" layout="horizontal" type="ranges" bufferstyle="Default" line0="398-374">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 15" layout="horizontal" type="ranges" bufferstyle="Default" line0="399-423">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 16" layout="horizontal" type="ranges" bufferstyle="Default" line0="520,516,512,508,504,500,496,492,488,484,480,476,472,468,464,460,456,452,448,444,440,436,432,428,424">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 17" layout="horizontal" type="ranges" bufferstyle="Default" line0="521,523,525,527,529,531,533,535,537,539,541,543,545,547,549,551,553,555,557,559,561,563,565,567,569">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 18" layout="horizontal" type="ranges" bufferstyle="Default" line0="618,616,614,612,610,608,606,604,602,600,598,596,594,592,590,588,586,584,582,580,578,576,574,572,570">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 19" layout="horizontal" type="ranges" bufferstyle="Default" line0="619,621,623,625,627,629,631,633,635,637,639,641,643,645,647,649,651,653,655,657,659,661,663,665,667">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch 20" layout="horizontal" type="ranges" bufferstyle="Default" line0="716,714,712,710,708,706,704,702,700,698,696,694,692,690,688,686,684,682,680,678,676,674,672,670,668">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Outer Arch" layout="horizontal" type="ranges" bufferstyle="Default" line0="716-668">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Wavy Outline Inner" layout="horizontal" type="ranges" bufferstyle="Default" line0="251-253,249,255-259,247,261-264,245,265,267-270,243,271,273-275,241,276-277,279-282,239,283,285-289,237,291-294,235,295,297-300,233,301,303-306,231,307,309-311,229,312-313,315-318,227,319,321-323">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Wavy Outline Outer" layout="horizontal" type="ranges" bufferstyle="Default" line0="520-517,400,515-513,511-509,402,507-505,503-501,404,499-497,495-493,406,491-489,487-485,408,483-481,479-477,410,475-473,471-469,412,467-465,463-461,414,459-457,455-453,416,451-449,447-445,418,443-441,439-437,420,435-433,431-429,422,427-425">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 01 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="2,49,52,99,102,149,152,199,202,249,255-259,247,204,197,154,147,104,97,54,47,4">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 02 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="4,47,54,97,104,147,154,197,204,247,261-265,245,206,195,156,145,106,95,56,45,6">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 03 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="6,45,56,95,106,145,156,195,206,245,267-271,243,208,193,158,143,108,93,58,43,8">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 04 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="8,43,58,93,108,143,158,193,208,243,273-277,241,210,191,160,141,110,91,60,41,10">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 05 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="10,41,60,91,110,141,160,191,210,241,279-283,239,212,189,162,139,112,89,62,39,12">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 06 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="12,39,62,89,112,139,162,189,212,239,285-289,237,0,214,187,164,137,114,87,64,37,14">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 07 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="14,37,64,87,114,137,164,187,214,237,291-295,235,216,185,166,135,116,85,66,35,16">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 08 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="16,35,66,85,116,135,166,185,216,235,297-301,233,218,183,168,133,118,83,68,33,18">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 09 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="18,33,68,83,118,133,168,183,218,233,303-307,231,220,181,170,131,120,81,70,31,20">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 10 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="20,31,70,81,120,131,170,181,220,231,309-313,229,222,179,172,129,122,79,72,29,22">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 11 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="22,29,72,79,122,129,172,179,222,229,315-319,227,224,177,174,127,124,77,74,27,24">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 01 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="2,49,52,99,102,149,152,199,202,249,254,347,350,397,400,514-515,513,511,509-510,402,395,352,345,260,247,204,197,154,147,104,97,54,47,4">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 02 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="4,47,0,54,97,104,147,154,197,204,247,260,345,352,395,402,506-507,505,502-503,501,404,393,354,343,266,245,206,195,156,145,106,95,56,45,6">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 03 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="6,45,56,95,106,145,156,195,206,245,266,343,354,393,404,498-499,497,494-495,493,406,391,356,341,272,243,208,193,158,143,108,93,58,43,8">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 04 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="8,43,58,93,108,143,158,193,208,243,272,341,356,391,406,490-491,489,485-487,408,389,358,339,278,241,210,191,160,141,110,91,60,41,10">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 05 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="10,41,60,91,110,141,160,191,210,241,278,339,358,389,408,482-483,481,478-479,477,410,387,360,337,284,239,212,189,162,139,112,89,62,39,12">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 06 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="12,39,62,89,112,139,162,189,212,239,284,337,360,387,410,475-473,470-471,469,412,385,362,335,290,237,214,187,164,137,114,87,64,37,14">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 07 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="14,37,64,87,114,137,164,187,214,237,290,335,362,385,412,0,467-465,463-461,414,383,364,333,296,235,216,185,166,135,116,85,66,35,16">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 08 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="16,35,66,85,116,135,166,185,216,235,296,333,364,383,414,459-457,455-453,416,381,366,331,302,233,218,183,168,133,118,83,68,33,18">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 09 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="18,33,68,83,118,133,168,183,218,233,302,331,366,381,416,451-449,447-445,418,379,368,329,308,231,220,181,170,131,120,81,70,31,20">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 10 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="20,31,70,81,120,131,170,181,220,231,308,329,368,379,418,443-441,439-437,420,377,370,327,314,229,222,179,172,129,122,79,72,29,22">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Feather 11 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="22,29,72,0,79,122,129,172,179,222,229,314,327,370,377,420,435-433,431-429,422,375,372,325,320,227,224,177,174,127,124,77,74,27,24">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 01 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="1,50-51,100-101,150-151,200-201,250-253,249,255-257,248,203,198,153,148,103,98,53,48,3">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 02 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="3,48,53,98,103,148,153,198,203,248,257-259,247,261-263,246,205,196,155,146,105,96,55,46,5">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 03 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="5,46,55,96,105,146,155,196,205,246,263-265,245,267-269,244,207,194,157,144,107,94,57,44,7">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 04 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="7,44,57,94,107,144,157,194,207,244,269-271,243,273-275,242,209,192,159,142,109,92,59,42,9">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 05 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="9,42,59,92,109,142,159,192,209,242,275-276,241,277,279-281,240,211,190,161,140,111,90,61,40,11">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 06 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="11,40,61,90,111,140,161,190,211,240,281-283,239,285-287,238,213,188,163,138,113,88,63,38,13">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 07 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="13,38,63,88,113,138,163,188,213,238,287-289,237,291-293,236,215,186,165,136,115,86,65,36,15">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 08 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="15,36,65,86,115,136,165,186,215,236,293-294,0,295,235,297-299,234,217,184,167,134,117,84,67,34,17">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 09 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="17,34,67,84,117,134,167,184,217,234,299-301,233,303-305,232,219,182,169,132,119,82,69,32,19">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 10 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="19,32,69,82,119,132,169,182,219,232,305-307,231,309-311,230,221,180,171,130,121,80,71,30,21">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 11 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="21,30,71,80,121,130,171,180,221,230,311-313,229,315-317,228,223,178,173,128,123,78,73,28,23">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 12 Short" layout="horizontal" type="ranges" bufferstyle="Default" line0="23,28,73,78,123,128,173,178,223,228,317-319,227,321-323,226-225,176-175,126-125,76-75,26-25">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 01 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="1,50-51,100-101,150-151,200-201,250-251,348-349,398-399,520-521,517-519,400,513-515,525,0,512,401,396,351,346,257,248,203,198,153,148,103,98,53,48,3">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 02 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="3,48,53,98,103,148,153,198,203,248,257,346,351,396,401,512,525,509-511,402,506-507,505,529,504,403,0,394,353,344,263,246,205,196,155,146,105,96,55,46,5">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 03 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="5,46,55,96,105,146,155,196,205,246,263,344,353,394,403,504,529,0,501-503,404,498-499,497,533,496,405,392,355,342,269,244,207,194,157,144,107,94,57,44,7">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 04 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="7,44,57,94,107,144,157,194,207,244,269,342,355,392,405,496,533,495,493-494,406,490-491,489,537,488,407,390,357,340,275,242,209,192,159,142,109,92,59,42,9">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 05 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="9,42,59,92,109,142,159,192,209,242,275,340,357,390,407,488,537,487-485,408,481-483,541,480,409,388,359,338,281,240,211,190,161,140,111,90,61,40,11">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 06 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="11,40,61,90,111,140,161,190,211,240,281,338,359,388,409,480,541,478-479,477,410,473-475,545,472,411,386,361,336,287,238,213,188,163,138,113,88,63,38,13">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 07 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="545,472,411,386,361,336,287,238,213,188,163,138,113,88,63,38,13,469-471,412,466-467,465,549,464,413,384,363,334,293,236,215,186,165,136,115,86,65,36,15">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 08 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="15,36,65,86,115,136,165,186,215,236,293,334,363,384,413,464,549,462-463,461,414,459-457,553,456,415,382,365,332,299,234,217,184,167,134,117,84,67,34,17">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 09 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="17,34,67,84,117,134,167,184,217,234,299,332,365,382,415,456,553,455-453,416,451-449,557,448,417,380,367,330,305,232,219,182,169,132,119,82,69,32,19">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 10 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="19,32,69,82,119,132,169,182,219,232,305,330,367,380,417,448,557,447-445,418,442-443,441,561,440,419,378,369,328,311,230,221,180,171,130,121,80,71,30,21">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 11 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="21,30,71,80,121,130,171,180,221,230,311,328,369,378,419,440,561,439-437,420,434-435,433,565,432,421,376,371,326,317,228,223,178,173,128,123,78,73,28,23">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Torch 12 Long" layout="horizontal" type="ranges" bufferstyle="Default" line0="23,28,73,78,123,128,173,178,223,228,317,326,371,376,421,432,565,431-429,422,427-425,569,424-423,374-373,324-323,226-225,176-175,126-125,76-75,26-25">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Arch Matrix" layout="horizontal" type="ranges" bufferstyle="Default" line0="716-668" line1="717-765" line2="814-766" line3="815-863" line4="912-864" line5="913-961" line6="1010-962" line7="1011-1059">
+  <ControllerConnection/>
+</subModel>
+</custommodel>
