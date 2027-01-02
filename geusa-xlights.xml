@@ -21892,7 +21892,7 @@ Optional wiring diagram available
             <pixelspacing></pixelspacing>
             <pixeldescription>12mm bullet</pixeldescription>
             <weblink>https://thecorofactory.com/products/vine-end-cap</weblink>
-            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/343760532_1309939389902056_1555335216607201830_n.jpg</imagefile>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/vine_end_cap_1.jpg</imagefile>
             <wiring>
                 <name></name>
                 <imagefile></imagefile>
@@ -22764,7 +22764,7 @@ Optional wiring diagram available
         <model>
             <name>Holiday Truck Tree</name>
             <id>1163</id>
-            <notes>Holiday Truck Tree. 300 nodes. About 50 in long and 39 in tall. Model faces right.</notes>
+            <notes>Holiday Truck Tree. 300 nodes. About 50 in long and 39 in tall. Model faces left.</notes>
             <type>Coro Prop</type>
             <material>Coro</material>
             <thickness>10mm</thickness>
@@ -23457,7 +23457,7 @@ Optional wiring diagram available
         <model>
             <name>Tractor</name>
             <id>1196</id>
-            <notes>Tractor. 485 nodes. About 57 in wide and 47 in tall. Model faces left.</notes>
+            <notes>Tractor. 485 nodes. About 57 in wide and 47 in tall. Model faces right.</notes>
             <type>Coro Prop</type>
             <material>Coro</material>
             <thickness>10mm</thickness>
