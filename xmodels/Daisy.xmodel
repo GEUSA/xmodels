@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<custommodel 
+name="Daisy" parm1="15" parm2="47" Depth="1" StringType="RGB Nodes" Transparency="0" PixelSize="4" ModelBrightness="0" Antialias="1" StrandNames="" NodeNames="" CustomModel=",,,,24,,,,,,21,,,,;,,,,,,,,,,,,,,;,,,,,25,,,,22,,,,,;,,,,,,,,,,,,,,;27,,,,,,23,,20,,,,,,18;,,28,,,,,,,,,,19,,;,,,,26,,,,,,17,,,,;,,,,,,,,,,,,,,;,,,,,,,32,,,,,,,;,,,,,,,,,,,,,,;,,,,29,,,,,,14,,,,;,,31,,,,,,,,,,16,,;30,,,,,,33,,11,,,,,,15;,,,,,,,,,,,,,,;,,,,,35,,,,13,,,,,;,,,,,,,,,,,,,,;,,,,34,,,10,,,12,,,,;,,,,,,,,,,,,,,;,,,,,,,,,,,,,,;,,,,,,,36,,,,,,,;,,,,,,,,,,,,,,;,,,,,,,,,,,,,,;,,,,,,9,,,,,,,,;,,,,,,,,,,,,,,;,,,,,,,,,,,,,,;,,7,,,,37,,,,,,,,;,,,,,,,,,,,,,,;,,,,8,,,,,,,,,,;,,,,,,6,,,,,,,,;,,,,,,,,,,5,,,,;,,,,,,,,4,,,,,,;,,,,,,38,,,,,,,,;,,,,,,,,,,,,,,;,,,,,,,,,,,,,,;,,,,,3,,,,,,,,,;,,,,,,,,,,,,,,;,,,,,,,,,,,,,,;,,,,,39,,,,,,,,,;,,,,,,,,,,,,,,;,,,,,,,,,,,,,,;,,,,,2,,,,,,,,,;,,,,,,,,,,,,,,;,,,,,,,,,,,,,,;,,,,,40,,,,,,,,,;,,,,,,,,,,,,,,;,,,,,,,,,,,,,,;,,,,,1,,,,,,,,," SourceVersion="2023.03"  >
+<subModel name="Flower - Full" layout="horizontal" type="ranges" bufferstyle="Default" line0="27,30,28,31,34,24-26,29,35,23,33-32,20,11,22,17,14-13,21,12,19,16,18,15">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Spinner" layout="horizontal" type="ranges" bufferstyle="Default" line0="33,35-34" line1="29,31-30" line2="26,28-27" line3="23,25-24" line4="20,22-21" line5="17,19-18" line6="14,16-15" line7="11,13-12" WorldPosX="-177.4456" WorldPosY="21.9725" WorldPosZ="42.4539" ScaleX="1.1520" ScaleY="0.9350" ScaleZ="1.7306" RotateX="0.00000000" RotateY="0.00000000" RotateZ="0.00000000" versionNumber="5" StartChannel="5986">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Leaf - Left" layout="horizontal" type="ranges" bufferstyle="Default" line0="8-7">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Leaf - Right" layout="horizontal" type="ranges" bufferstyle="Default" line0="4-5">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Leaves - Both" layout="horizontal" type="ranges" bufferstyle="Default" line0="8-7" line1="4-5">
+  <ControllerConnection/>
+</subModel>
+<subModel name="Stem - Standard" layout="horizontal" type="ranges" bufferstyle="Default" line0="1,40,2,39,3,38,6,37,9,36,10">
+  <ControllerConnection/>
+</subModel>
+<dimensions units="i" width="8.369177" height="22.318844" depth="12.572655"/></custommodel>

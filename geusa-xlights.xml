@@ -1393,26 +1393,6 @@ Transform your holiday display with Gilbert Engineering USA—the trusted name i
             <categoryid>14</categoryid>
         </model>
         <model>
-            <id>22</id>
-            <name>Singing Bulb Upright 150 Node</name>
-            <type>Coro</type>
-            <weblink>https://gilbertengineeringusa.com/products/singing-bulbs</weblink>
-            <material>Coro</material>
-            <width>14&quot; / 21.5&quot;</width>
-            <height>30&quot; / 46&quot;</height>
-            <thickness>10</thickness>
-            <pixelcount>150</pixelcount>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <pixelspacing></pixelspacing>
-            <imagefile>https://github.com/GEUSA/Images/blob/main/Singing%20Bulbs/1_Singing%20Bulbs.jpg?raw=true</imagefile>
-            <imagefile>https://github.com/GEUSA/Images/blob/main/Singing%20Bulbs/11_Singing%20Bulbs.jpg?raw=true</imagefile>
-            <notes>150-node upright singing bulb. Mini is about 30 x 14 in; Small is about 46 x 21.5 in. Same layout (54 outline + 96 singing face).</notes>
-            <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/Singing Bulb - Upright.xmodel</xmodellink>
-            </wiring>
-            <categoryid>15</categoryid>
-        </model>
-        <model>
             <id>31</id>
             <name>Candle 8&apos; - JOY</name>
             <type>Coro</type>
@@ -5224,83 +5204,6 @@ Cut in half and Slit for shipping - come with backers
             <categoryid>35</categoryid>
         </model>
         <model>
-            <id>737</id>
-            <name>Urn 1 65</name>
-            <type>Coro</type>
-            <weblink></weblink>
-            <material>Coro</material>
-            <width></width>
-            <height></height>
-            <thickness>10</thickness>
-            <pixelcount>65</pixelcount>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <pixelspacing></pixelspacing>
-            <imagefile></imagefile>
-            <notes>65-node nativity urn.</notes>
-            <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE%20Urn%201.xmodel</xmodellink>
-            </wiring>
-            <categoryid>35</categoryid>
-        </model>
-        <model>
-            <id>738</id>
-            <name>Urn 2 100</name>
-            <type>Coro</type>
-            <weblink></weblink>
-            <material>Coro</material>
-            <width></width>
-            <height></height>
-            <thickness>10</thickness>
-            <pixelcount>100</pixelcount>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <pixelspacing></pixelspacing>
-            <imagefile></imagefile>
-            <notes>100-node nativity urn.</notes>
-            <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE%20Urn%202.xmodel</xmodellink>
-            </wiring>
-            <categoryid>35</categoryid>
-        </model>
-        <model>
-            <name>Nativity Scene Angel</name>
-            <id>611</id>
-            <notes>This is our 15 pc Nativity Scene designed for 12mm bullet pixels.
-Pieces can be purchased separately or as a set and save over 10%
-Manger - 1534 nodes - measures approximately 78 inches tall and 112 inches wide
-Angel - 450 nodes - measures approximately 46.5 inches tall and 45.5 inches wide
-Mary - 250 nodes - measures approximately 47 inches tall and 20 inches wide
-Joseph - 300 nodes - measures approximately 47 inches tall and 33 inches wide
-Baby Jesus - 200 nodes - measures approximately 22 inches tall and 26 inches wide
-Chalice Set (2) - Chalice 1 - 105 nodes - measures approximately 21 inches tall and 14 inches wide/ Chalice 2 - 65 nodes - measures approximately 22 inches tall and 11.5 inches wide
-Cow - 220 nodes - measures approximately 37 inches tall and 34 inches wide
-Donkey - 300 nodes - measures approximately 44 inches tall and 41 inches wide
-Sheep Set (2) - Sheep right facing - 125 nodes / Sheep left facing - 125 nodes - measures approximately 19 inches tall and 22 inches wide
-Shepherd - 315 nodes - measures approximately 47 inches tall and 26 inches wide
-King 1 - 275 nodes - measures approximately 46.5 inches tall and 28 inches wide
-King 2 - 325 nodes - measures approximately 45.5 inches tall and 30 inches wide
-King 3 - 300 nodes - measures approximately 47 inches tall and 27.5 inches wide
-Optional wiring diagram available
-Material is 10mm heavy duty white coroplast with UV print
-Slit for shipping - you can add &quot;no slit&quot; to the notes section when checking out and you will be invoiced for the additional shipping
-100% Designed &amp; Made in the USA</notes>
-            <type>Coro Prop</type>
-            <material>Coro</material>
-            <thickness>10mm</thickness>
-            <width>45.5&quot;</width>
-            <height>46.5&quot;</height>
-            <pixelCount>450</pixelCount>
-            <pixelspacing>4&quot;</pixelspacing>
-            <pixeldescription></pixeldescription>
-            <weblink>https://gilbertengineeringusa.com/products/impression-nativity-scene?variant=44818296635704</weblink>
-            <imagefile>https://gilbertengineeringusa.com/cdn/shop/files/impression-nativity-angel-pixel-props-176_fd2119f2-f9fb-4c0b-bc43-3a147158e4e6_500x.jpg?v=1735932463</imagefile>
-            <wiring>
-                <name></name>
-                <imagefile></imagefile>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE Nativity Angel.xmodel</xmodellink>
-            </wiring>
-            <categoryid>36</categoryid>
-        </model>
-        <model>
             <name>Nativity Scene Baby Jesus</name>
             <id>614</id>
             <notes>This is our 15 pc Nativity Scene designed for 12mm bullet pixels.
@@ -7689,27 +7592,6 @@ Good for:
             <categoryid>100</categoryid>
         </model>
         <model>
-            <name>IMPRESSION Flake P</name>
-            <id>686</id>
-            <notes>IMPRESSION (UV printed) version of the 100-node Flake P.</notes>
-            <type>Coro Prop</type>
-            <material>Coro</material>
-            <thickness>10mm</thickness>
-            <width>23.5&quot;</width>
-            <height></height>
-            <pixelCount>100</pixelCount>
-            <pixelspacing></pixelspacing>
-            <pixeldescription>12mm bullet pixels</pixeldescription>
-            <weblink>https://gilbertengineeringusa.com/products/impression-flake-p</weblink>
-            <imagefile>https://cdn.shopify.com/s/files/1/0165/4439/9424/files/e75b32ff-7368-4926-91a2-90fdccb252ec.jpg?v=1785622372</imagefile>
-            <wiring>
-                <name></name>
-                <imagefile></imagefile>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE%20Three%20Prong%20Fancy%20100%20node.xmodel</xmodellink>
-            </wiring>
-            <categoryid>100</categoryid>
-        </model>
-        <model>
             <id>131</id>
             <name>Flake B 186 Node</name>
             <type>Coro</type>
@@ -9984,46 +9866,6 @@ Good for:
             <categoryid>51</categoryid>
         </model>
         <model>
-            <id>324</id>
-            <name>Peace E &quot;E&quot; 30 Inch Version</name>
-            <type>Coro</type>
-            <weblink>https://gilbertengineeringusa.com/products/peace</weblink>
-            <material>Coro</material>
-            <width>21&quot;</width>
-            <height>35.5&quot;</height>
-            <thickness>10</thickness>
-            <pixelcount>100</pixelcount>
-            <pixeldescription>Confirm on product page</pixeldescription>
-            <pixelspacing>Confirm on product page</pixelspacing>
-            <imagefile>https://github.com/GEUSA/Images/blob/main/Peace%2030%20Inch/peace-pixel-props-752_1024x.jpg?raw=true</imagefile>
-            <imagefile>https://github.com/GEUSA/Images/blob/main/Hope%2030%20Inch/hope-pixel-props-941_1024x.jpg?raw=true</imagefile>
-            <notes></notes>
-            <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE E 30 inch (1).xmodel</xmodellink>
-            </wiring>
-            <categoryid>51</categoryid>
-        </model>
-        <model>
-            <id>323</id>
-            <name>Peace P &quot;P&quot; 30 Inch Version</name>
-            <type>Coro</type>
-            <weblink>https://gilbertengineeringusa.com/products/peace</weblink>
-            <material>Coro</material>
-            <width>22&quot;</width>
-            <height>33&quot;</height>
-            <thickness>10</thickness>
-            <pixelcount>110</pixelcount>
-            <pixeldescription>Confirm on product page</pixeldescription>
-            <pixelspacing>Confirm on product page</pixelspacing>
-            <imagefile>https://github.com/GEUSA/Images/blob/main/Peace%2030%20Inch/peace-pixel-props-752_1024x.jpg?raw=true</imagefile>
-            <imagefile>https://github.com/GEUSA/Images/blob/main/Hope%2030%20Inch/hope-pixel-props-224_1024x.jpg?raw=true</imagefile>
-            <notes></notes>
-            <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE P 30 inch (1).xmodel</xmodellink>
-            </wiring>
-            <categoryid>51</categoryid>
-        </model>
-        <model>
             <id>731</id>
             <name>POP</name>
             <type>Coro</type>
@@ -10135,25 +9977,6 @@ Good for:
             <notes></notes>
             <wiring>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/Fire Hydrant.xmodel</xmodellink>
-            </wiring>
-            <categoryid>54</categoryid>
-        </model>
-        <model>
-            <id>699</id>
-            <name>IMPRESSION Maltese Cross 250</name>
-            <type>Coro</type>
-            <weblink>https://gilbertengineeringusa.com/products/impression-maltese-cross</weblink>
-            <material>Coro</material>
-            <width>47&quot;</width>
-            <height>47&quot;</height>
-            <thickness>10</thickness>
-            <pixelcount>250</pixelcount>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <pixelspacing></pixelspacing>
-            <imagefile>https://github.com/GEUSA/Images/blob/main/Maltese%20Cross/1_Maltese%20Cross.jpg?raw=true</imagefile>
-            <notes>250-node 47&quot; IMPRESSION Maltese Cross (R2 cut-file outline 46.66&quot;). Submodels/states: FD 1-50, Inner Circle 51-102, Outline 103-250. Same xmodel as Maltese Cross 250.</notes>
-            <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE%20Maltese%20Cross%20250.xmodel</xmodellink>
             </wiring>
             <categoryid>54</categoryid>
         </model>
@@ -11676,25 +11499,6 @@ Slit for shipping - backer plate included - you can add &quot;no slit&quot; to t
             <categoryid>65</categoryid>
         </model>
         <model>
-            <id>706</id>
-            <name>Gate Left</name>
-            <type>Coro</type>
-            <weblink></weblink>
-            <material>Coro</material>
-            <width></width>
-            <height></height>
-            <thickness>10</thickness>
-            <pixelcount>179</pixelcount>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <pixelspacing></pixelspacing>
-            <imagefile></imagefile>
-            <notes>179-node gothic gate (left).</notes>
-            <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/Gate%20Left.xmodel</xmodellink>
-            </wiring>
-            <categoryid>66</categoryid>
-        </model>
-        <model>
             <id>707</id>
             <name>Gate Right</name>
             <type>Coro</type>
@@ -12172,25 +11976,6 @@ Designed by a customer of our UK partner as part of their design a prop competit
             <notes></notes>
             <wiring>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE Pumpkin Stack.xmodel</xmodellink>
-            </wiring>
-            <categoryid>68</categoryid>
-        </model>
-        <model>
-            <id>733</id>
-            <name>Pumpkin Stack with Face Def</name>
-            <type>Coro</type>
-            <weblink></weblink>
-            <material>Coro</material>
-            <width></width>
-            <height></height>
-            <thickness>10</thickness>
-            <pixelcount>700</pixelcount>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <pixelspacing></pixelspacing>
-            <imagefile></imagefile>
-            <notes>700-node pumpkin stack with face definition. Distinct from Pumpkin Stack (id 414).</notes>
-            <wiring>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/master/xmodels/GE%20Pumpkin%20Stack%20w%20Face%20Def.xmodel</xmodellink>
             </wiring>
             <categoryid>68</categoryid>
         </model>
@@ -16845,27 +16630,6 @@ Optional wiring diagram available
             <categoryid>107</categoryid>
         </model>
         <model>
-            <name>Crystal Spire 84 In Hub 250</name>
-            <id>864</id>
-            <notes>Standalone 250-node hub for Crystal Spire 84.</notes>
-            <type>Coro Prop</type>
-            <material>Coro</material>
-            <thickness>10mm</thickness>
-            <width></width>
-            <height></height>
-            <pixelcount>250</pixelcount>
-            <pixelspacing></pixelspacing>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <weblink>https://corofactory.myshopify.com/products/crystal-spire-84</weblink>
-            <imagefile>https://raw.githubusercontent.com/GEUSA/Images/main/vendor-clean-20261230/864-Crystal-Spire-84-In-Hub-250.jpg</imagefile>
-            <wiring>
-                <name></name>
-                <imagefile></imagefile>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Crystal-Spire-Hub-250.xmodel</xmodellink>
-            </wiring>
-            <categoryid>107</categoryid>
-        </model>
-        <model>
             <name>Modular Flakes 84 05 Dragonsword</name>
             <id>865</id>
             <notes>Modular Flakes 84 Dragon Slayer Series kit. 1,000 nodes.</notes>
@@ -18063,69 +17827,6 @@ Optional wiring diagram available
             <categoryid>63</categoryid>
         </model>
         <model>
-            <name>Halloween Skinz V5 84 In Skeleton</name>
-            <id>924</id>
-            <notes>Reversible 3-in-1 prop. 1,575 nodes. The four Skinz V5 models share one node layout and differ in states.</notes>
-            <type>Coro Prop</type>
-            <material>Coro</material>
-            <thickness>10mm</thickness>
-            <width>33.42&quot;</width>
-            <height>84.00&quot;</height>
-            <pixelcount>1575</pixelcount>
-            <pixelspacing></pixelspacing>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <weblink>https://corofactory.myshopify.com/products/halloween-skinz-v5-84-in-pixel-prop-1-575-nodes</weblink>
-            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/05-halloween-skinz-v5-upright-themed.jpg?v=1798081770</imagefile>
-            <wiring>
-                <name></name>
-                <imagefile></imagefile>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Skeleton-V5.xmodel</xmodellink>
-            </wiring>
-            <categoryid>63</categoryid>
-        </model>
-        <model>
-            <name>Halloween Skinz V5 84 In Zombie</name>
-            <id>925</id>
-            <notes>Reversible 3-in-1 prop. 1,575 nodes. The four Skinz V5 models share one node layout and differ in states.</notes>
-            <type>Coro Prop</type>
-            <material>Coro</material>
-            <thickness>10mm</thickness>
-            <width>33.42&quot;</width>
-            <height>84.00&quot;</height>
-            <pixelcount>1575</pixelcount>
-            <pixelspacing></pixelspacing>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <weblink>https://corofactory.myshopify.com/products/halloween-skinz-v5-84-in-pixel-prop-1-575-nodes</weblink>
-            <imagefile>https://raw.githubusercontent.com/GEUSA/Images/main/vendor-clean-20261230/925-Halloween-Skinz-V5-84-In-Zombie.jpg</imagefile>
-            <wiring>
-                <name></name>
-                <imagefile></imagefile>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Zombie-V5.xmodel</xmodellink>
-            </wiring>
-            <categoryid>63</categoryid>
-        </model>
-        <model>
-            <name>Halloween Skinz V5 84 In Elf</name>
-            <id>926</id>
-            <notes>Reversible 3-in-1 prop. 1,575 nodes. The four Skinz V5 models share one node layout and differ in states.</notes>
-            <type>Coro Prop</type>
-            <material>Coro</material>
-            <thickness>10mm</thickness>
-            <width>33.42&quot;</width>
-            <height>84.00&quot;</height>
-            <pixelcount>1575</pixelcount>
-            <pixelspacing></pixelspacing>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <weblink>https://corofactory.myshopify.com/products/halloween-skinz-v5-84-in-pixel-prop-1-575-nodes</weblink>
-            <imagefile>https://raw.githubusercontent.com/GEUSA/Images/main/vendor-clean-20261230/926-Halloween-Skinz-V5-84-In-Elf.jpg</imagefile>
-            <wiring>
-                <name></name>
-                <imagefile></imagefile>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Elf-V5.xmodel</xmodellink>
-            </wiring>
-            <categoryid>63</categoryid>
-        </model>
-        <model>
             <name>Snow Globe V8 Halloween Haunted Hill 1000</name>
             <id>927</id>
             <notes>Halloween snow globe, Haunted Hill edition. 1,000 nodes.</notes>
@@ -18143,27 +17844,6 @@ Optional wiring diagram available
                 <name></name>
                 <imagefile></imagefile>
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Snow Globe V8 1000.xmodel</xmodellink>
-            </wiring>
-            <categoryid>58</categoryid>
-        </model>
-        <model>
-            <name>Snow Globe V8 Halloween Cauldron 1000</name>
-            <id>928</id>
-            <notes>Halloween snow globe, Cauldron edition. 1,000 nodes.</notes>
-            <type>Coro Prop</type>
-            <material>Coro</material>
-            <thickness>10mm</thickness>
-            <width>36.40&quot;</width>
-            <height>46.00&quot;</height>
-            <pixelcount>1000</pixelcount>
-            <pixelspacing></pixelspacing>
-            <pixeldescription>12mm bullet</pixeldescription>
-            <weblink>https://corofactory.myshopify.com/products/snow-globe-v8-halloween-editions-1000-nodes</weblink>
-            <imagefile>https://raw.githubusercontent.com/GEUSA/Images/main/vendor-clean-20261230/928-Snow-Globe-V8-Halloween-Cauldron-1000.jpg</imagefile>
-            <wiring>
-                <name></name>
-                <imagefile></imagefile>
-                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA Snow Globe V8 Cauldron 1000.xmodel</xmodellink>
             </wiring>
             <categoryid>58</categoryid>
         </model>
@@ -22009,6 +21689,1917 @@ Optional wiring diagram available
                 <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA%20Twisted%20Evergreen%20Bubba%20Star%20150.xmodel</xmodellink>
             </wiring>
             <categoryid>49</categoryid>
+        </model>
+        <model>
+            <name>Happy Halloween Letters</name>
+            <id>1112</id>
+            <notes>Happy Halloween letter sign. 704 nodes. Available about 24 in or 30 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>24 or 30</height>
+            <pixelcount>704</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/happy-halloween-letters</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/happy-halloween-letters-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Happy%20Halloween%20Letters.xmodel</xmodellink>
+            </wiring>
+            <categoryid>67</categoryid>
+        </model>
+        <model>
+            <name>Jesus</name>
+            <id>1113</id>
+            <notes>Jesus script sign. 360 nodes (J 175 + esus 185). Uppercase J is about 41 in tall and 36 in wide.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>36.00&quot;</width>
+            <height>41.00&quot;</height>
+            <pixelcount>360</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/jesus</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/jesus-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Jesus%20Script%20360%20Node.xmodel</xmodellink>
+            </wiring>
+            <categoryid>51</categoryid>
+        </model>
+        <model>
+            <name>Noel</name>
+            <id>1114</id>
+            <notes>Noel letter sign. 227 nodes. Letter N is about 30 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>30.00&quot;</height>
+            <pixelcount>227</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/noel</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/noel-coro-day-scene_529a6a1e-209c-4640-8ed4-260d5aa61603.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE_Noel_227.xmodel</xmodellink>
+            </wiring>
+            <categoryid>51</categoryid>
+        </model>
+        <model>
+            <name>2 Foot Vine Leaf Run</name>
+            <id>1115</id>
+            <notes>2 Foot Vine Leaf Run. 120 nodes. About 24 in wide and 12 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>24.00&quot;</width>
+            <height>12.00&quot;</height>
+            <pixelcount>120</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/2-foot-vine-leaf-run</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/vine_2ft_leaf_run.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/vine_2_foot_leaf_run.xmodel</xmodellink>
+            </wiring>
+            <categoryid>85</categoryid>
+        </model>
+        <model>
+            <name>4 Foot Vine Leaf Run</name>
+            <id>1116</id>
+            <notes>4 Foot Vine Leaf Run. 240 nodes. About 48 in wide and 12 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>48.00&quot;</width>
+            <height>12.00&quot;</height>
+            <pixelcount>240</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/4-foot-vine-leaf-run</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/vine_4ft_leaf_run.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/vine_4_foot_leaf_run.xmodel</xmodellink>
+            </wiring>
+            <categoryid>85</categoryid>
+        </model>
+        <model>
+            <name>4-Foot Curls</name>
+            <id>1117</id>
+            <notes>4-Foot Curls vine. 497 nodes. About 48 in wide and 36 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>48.00&quot;</width>
+            <height>36.00&quot;</height>
+            <pixelcount>497</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/4-foot-curls</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/vine_4ft_curls.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/vine_4_foot_curls.xmodel</xmodellink>
+            </wiring>
+            <categoryid>85</categoryid>
+        </model>
+        <model>
+            <name>4-Foot Leaf Run with Large Flower</name>
+            <id>1118</id>
+            <notes>4-Foot Leaf Run with Large Flower. 524 nodes. About 48 in wide and 36 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>48.00&quot;</width>
+            <height>36.00&quot;</height>
+            <pixelcount>524</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/4-foot-leaf-run-with-large-flower</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/vine_leaf_run_with_large_flower.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/vine_4_foot_run_large_flower.xmodel</xmodellink>
+            </wiring>
+            <categoryid>85</categoryid>
+        </model>
+        <model>
+            <name>4-Foot Vine Large Flower Curls</name>
+            <id>1119</id>
+            <notes>4-Foot Vine Large Flower Curls. 699 nodes. About 48 in wide and 48 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>48.00&quot;</width>
+            <height>48.00&quot;</height>
+            <pixelcount>699</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/4-foot-vine-large-flower-curls</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/vine_large_flower_and_curls.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/vine_4_foot_large_flower_curls.xmodel</xmodellink>
+            </wiring>
+            <categoryid>85</categoryid>
+        </model>
+        <model>
+            <name>90 Degree Corner Vine</name>
+            <id>1120</id>
+            <notes>90 Degree Corner Vine. 414 nodes. About 30 in wide and 42 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>30.00&quot;</width>
+            <height>42.00&quot;</height>
+            <pixelcount>414</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/90-degree-corner-vine</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/vine_corner.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/vine_90_degree_corner.xmodel</xmodellink>
+            </wiring>
+            <categoryid>85</categoryid>
+        </model>
+        <model>
+            <name>Vine End Cap</name>
+            <id>1121</id>
+            <notes>Vine end cap or stand-alone vine. 425 nodes. About 33 in wide and 36 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>33.00&quot;</width>
+            <height>36.00&quot;</height>
+            <pixelcount>425</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/vine-end-cap</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/343760532_1309939389902056_1555335216607201830_n.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/vine_end_cap.xmodel</xmodellink>
+            </wiring>
+            <categoryid>85</categoryid>
+        </model>
+        <model>
+            <name>Center Heart</name>
+            <id>1122</id>
+            <notes>Center Heart vine. 520 nodes. About 48 in wide and 30 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>48.00&quot;</width>
+            <height>30.00&quot;</height>
+            <pixelcount>520</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/center-heart</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/center-heart-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/vine_center_heart.xmodel</xmodellink>
+            </wiring>
+            <categoryid>85</categoryid>
+        </model>
+        <model>
+            <name>Buttercup Flower</name>
+            <id>1123</id>
+            <notes>Buttercup Flower. 175 nodes. About 34 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>34.00&quot;</height>
+            <pixelcount>175</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/buttercup-flower</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/buttercup-flower-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Buttercup.xmodel</xmodellink>
+            </wiring>
+            <categoryid>85</categoryid>
+        </model>
+        <model>
+            <name>Clover Flower</name>
+            <id>1124</id>
+            <notes>Clover Flower. 71 nodes. About 19 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>19.00&quot;</height>
+            <pixelcount>71</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/clover-flower</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/clover-flower-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Clover.xmodel</xmodellink>
+            </wiring>
+            <categoryid>85</categoryid>
+        </model>
+        <model>
+            <name>Cosmo Flower</name>
+            <id>1125</id>
+            <notes>Cosmo Flower. 40 nodes. About 21 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>21.00&quot;</height>
+            <pixelcount>40</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/cosmo-flower</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/cosmo-flower-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Cosmo.xmodel</xmodellink>
+            </wiring>
+            <categoryid>85</categoryid>
+        </model>
+        <model>
+            <name>Daisy Flower</name>
+            <id>1126</id>
+            <notes>Daisy Flower. 40 nodes. About 24 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>24.00&quot;</height>
+            <pixelcount>40</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/daisy-flower</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/daisy-flower-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Daisy.xmodel</xmodellink>
+            </wiring>
+            <categoryid>85</categoryid>
+        </model>
+        <model>
+            <name>Wild Flower</name>
+            <id>1127</id>
+            <notes>Wild Flower. 40 nodes. About 12 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>12.00&quot;</height>
+            <pixelcount>40</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/wild-flower</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/wild-flower-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Wild_Flower.xmodel</xmodellink>
+            </wiring>
+            <categoryid>85</categoryid>
+        </model>
+        <model>
+            <name>Sunflower</name>
+            <id>1128</id>
+            <notes>Garden Sunflower. 270 nodes. About 60 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>60.00&quot;</height>
+            <pixelcount>270</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/sunflower</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/sunflower-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Sun_Flower.xmodel</xmodellink>
+            </wiring>
+            <categoryid>85</categoryid>
+        </model>
+        <model>
+            <name>8 Point Starburst Large</name>
+            <id>1129</id>
+            <notes>8 Point Starburst Large. 400 nodes. About 41 in wide and 55 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>41.00&quot;</width>
+            <height>55.00&quot;</height>
+            <pixelcount>400</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/8-point-starburst</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/8-point-starburst-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE_Starburst_6ft_8_Point.xmodel</xmodellink>
+            </wiring>
+            <categoryid>47</categoryid>
+        </model>
+        <model>
+            <name>State Love TX</name>
+            <id>1130</id>
+            <notes>Texas State Love sign. 134 nodes. About 46 in wide and 45 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>45.00&quot;</height>
+            <pixelcount>134</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/state-love-tx-more-on-their-way</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/20190720-182657.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20-%20State%20Love%20-%20TX.xmodel</xmodellink>
+            </wiring>
+            <categoryid>92</categoryid>
+        </model>
+        <model>
+            <name>Battle Cross 47 in</name>
+            <id>1131</id>
+            <notes>Battle Cross 47 in memorial. 300 nodes. About 14.77 in wide and 47 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>14.77&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/battle-cross-47-in-pixel-prop-300-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/battle-cross-47in-hero-day-night.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Battle-Cross-47in-300.xmodel</xmodellink>
+            </wiring>
+            <categoryid>55</categoryid>
+        </model>
+        <model>
+            <name>Big Red Sleigh</name>
+            <id>1132</id>
+            <notes>Big Red Sleigh. 628 nodes. About 70 in wide and 41 in tall. Model faces right.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>70.00&quot;</width>
+            <height>41.00&quot;</height>
+            <pixelcount>628</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/big-red-sleigh</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/big-red-sleigh-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%206%20ft%20Sleigh.xmodel</xmodellink>
+            </wiring>
+            <categoryid>39</categoryid>
+        </model>
+        <model>
+            <name>Bunting</name>
+            <id>1133</id>
+            <notes>Bunting. 225 nodes. About 43.5 in wide and 21.5 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>43.50&quot;</width>
+            <height>21.50&quot;</height>
+            <pixelcount>225</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/bunting</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/bunting-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE_Bunting.xmodel</xmodellink>
+            </wiring>
+            <categoryid>89</categoryid>
+        </model>
+        <model>
+            <name>Cane Works 800</name>
+            <id>1134</id>
+            <notes>Cane Works 800 candy cane factory. 800 nodes. About 46 in wide and 46 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>800</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/cane-works-800-46-in-pixel-prop-800-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/cane-works-800-lit.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Cane-Works-800-46in.xmodel</xmodellink>
+            </wiring>
+            <categoryid>19</categoryid>
+        </model>
+        <model>
+            <name>Christmas Bells</name>
+            <id>1135</id>
+            <notes>Christmas Bells. 175 nodes. About 26 in wide and 24 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>26.00&quot;</width>
+            <height>24.00&quot;</height>
+            <pixelcount>175</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/bells</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/bells-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Christmas%20Bell.xmodel</xmodellink>
+            </wiring>
+            <categoryid>1</categoryid>
+        </model>
+        <model>
+            <name>Christmas Lamp Post Sign</name>
+            <id>1136</id>
+            <notes>Christmas Lamp Post Sign. 900 nodes. About 46 in wide and 94 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>900</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/christmas-lamp-post-sign</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/1ec2333e-94df-4b3a-ad40-2eb9adaf6ccb-Photoroom.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE_Christmas_Lamp_Post_Sign.xmodel</xmodellink>
+            </wiring>
+            <categoryid>40</categoryid>
+        </model>
+        <model>
+            <name>Classic Christmas Gift</name>
+            <id>1137</id>
+            <notes>Classic Christmas gift from the Christmas Presents collection. 150 nodes. About 16 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>16.00&quot;</width>
+            <height>16.00&quot;</height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/christmas-presents-6-piece-pixel-prop-collection</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/christmas-presents-white-holes.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Classic-Christmas-Gift-16in-150.xmodel</xmodellink>
+            </wiring>
+            <categoryid>38</categoryid>
+        </model>
+        <model>
+            <name>Star Gift</name>
+            <id>1138</id>
+            <notes>Star Gift from the Christmas Presents collection. 200 nodes. About 24 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>24.00&quot;</width>
+            <height>24.00&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/christmas-presents-6-piece-pixel-prop-collection</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/christmas-presents-white-holes.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Star-Gift-24in-200.xmodel</xmodellink>
+            </wiring>
+            <categoryid>38</categoryid>
+        </model>
+        <model>
+            <name>Peppermint Package</name>
+            <id>1139</id>
+            <notes>Peppermint Package from the Christmas Presents collection. 150 nodes. About 24 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>24.00&quot;</width>
+            <height>24.00&quot;</height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/christmas-presents-6-piece-pixel-prop-collection</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/christmas-presents-white-holes.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Peppermint-Package-24in-150.xmodel</xmodellink>
+            </wiring>
+            <categoryid>38</categoryid>
+        </model>
+        <model>
+            <name>Christmas Hatbox</name>
+            <id>1140</id>
+            <notes>Christmas Hatbox from the Christmas Presents collection. 150 nodes. About 23 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.00&quot;</width>
+            <height>23.00&quot;</height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/christmas-presents-6-piece-pixel-prop-collection</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/christmas-presents-white-holes.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Christmas-Hatbox-23in-150.xmodel</xmodellink>
+            </wiring>
+            <categoryid>38</categoryid>
+        </model>
+        <model>
+            <name>Octagon Deluxe Gift</name>
+            <id>1141</id>
+            <notes>Octagon Deluxe gift from the Christmas Presents collection. 200 nodes. About 24 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>24.00&quot;</width>
+            <height>24.00&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/christmas-presents-6-piece-pixel-prop-collection</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/christmas-presents-white-holes.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Octagon-Deluxe-Gift-24in-200.xmodel</xmodellink>
+            </wiring>
+            <categoryid>38</categoryid>
+        </model>
+        <model>
+            <name>Triple Stack Gifts</name>
+            <id>1142</id>
+            <notes>Triple Stack gifts from the Christmas Presents collection. 250 nodes. About 30 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>30.00&quot;</width>
+            <height>30.00&quot;</height>
+            <pixelcount>250</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/christmas-presents-6-piece-pixel-prop-collection</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/christmas-presents-white-holes.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Triple-Stack-Gifts-30in-250.xmodel</xmodellink>
+            </wiring>
+            <categoryid>38</categoryid>
+        </model>
+        <model>
+            <name>Column Matrix 399</name>
+            <id>1143</id>
+            <notes>Column Matrix 399. 7 x 57 layout, 399 nodes. About 10.2 in wide and 82.9 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>10.20&quot;</width>
+            <height>82.90&quot;</height>
+            <pixelcount>399</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/column-matricies</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/column-matricies-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Column%20Matrix%20399.xmodel</xmodellink>
+            </wiring>
+            <categoryid>89</categoryid>
+        </model>
+        <model>
+            <name>Country Arch</name>
+            <id>1144</id>
+            <notes>Country Arch. 1059 nodes. About 72 in wide and 38 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>72.00&quot;</width>
+            <height>38.00&quot;</height>
+            <pixelcount>1059</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/country-arch</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/20-country-arch-themed.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Country%20Arch%201059.xmodel</xmodellink>
+            </wiring>
+            <categoryid>8</categoryid>
+        </model>
+        <model>
+            <name>Cowboy Gingerbread Man</name>
+            <id>1145</id>
+            <notes>Cowboy Gingerbread Man. 225 nodes. About 29 in wide and 47.5 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>29.00&quot;</width>
+            <height>47.50&quot;</height>
+            <pixelcount>225</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/cowboy-gingerbread-man</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/387501162_1464301351027662_7769540847552165858_n.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Cowboy%20Gingerbread%20Man.xmodel</xmodellink>
+            </wiring>
+            <categoryid>27</categoryid>
+        </model>
+        <model>
+            <name>Easter Basket</name>
+            <id>1146</id>
+            <notes>Easter Basket, non-singing. 290 nodes. About 34 in wide and 40 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>34.00&quot;</width>
+            <height>40.00&quot;</height>
+            <pixelcount>290</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/easter-basket</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/easter-basket-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Easter%20Basket.xmodel</xmodellink>
+            </wiring>
+            <categoryid>109</categoryid>
+        </model>
+        <model>
+            <name>Singing Easter Basket</name>
+            <id>1147</id>
+            <notes>Singing Easter Basket. 320 nodes. About 34 in wide and 40 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>34.00&quot;</width>
+            <height>40.00&quot;</height>
+            <pixelcount>320</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/easter-basket</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/easter-basket-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Singing%20Easter%20Basket.xmodel</xmodellink>
+            </wiring>
+            <categoryid>109</categoryid>
+        </model>
+        <model>
+            <name>Eiffel Tower</name>
+            <id>1148</id>
+            <notes>Eiffel Tower. 107 nodes. About 36 in wide and 46 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>36.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>107</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/eiffel-tower</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/IMG_6197.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Eiffel%20Tower%20Update.xmodel</xmodellink>
+            </wiring>
+            <categoryid>89</categoryid>
+        </model>
+        <model>
+            <name>G-Sphere</name>
+            <id>1149</id>
+            <notes>G-Sphere. 1052 nodes. Small about 21 in, Medium about 30 in, Large about 36 in. Same layout for all sizes.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>6mm</thickness>
+            <width>30.00&quot;</width>
+            <height>30.00&quot;</height>
+            <pixelcount>1052</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/g-sphere</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/20200124-225608_254038a6-271c-4b55-8c84-9abfae2a242b.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/G-Sphere.xmodel</xmodellink>
+            </wiring>
+            <categoryid>89</categoryid>
+        </model>
+        <model>
+            <name>Gingerbread Train Engine</name>
+            <id>1150</id>
+            <notes>Gingerbread Train engine. 450 nodes. About 55 in wide and 41 in tall. Model faces left.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>55.00&quot;</width>
+            <height>41.00&quot;</height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/gingerbread-train</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/gingerbread-train-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Small%20Gingerbread%20Train%20Engine.xmodel</xmodellink>
+            </wiring>
+            <categoryid>27</categoryid>
+        </model>
+        <model>
+            <name>Gingerbread Train Passenger Car</name>
+            <id>1151</id>
+            <notes>Gingerbread Train passenger car. 360 nodes. About 36 in wide and 41 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>36.00&quot;</width>
+            <height>41.00&quot;</height>
+            <pixelcount>360</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/gingerbread-train</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/330558267_1313842416015648_8256434570990704992_n.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Small%20Gingerbread%20Passenger%20Car.xmodel</xmodellink>
+            </wiring>
+            <categoryid>27</categoryid>
+        </model>
+        <model>
+            <name>Gingerbread Train Coal Car</name>
+            <id>1152</id>
+            <notes>Gingerbread Train coal car. 215 nodes. About 37 in wide and 29 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>37.00&quot;</width>
+            <height>29.00&quot;</height>
+            <pixelcount>215</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/gingerbread-train</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/331413085_574397354742143_2449429829087624157_n.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Small%20Gingerbread%20Train%20Coal%20Car.xmodel</xmodellink>
+            </wiring>
+            <categoryid>27</categoryid>
+        </model>
+        <model>
+            <name>Happy Elf Head</name>
+            <id>1153</id>
+            <notes>Happy Elf Head. 174 nodes. About 44 in wide and 44 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>44.00&quot;</width>
+            <height>44.00&quot;</height>
+            <pixelcount>174</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/happy-elf-head</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/20210221_151114.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Boy%20Elf%20Head.xmodel</xmodellink>
+            </wiring>
+            <categoryid>2</categoryid>
+        </model>
+        <model>
+            <name>Happy New Year Sign</name>
+            <id>1154</id>
+            <notes>Happy New Year sign. 592 nodes. About 46 in wide and 46 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>592</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/happy-new-year-sign</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/happy-new-year-sign-coro-day-scene_08e9ee8e-d864-4d8f-9e9e-ce4c2dec31ce.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE_Happy_New_Year.xmodel</xmodellink>
+            </wiring>
+            <categoryid>108</categoryid>
+        </model>
+        <model>
+            <name>Holiday Express Mini Red Diesel 1225</name>
+            <id>1155</id>
+            <notes>Holiday Express Mini Red Diesel 1225. 400 nodes. About 46 in wide and 23 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>23.00&quot;</height>
+            <pixelcount>400</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/holiday-express-mini-8-car-pixel-train-collection</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/hem-car-01-red-diesel-1225.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Holiday-Express-Mini-01-Red-Diesel-1225-400.xmodel</xmodellink>
+            </wiring>
+            <categoryid>116</categoryid>
+        </model>
+        <model>
+            <name>Holiday Express Mini Gift Gondola</name>
+            <id>1156</id>
+            <notes>Holiday Express Mini Gift Gondola. 375 nodes. About 46 in wide and 23 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>23.00&quot;</height>
+            <pixelcount>375</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/holiday-express-mini-8-car-pixel-train-collection</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/hem-car-02-gift-gondola.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Holiday-Express-Mini-02-Gift-Gondola-375.xmodel</xmodellink>
+            </wiring>
+            <categoryid>116</categoryid>
+        </model>
+        <model>
+            <name>Holiday Express Mini Peppermint Boxcar</name>
+            <id>1157</id>
+            <notes>Holiday Express Mini Peppermint Boxcar. 450 nodes. About 46 in wide and 22.9 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>22.90&quot;</height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/holiday-express-mini-8-car-pixel-train-collection</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/hem-car-03-peppermint-boxcar.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Holiday-Express-Mini-03-Peppermint-Boxcar-450.xmodel</xmodellink>
+            </wiring>
+            <categoryid>116</categoryid>
+        </model>
+        <model>
+            <name>Holiday Express Mini Presents Flatcar</name>
+            <id>1158</id>
+            <notes>Holiday Express Mini Presents Flatcar. 325 nodes. About 46 in wide and 22.2 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>22.20&quot;</height>
+            <pixelcount>325</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/holiday-express-mini-8-car-pixel-train-collection</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/hem-car-04-presents-flatcar.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Holiday-Express-Mini-04-Presents-Flatcar-325.xmodel</xmodellink>
+            </wiring>
+            <categoryid>116</categoryid>
+        </model>
+        <model>
+            <name>Holiday Express Mini Bells Boxcar</name>
+            <id>1159</id>
+            <notes>Holiday Express Mini Bells Boxcar. 400 nodes. About 46 in wide and 22.9 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>22.90&quot;</height>
+            <pixelcount>400</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/holiday-express-mini-8-car-pixel-train-collection</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/hem-car-05-bells-boxcar.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Holiday-Express-Mini-05-Bells-Boxcar-400.xmodel</xmodellink>
+            </wiring>
+            <categoryid>116</categoryid>
+        </model>
+        <model>
+            <name>Holiday Express Mini Trees Flatcar</name>
+            <id>1160</id>
+            <notes>Holiday Express Mini Trees Flatcar. 325 nodes. About 46 in wide and 23 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>23.00&quot;</height>
+            <pixelcount>325</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/holiday-express-mini-8-car-pixel-train-collection</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/hem-car-06-trees-flatcar.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Holiday-Express-Mini-06-Trees-Flatcar-325.xmodel</xmodellink>
+            </wiring>
+            <categoryid>116</categoryid>
+        </model>
+        <model>
+            <name>Holiday Express Mini Caboose</name>
+            <id>1161</id>
+            <notes>Holiday Express Mini Caboose. 325 nodes. About 46 in wide and 23 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>23.00&quot;</height>
+            <pixelcount>325</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/holiday-express-mini-8-car-pixel-train-collection</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/hem-car-07-caboose.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Holiday-Express-Mini-07-Caboose-325.xmodel</xmodellink>
+            </wiring>
+            <categoryid>116</categoryid>
+        </model>
+        <model>
+            <name>Holiday Express Mini Green Diesel 1224</name>
+            <id>1162</id>
+            <notes>Holiday Express Mini Green Diesel 1224. 400 nodes. About 46 in wide and 23 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>23.00&quot;</height>
+            <pixelcount>400</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/holiday-express-mini-8-car-pixel-train-collection</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/hem-car-08-green-diesel-1224.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Holiday-Express-Mini-08-Green-Diesel-1224-400.xmodel</xmodellink>
+            </wiring>
+            <categoryid>116</categoryid>
+        </model>
+        <model>
+            <name>Holiday Truck Tree</name>
+            <id>1163</id>
+            <notes>Holiday Truck Tree. 300 nodes. About 50 in long and 39 in tall. Model faces right.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>50.00&quot;</width>
+            <height>39.00&quot;</height>
+            <pixelcount>300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/holiday-truck-tree</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/589228cd-121e-4a95-847d-ef78c6681b58-Photoroom.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE_Christmas_Truck_Tree_300.xmodel</xmodellink>
+            </wiring>
+            <categoryid>49</categoryid>
+        </model>
+        <model>
+            <name>KD Sphere</name>
+            <id>1164</id>
+            <notes>KD Sphere. 1300 nodes. About 46 in round.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>1300</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/kd-sphere</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/kd-sphere-slot1.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Sphere%201300.xmodel</xmodellink>
+            </wiring>
+            <categoryid>79</categoryid>
+        </model>
+        <model>
+            <name>Magical Morphing Tree</name>
+            <id>1165</id>
+            <notes>Magical Morphing Tree. 1997 nodes. About 45.5 in wide and 62.1 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>45.50&quot;</width>
+            <height>62.10&quot;</height>
+            <pixelcount>1997</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/magical-morphing-tree</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/shopify_img_1_deluxe_tree.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Magical_Morphing_Tree_HD_166states.xmodel</xmodellink>
+            </wiring>
+            <categoryid>34</categoryid>
+        </model>
+        <model>
+            <name>Magical Singing Mouse Star Topper</name>
+            <id>1166</id>
+            <notes>Magical Singing Mouse Star Topper. 580 nodes. About 38 in wide and 36.5 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>38.00&quot;</width>
+            <height>36.50&quot;</height>
+            <pixelcount>580</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/magical-star-topper</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/273734530_1352565518502445_7616655594389257491_n.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Magical%20Singing%20Mouse%20Star.xmodel</xmodellink>
+            </wiring>
+            <categoryid>34</categoryid>
+        </model>
+        <model>
+            <name>Magical Topper</name>
+            <id>1167</id>
+            <notes>Magical Topper. 30 nodes. About 20 in wide and 22 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>20.00&quot;</width>
+            <height>22.00&quot;</height>
+            <pixelcount>30</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/magical-topper</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/20210221_145701.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE_Magical_Topper_30.xmodel</xmodellink>
+            </wiring>
+            <categoryid>34</categoryid>
+        </model>
+        <model>
+            <name>Midnight Flight Night Rider</name>
+            <id>1168</id>
+            <notes>Midnight Flight Night Rider bat. 200 nodes. About 36 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>36.00&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/midnight-flight-36in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/midnight-flight-36in-01-white-coro.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Midnight%20Flight%20Night%20Rider-36in-200N.xmodel</xmodellink>
+            </wiring>
+            <categoryid>59</categoryid>
+        </model>
+        <model>
+            <name>Midnight Flight Nightfall</name>
+            <id>1169</id>
+            <notes>Midnight Flight Nightfall bat. 200 nodes. About 36 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>36.00&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/midnight-flight-36in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/midnight-flight-36in-01-white-coro.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Midnight%20Flight%20Nightfall-36in-200N.xmodel</xmodellink>
+            </wiring>
+            <categoryid>59</categoryid>
+        </model>
+        <model>
+            <name>Midnight Flight Razorwing</name>
+            <id>1170</id>
+            <notes>Midnight Flight Razorwing bat. 200 nodes. About 36 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>36.00&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/midnight-flight-36in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/midnight-flight-36in-01-white-coro.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Midnight%20Flight%20Razorwing-36in-200N.xmodel</xmodellink>
+            </wiring>
+            <categoryid>59</categoryid>
+        </model>
+        <model>
+            <name>Midnight Flight Shadow Sweep HD</name>
+            <id>1171</id>
+            <notes>Midnight Flight Shadow Sweep HD bat. 400 nodes. About 36 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>36.00&quot;</height>
+            <pixelcount>400</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/midnight-flight-36in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/midnight-flight-36in-01-white-coro.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Midnight%20Flight%20Shadow%20Sweep%20HD-36in-400N.xmodel</xmodellink>
+            </wiring>
+            <categoryid>59</categoryid>
+        </model>
+        <model>
+            <name>Mr. Chill</name>
+            <id>1172</id>
+            <notes>Mr. Chill Professional Triers mascot. 1066 nodes. About 47.5 in around.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>47.50&quot;</width>
+            <height>47.50&quot;</height>
+            <pixelcount>1066</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/mr-chill-professional-triers-mascot</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/mr-chill-professional-triers-mascot-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Mr%20Chill.xmodel</xmodellink>
+            </wiring>
+            <categoryid>1</categoryid>
+        </model>
+        <model>
+            <name>North Pole Crossing R4</name>
+            <id>1173</id>
+            <notes>North Pole Crossing R4. 500 nodes. About 23 in wide and 46 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/north-pole-crossing-r4-23-x-46-pixel-prop-500-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/npc-01-printed-front.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-North-Pole-Crossing-R4-500.xmodel</xmodellink>
+            </wiring>
+            <categoryid>119</categoryid>
+        </model>
+        <model>
+            <name>North Pole Station R2</name>
+            <id>1174</id>
+            <notes>North Pole Station R2. 1000 nodes. About 46 in wide and 46 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/north-pole-station-r2-46-pixel-prop-1-000-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/nps-01-printed-front.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-North-Pole-Station-R2-1000.xmodel</xmodellink>
+            </wiring>
+            <categoryid>119</categoryid>
+        </model>
+        <model>
+            <name>Rooster</name>
+            <id>1175</id>
+            <notes>Rooster. 133 nodes. About 18 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>18.00&quot;</height>
+            <pixelcount>133</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/rooster</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/IMG_6674.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Rooster.xmodel</xmodellink>
+            </wiring>
+            <categoryid>81</categoryid>
+        </model>
+        <model>
+            <name>Santa Sleigh 2500</name>
+            <id>1176</id>
+            <notes>Santa Sleigh 2500. 2500 nodes. About 94 in wide and 47 in tall. Model faces right.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>94.00&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>2500</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/santa-sleigh-2500-94-in-full-sheet-pixel-prop-2-500-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/Santa-Sleigh-Art.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Santa-Sleigh-2500-94x47in-2500-Nodes.xmodel</xmodellink>
+            </wiring>
+            <categoryid>39</categoryid>
+        </model>
+        <model>
+            <name>Singing Frog</name>
+            <id>1177</id>
+            <notes>Singing Frog. 100 nodes. About 11 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>11.00&quot;</height>
+            <pixelcount>100</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/singing-frog</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/IMG_6673.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Frog.xmodel</xmodellink>
+            </wiring>
+            <categoryid>81</categoryid>
+        </model>
+        <model>
+            <name>Count Pumpkin</name>
+            <id>1178</id>
+            <notes>Count Pumpkin from Singing Pumpkin Patch. 400 nodes. Collection height about 46 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>46.00&quot;</height>
+            <pixelcount>400</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/singing-pumpkin-patch-46in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/singing-pumpkin-patch-white-holes.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Count%20Pumpkin.xmodel</xmodellink>
+            </wiring>
+            <categoryid>68</categoryid>
+        </model>
+        <model>
+            <name>Crooked Carl</name>
+            <id>1179</id>
+            <notes>Crooked Carl from Singing Pumpkin Patch. 400 nodes. Collection height about 46 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>46.00&quot;</height>
+            <pixelcount>400</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/singing-pumpkin-patch-46in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/singing-pumpkin-patch-white-holes.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Crooked%20Carl.xmodel</xmodellink>
+            </wiring>
+            <categoryid>68</categoryid>
+        </model>
+        <model>
+            <name>Gourdy</name>
+            <id>1180</id>
+            <notes>Gourdy from Singing Pumpkin Patch. 400 nodes. Collection height about 46 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>46.00&quot;</height>
+            <pixelcount>400</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/singing-pumpkin-patch-46in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/singing-pumpkin-patch-white-holes.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Gourdy.xmodel</xmodellink>
+            </wiring>
+            <categoryid>68</categoryid>
+        </model>
+        <model>
+            <name>Grim Jack</name>
+            <id>1181</id>
+            <notes>Grim Jack from Singing Pumpkin Patch. 400 nodes. Collection height about 46 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>46.00&quot;</height>
+            <pixelcount>400</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/singing-pumpkin-patch-46in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/singing-pumpkin-patch-white-holes.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Grim%20Jack.xmodel</xmodellink>
+            </wiring>
+            <categoryid>68</categoryid>
+        </model>
+        <model>
+            <name>Happy Jack</name>
+            <id>1182</id>
+            <notes>Happy Jack from Singing Pumpkin Patch. 400 nodes. Collection height about 46 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>46.00&quot;</height>
+            <pixelcount>400</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/singing-pumpkin-patch-46in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/singing-pumpkin-patch-white-holes.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Happy%20Jack.xmodel</xmodellink>
+            </wiring>
+            <categoryid>68</categoryid>
+        </model>
+        <model>
+            <name>Rockin Jack</name>
+            <id>1183</id>
+            <notes>Rockin Jack from Singing Pumpkin Patch. 400 nodes. Collection height about 46 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>46.00&quot;</height>
+            <pixelcount>400</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/singing-pumpkin-patch-46in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/singing-pumpkin-patch-white-holes.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Rockin%20Jack.xmodel</xmodellink>
+            </wiring>
+            <categoryid>68</categoryid>
+        </model>
+        <model>
+            <name>Goofy Gourd</name>
+            <id>1184</id>
+            <notes>Goofy Gourd singing pumpkin. 275 nodes. About 22.9 in wide and 38.4 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.90&quot;</width>
+            <height>38.40&quot;</height>
+            <pixelcount>275</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/singing-pumpkins-r3-goofy-gourd-zany-zuke-wacky-jack-singing-pixel-props-225-275-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/sp-03-goofy-gourd-printed.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Goofy-Gourd.xmodel</xmodellink>
+            </wiring>
+            <categoryid>68</categoryid>
+        </model>
+        <model>
+            <name>Zany Zuke</name>
+            <id>1185</id>
+            <notes>Zany Zuke singing pumpkin. 225 nodes. About 22.7 in wide and 28.3 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.70&quot;</width>
+            <height>28.30&quot;</height>
+            <pixelcount>225</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/singing-pumpkins-r3-goofy-gourd-zany-zuke-wacky-jack-singing-pixel-props-225-275-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/sp-04-zany-zuke-printed.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Zany-Zuke.xmodel</xmodellink>
+            </wiring>
+            <categoryid>68</categoryid>
+        </model>
+        <model>
+            <name>Wacky Jack</name>
+            <id>1186</id>
+            <notes>Wacky Jack singing pumpkin. 225 nodes. About 22.8 in wide and 26.9 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.80&quot;</width>
+            <height>26.90&quot;</height>
+            <pixelcount>225</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/singing-pumpkins-r3-goofy-gourd-zany-zuke-wacky-jack-singing-pixel-props-225-275-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/sp-05-wacky-jack-printed.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Wacky-Jack.xmodel</xmodellink>
+            </wiring>
+            <categoryid>68</categoryid>
+        </model>
+        <model>
+            <name>Small World</name>
+            <id>1187</id>
+            <notes>Small World. 1000 nodes. About 46 in.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>46.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>1000</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/small-world</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/365630833_851575289732824_1812550647991327934_n.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Small%20World.xmodel</xmodellink>
+            </wiring>
+            <categoryid>79</categoryid>
+        </model>
+        <model>
+            <name>Evergreen Stocking</name>
+            <id>1188</id>
+            <notes>Evergreen stocking from Stocking Stuffers. 200 nodes. About 23 in wide and 46 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/stocking-stuffers-46in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/stocking-stuffers-46in-01-white-coro.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Stocking%20Stuffers%20Evergreen-46in-200N.xmodel</xmodellink>
+            </wiring>
+            <categoryid>1</categoryid>
+        </model>
+        <model>
+            <name>Frosty Flake Stocking</name>
+            <id>1189</id>
+            <notes>Frosty Flake stocking from Stocking Stuffers. 200 nodes. About 23 in wide and 46 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/stocking-stuffers-46in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/stocking-stuffers-46in-01-white-coro.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Stocking%20Stuffers%20Frosty%20Flake-46in-200N.xmodel</xmodellink>
+            </wiring>
+            <categoryid>1</categoryid>
+        </model>
+        <model>
+            <name>Ginger Snap Stocking</name>
+            <id>1190</id>
+            <notes>Ginger Snap stocking from Stocking Stuffers. 200 nodes. About 23 in wide and 46 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/stocking-stuffers-46in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/stocking-stuffers-46in-01-white-coro.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Stocking%20Stuffers%20Ginger%20Snap-46in-200N.xmodel</xmodellink>
+            </wiring>
+            <categoryid>1</categoryid>
+        </model>
+        <model>
+            <name>Holly Jolly Stocking</name>
+            <id>1191</id>
+            <notes>Holly Jolly stocking from Stocking Stuffers. 200 nodes. About 23 in wide and 46 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/stocking-stuffers-46in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/stocking-stuffers-46in-01-white-coro.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Stocking%20Stuffers%20Holly%20Jolly-46in-200N.xmodel</xmodellink>
+            </wiring>
+            <categoryid>1</categoryid>
+        </model>
+        <model>
+            <name>Peppermint Twist Stocking</name>
+            <id>1192</id>
+            <notes>Peppermint Twist stocking from Stocking Stuffers. 200 nodes. About 23 in wide and 46 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/stocking-stuffers-46in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/stocking-stuffers-46in-01-white-coro.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Stocking%20Stuffers%20Peppermint%20Twist-46in-200N.xmodel</xmodellink>
+            </wiring>
+            <categoryid>1</categoryid>
+        </model>
+        <model>
+            <name>Special Delivery Stocking</name>
+            <id>1193</id>
+            <notes>Special Delivery stocking from Stocking Stuffers. 200 nodes. About 23 in wide and 46 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>23.00&quot;</width>
+            <height>46.00&quot;</height>
+            <pixelcount>200</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/stocking-stuffers-46in</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/stocking-stuffers-46in-01-white-coro.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Stocking%20Stuffers%20Special%20Delivery-46in-200N.xmodel</xmodellink>
+            </wiring>
+            <categoryid>1</categoryid>
+        </model>
+        <model>
+            <name>Animated Chicken</name>
+            <id>1194</id>
+            <notes>Animated Chicken. 142 nodes. About 16 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width></width>
+            <height>16.00&quot;</height>
+            <pixelcount>142</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/animated-chicken</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/IMG_6675.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Chicken.xmodel</xmodellink>
+            </wiring>
+            <categoryid>81</categoryid>
+        </model>
+        <model>
+            <name>Animated Sun</name>
+            <id>1195</id>
+            <notes>Animated Sun. 685 nodes. About 42 in diameter.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>42.00&quot;</width>
+            <height>42.00&quot;</height>
+            <pixelcount>685</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/animated-sun</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/IMG_6783.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Sun.xmodel</xmodellink>
+            </wiring>
+            <categoryid>89</categoryid>
+        </model>
+        <model>
+            <name>Tractor</name>
+            <id>1196</id>
+            <notes>Tractor. 485 nodes. About 57 in wide and 47 in tall. Model faces left.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>57.00&quot;</width>
+            <height>47.00&quot;</height>
+            <pixelcount>485</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/tractor</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/tractor-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Tractor.xmodel</xmodellink>
+            </wiring>
+            <categoryid>89</categoryid>
+        </model>
+        <model>
+            <name>Victorian Lamp Post 94</name>
+            <id>1197</id>
+            <notes>Victorian Lamp Post 94. 916 nodes. About 24.41 in wide and 94 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>24.41&quot;</width>
+            <height>94.00&quot;</height>
+            <pixelcount>916</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/victorian-lamp-post-94-94-in-christmas-lamppost-pixel-prop-916-nodes</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/victorian-lamp-post-94-hero.png</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GEUSA-Victorian-Lamp-Post-94in.xmodel</xmodellink>
+            </wiring>
+            <categoryid>1</categoryid>
+        </model>
+        <model>
+            <name>Zombie Keep Out Sign</name>
+            <id>1198</id>
+            <notes>Zombie Keep Out sign. 395 nodes. About 40 in wide and 23 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>40.00&quot;</width>
+            <height>23.00&quot;</height>
+            <pixelcount>395</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/zombie-keep-out-sign</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/328526543_870003614052543_5447827151270357897_n.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/Zombie%20Sign.xmodel</xmodellink>
+            </wiring>
+            <categoryid>58</categoryid>
+        </model>
+        <model>
+            <name>Shark</name>
+            <id>1199</id>
+            <notes>Shark. 450 nodes. About 96 in wide and 41 in tall. Model faces right.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>96.00&quot;</width>
+            <height>41.00&quot;</height>
+            <pixelcount>450</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/shark</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/SharkWiring-Photoroom.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE%20Daddy%20Shark%20450.xmodel</xmodellink>
+            </wiring>
+            <categoryid>81</categoryid>
+        </model>
+        <model>
+            <name>Small Cross with Bolt</name>
+            <id>1200</id>
+            <notes>Small Cross, unfilled with bolt. 100 nodes. About 15 in wide and 24 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>15.00&quot;</width>
+            <height>24.00&quot;</height>
+            <pixelcount>100</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/small-cross</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/368145501_6572929669486909_7339825645350269296_n.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE_Small_Cross_w_Bolt_100_Node.xmodel</xmodellink>
+            </wiring>
+            <categoryid>61</categoryid>
+        </model>
+        <model>
+            <name>Small Cross Filled</name>
+            <id>1201</id>
+            <notes>Small Cross, filled. 150 nodes. About 15 in wide and 26 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>15.00&quot;</width>
+            <height>26.00&quot;</height>
+            <pixelcount>150</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/small-cross</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/small-cross-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE_Small_Cross_Filled_150_Node.xmodel</xmodellink>
+            </wiring>
+            <categoryid>61</categoryid>
+        </model>
+        <model>
+            <name>Flake I YAI YAI Center</name>
+            <id>1202</id>
+            <notes>Flake I YAI YAI center. 217 nodes. About 22.5 in wide and 20 in tall.</notes>
+            <type>Coro Prop</type>
+            <material>Coro</material>
+            <thickness>10mm</thickness>
+            <width>22.50&quot;</width>
+            <height>20.00&quot;</height>
+            <pixelcount>217</pixelcount>
+            <pixelspacing></pixelspacing>
+            <pixeldescription>12mm bullet</pixeldescription>
+            <weblink>https://thecorofactory.com/products/flake-i-yai-yai-center</weblink>
+            <imagefile>https://cdn.shopify.com/s/files/1/1034/6709/0219/files/flake-i-yai-yai-center-coro-day-scene.jpg</imagefile>
+            <wiring>
+                <name></name>
+                <imagefile></imagefile>
+                <xmodellink>https://raw.githubusercontent.com/GEUSA/xmodels/refs/heads/master/xmodels/GE_Flake_I_Yai_Yai_Center_Cap.xmodel</xmodellink>
+            </wiring>
+            <categoryid>107</categoryid>
         </model>
     </models>
 </modelinventory>
